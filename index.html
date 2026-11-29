@@ -17,6 +17,9 @@
       --nature: #15803d;
       --nature-light: #ecfdf5;
       --warning: #d97706;
+      --guide-bg: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      --guide-accent: #92400e;
+      --guide-border: #f59e0b;
       --bg-gradient: linear-gradient(135deg, #f0fdf4 0%, #eff6ff 50%, #f0f9ff 100%);
       --card-bg: rgba(255, 255, 255, 0.96);
       --border: #cbd5e1;
@@ -125,6 +128,85 @@
       margin-bottom: 14px;
       padding-bottom: 8px;
       border-bottom: 1.5px dashed #cbd5e1;
+    }
+
+    /* Special Distinct Styling for Smart Trip & Sightseeing Guide */
+    .guide-card {
+      background: var(--guide-bg);
+      border: 1.5px solid #fcd34d;
+      border-top: 4px solid var(--guide-border);
+      box-shadow: 0 10px 28px rgba(180, 83, 9, 0.09);
+    }
+    .guide-card .card-title {
+      color: var(--guide-accent);
+      border-bottom: 1.5px dashed #f59e0b;
+    }
+    .guide-intro {
+      font-size: 12.5px;
+      color: #78350f;
+      background: rgba(255, 255, 255, 0.72);
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #fde68a;
+      margin-bottom: 14px;
+      line-height: 1.55;
+    }
+    .circuit-box {
+      background: #ffffff;
+      border: 1px solid #fde68a;
+      border-left: 4px solid #d97706;
+      border-radius: 12px;
+      padding: 13px 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(146, 64, 14, 0.04);
+    }
+    .circuit-box:last-child { margin-bottom: 0; }
+    .circuit-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .circuit-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: #78350f;
+      line-height: 1.35;
+    }
+    .circuit-time-badge {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #f59e0b;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+    .circuit-chain {
+      font-size: 12px;
+      font-weight: 700;
+      color: #1e3a8a;
+      background: #eff6ff;
+      padding: 6px 9px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      line-height: 1.45;
+    }
+    .circuit-spots {
+      font-size: 12px;
+      color: #334155;
+      line-height: 1.6;
+    }
+    .circuit-spots strong { color: #0f172a; }
+    .circuit-km-note {
+      margin-top: 7px;
+      padding-top: 6px;
+      border-top: 1px dashed #e2e8f0;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #15803d;
     }
 
     .dynamic-gallery {
@@ -619,6 +701,136 @@
       </div>
     </div>
 
+    <!-- NEW SECTION: Smart Trip & Sightseeing Planner (Distinct Golden-Amber Card) -->
+    <div class="card guide-card">
+      <div class="card-title" id="guideHead">
+        🧭 स्मार्ट टूर गाइड: यात्रा समय, आसपास के स्थल व दूरी चार्ट
+      </div>
+      <div class="guide-intro" id="guideIntro">
+        <strong>💡 कस्टमर के लिए विशेष सुविधा:</strong> कमर्शियल गाड़ी की <strong>80 km/h स्पीड लिमिट</strong> व टी-ब्रेक के अनुसार नीचे हर रूट का सही ड्राइविंग समय दिया गया है। साथ ही, आप अपनी मुख्य यात्रा में सिर्फ <strong>40–80 किमी</strong> जोड़कर पास के प्रसिद्ध स्थल भी आसानी से घूम सकते हैं:
+      </div>
+
+      <div id="guideCircuitsContainer">
+        <!-- Circuit 1: MP -->
+        <div class="circuit-box">
+          <div class="circuit-header">
+            <div class="circuit-title">1. मध्य प्रदेश ज्योतिर्लिंग व नर्मदा घाट सर्किट</div>
+            <span class="circuit-time-badge">⏱️ ~7.5–8 घंटे (उज्जैन तक)</span>
+          </div>
+          <div class="circuit-chain">अहमदाबाद (0 km) ➔ उज्जैन (400 km) ➔ इंदौर (+55 km) ➔ ओंकारेश्वर-ममलेश्वर (+80 km) ➔ महेश्वर (+65 km) ➔ अहमदाबाद वापसी (~380 km)</div>
+          <div class="circuit-spots">
+            • <strong>उज्जैन (लोकल ~30 km):</strong> महाकालेश्वर व महाकाल लोक (0 km), हरसिद्धि माता व बड़े गणपति (1 km), राम घाट (1.5 km), चिंतामण गणेश (6 km), मंगलनाथ (6.5 km), काल भैरव (7 km), सांदीपनि आश्रम (7.5 km)।<br>
+            • <strong>इंदौर (+55 km | लोकल ~20 km):</strong> खजराना गणेश (5 km), राजवाड़ा पैलेस (0 km), लाल बाग पैलेस (4 km), सराफा बाजार व 56 दुकान।<br>
+            • <strong>ओंकारेश्वर-ममलेश्वर (+80 km | लोकल ~10 km):</strong> श्री ओंकारेश्वर ज्योतिर्लिंग (0 km), ममलेश्वर ज्योतिर्लिंग (नदी पार - 1 km), नर्मदा-कावेरी संगम (2 km)।<br>
+            • <strong>महेश्वर बोनस (+65 km | वापसी रूट पर):</strong> अहिल्या किला व राजवाड़ा, भव्य नर्मदा घाट (फिल्म शूटिंग स्थल), सहस्त्रधारा जलप्रपात (4 km)।
+          </div>
+          <div class="circuit-km-note">📌 सुझाव: 2 से 3 दिन के राउंड ट्रिप में चारों शहर (~980–1,050 km कुल) आसानी से कवर होते हैं।</div>
+        </div>
+
+        <!-- Circuit 2: Udaipur-Nathdwara-Eklingji -->
+        <div class="circuit-box">
+          <div class="circuit-header">
+            <div class="circuit-title">2. उदयपुर • एकलिंगजी • नाथद्वारा रॉयल व भक्ति सर्किट</div>
+            <span class="circuit-time-badge">⏱️ ~5–5.5 घंटे (उदयपुर तक)</span>
+          </div>
+          <div class="circuit-chain">अहमदाबाद (0 km) ➔ उदयपुर (260 km) ➔ एकलिंगजी (+22 km) ➔ नाथद्वारा (+26 km) ➔ हल्दीघाटी (+18 km) ➔ अहमदाबाद वापसी (~305 km)</div>
+          <div class="circuit-spots">
+            • <strong>उदयपुर सिटी (लोकल ~35 km):</strong> पिछोला लेक व सिटी पैलेस (0 km), जगदीश मंदिर (0.5 km), फतेह सागर लेक (4 km), सहेलियों की बाड़ी (5 km), करणी माता रोप-वे (3 km), सज्जनगढ़ मानसून पैलेस (9 km)।<br>
+            • <strong>एकलिंगजी व नाथद्वारा (+48 km):</strong> श्री एकलिंगजी महादेव मंदिर (उदयपुर से 22 km), श्रीनाथजी मंदिर नाथद्वारा (एकलिंगजी से 26 km), विश्वास स्वरूपम शिव प्रतिमा (2 km)।<br>
+            • <strong>आसपास के बोनस पॉइंट्स:</strong> महाराणा प्रताप स्मारक हल्दीघाटी (नाथद्वारा से 18 km) या कुंभलगढ़ किला (+50 km)।
+          </div>
+          <div class="circuit-km-note">📌 सुझाव: 2 से 3 दिन के ट्रिप में उदयपुर के साथ एकलिंगजी और श्रीनाथजी के दर्शन आसानी से हो जाते हैं।</div>
+        </div>
+
+        <!-- Circuit 3: Ambaji - Mount Abu -->
+        <div class="circuit-box">
+          <div class="circuit-header">
+            <div class="circuit-title">3. अंबाजी शक्तिपीठ • माउंट आबू • महुडी सर्किट</div>
+            <span class="circuit-time-badge">⏱️ ~3.5–4 घंटे (अंबाजी तक)</span>
+          </div>
+          <div class="circuit-chain">अहमदाबाद (0 km) ➔ महुडी (+55 km) ➔ तारंगा हिल्स (+65 km) ➔ अंबाजी (+55 km) ➔ माउंट आबू (+45 km) ➔ अहमदाबाद वापसी (~225 km)</div>
+          <div class="circuit-spots">
+            • <strong>अंबाजी (लोकल ~15 km):</strong> श्री आरासुरी अंबाजी माता मंदिर (0 km), गब्बर हिल व रोप-वे (4 km), कोटेश्वर महादेव (6 km), कैलाश टेकरी (2 km)।<br>
+            • <strong>माउंट आबू बोनस (अंबाजी से सिर्फ +45 km | लोकल ~35 km):</strong> नक्की लेक (0 km), दिलवाड़ा जैन मंदिर (2.5 km), अचलगढ़ किला (11 km), गुरु शिखर (15 km), सनसेट पॉइंट (2 km)।<br>
+            • <strong>रास्ते के अन्य स्थल:</strong> महुडी घंटाकर्ण महावीर जैन तीर्थ और धरोई डैम व्यू पॉइंट।
+          </div>
+          <div class="circuit-km-note">📌 सुझाव: अंबाजी से आबू सिर्फ 45 km है; 2 दिन के ट्रिप में माताजी के दर्शन और हिल स्टेशन दोनों का आनंद लें।</div>
+        </div>
+
+        <!-- Circuit 4: Sarangpur - Chotila -->
+        <div class="circuit-box">
+          <div class="circuit-header">
+            <div class="circuit-title">4. सारंगपुर कष्टभंजन हनुमानजी • चोटिला शक्तिपीठ सर्किट</div>
+            <span class="circuit-time-badge">⏱️ ~3–3.5 घंटे (सारंगपुर तक)</span>
+          </div>
+          <div class="circuit-chain">अहमदाबाद (0 km) ➔ सारंगपुर (155 km) ➔ चोटिला चामुंडा माता (+85 km) ➔ वीरपुर जलाराम बापा (+95 km) ➔ अहमदाबाद वापसी (~275 km)</div>
+          <div class="circuit-spots">
+            • <strong>सारंगपुर (बोटाद):</strong> श्री कष्टभंजन देव हनुमानजी मंदिर व भव्य भोजनशाला (0 km), BAPS स्वामीनारायण मंदिर (1.5 km)।<br>
+            • <strong>चोटिला (+85 km):</strong> श्री चामुंडा माताजी पहाड़ी मंदिर (लगभग 650 सीढ़ियां), जलाराम मंदिर चोटिला (2 km)।<br>
+            • <strong>आगे का बोनस रूट:</strong> यदि 1 रात रुकें तो वीरपुर जलाराम बापा मंदिर, खोडलधाम कागवड (+70 km) या जूनागढ़ गिरनार भी जुड़ सकता है।
+          </div>
+          <div class="circuit-km-note">📌 सुझाव: सारंगपुर + चोटिला सिर्फ ~420–450 km में सेम-डे (1 दिन के राउंड ट्रिप) में आराम से पूरा हो जाता है!</div>
+        </div>
+
+        <!-- Circuit 5: Dwarka - Somnath -->
+        <div class="circuit-box">
+          <div class="circuit-header">
+            <div class="circuit-title">5. द्वारका • सोमनाथ ज्योतिर्लिंग • सासन गिर सर्किट</div>
+            <span class="circuit-time-badge">⏱️ ~8–8.5 घंटे (द्वारका तक)</span>
+          </div>
+          <div class="circuit-chain">अहमदाबाद (0 km) ➔ द्वारका (440 km) ➔ पोरबंदर (+105 km) ➔ सोमनाथ (+130 km) ➔ सासन गिर (+45 km) ➔ अहमदाबाद वापसी (~380 km)</div>
+          <div class="circuit-spots">
+            • <strong>द्वारका (लोकल ~55 km):</strong> द्वारकाधीश जगत मंदिर (0 km), गोमती घाट व सुदामा सेतु (0.5 km), रुक्मिणी देवी मंदिर (2 km), नागेश्वर ज्योतिर्लिंग (17 km), बेट द्वारका सुदर्शन सेतु से (32 km)।<br>
+            • <strong>सोमनाथ (लोकल ~15 km):</strong> श्री सोमनाथ ज्योतिर्लिंग (0 km), भालका तीर्थ (4 km), त्रिवेणी संगम (1.5 km), गीता मंदिर (2 km)।<br>
+            • <strong>बोनस पॉइंट्स:</strong> पोरबंदर सुदामा मंदिर व कीर्ति मंदिर (रास्ते में), तथा सासन गिर लायन सफारी (सोमनाथ से +45 km)।
+          </div>
+          <div class="circuit-km-note">📌 सुझाव: यह पूरा सौराष्ट्र दर्शन 3 से 4 दिन (कुल ~1,150–1,250 km) में बेहद आराम से होता है।</div>
+        </div>
+
+        <!-- Circuit 6: Dakor - Pavagadh - SOU -->
+        <div class="circuit-box">
+          <div class="circuit-header">
+            <div class="circuit-title">6. डाकोर • पावागढ़ • स्टैच्यू ऑफ यूनिटी (SOU) सर्किट</div>
+            <span class="circuit-time-badge">⏱️ ~2 घंटे (डाकोर) | ~3.5 घंटे (SOU)</span>
+          </div>
+          <div class="circuit-chain">अहमदाबाद (0 km) ➔ डाकोर (90 km) ➔ पावागढ़ (+55 km) ➔ वडोदरा (+45 km) ➔ स्टैच्यू ऑफ यूनिटी (+90 km) ➔ अहमदाबाद वापसी (~200 km)</div>
+          <div class="circuit-spots">
+            • <strong>डाकोर व पावागढ़:</strong> श्री रणछोड़रायजी मंदिर व गोमती तालाब (डाकोर), पावागढ़ महाकाली शक्तिपीठ रोप-वे व चांपानेर हेरिटेज पार्क।<br>
+            • <strong>स्टैच्यू ऑफ यूनिटी (लोकल ~25 km):</strong> सरदार पटेल प्रतिमा, जंगल सफारी, वैली ऑफ फ्लावर्स, सरदार सरोवर डैम व्यू पॉइंट, शाम का लेजर शो (7:30 PM)।<br>
+            • <strong>वडोदरा बोनस:</strong> लक्ष्मी विलास पैलेस, सयाजी बाग व EME मंदिर।
+          </div>
+          <div class="circuit-km-note">📌 सुझाव: डाकोर + पावागढ़ 1 दिन में (~310 km), या SOU जोड़कर 2 दिन का शानदार फैमिली पैकेज बनता है।</div>
+        </div>
+
+        <!-- Circuit 7: Shamlaji - Polo Forest -->
+        <div class="circuit-box">
+          <div class="circuit-header">
+            <div class="circuit-title">7. शामलाजी • पोलो फॉरेस्ट • ईडर गढ़ 1-डे नेचर टूर</div>
+            <span class="circuit-time-badge">⏱️ ~2.5 घंटे (शामलाजी तक)</span>
+          </div>
+          <div class="circuit-chain">अहमदाबाद (0 km) ➔ शामलाजी मंदिर (130 km) ➔ पोलो फॉरेस्ट (+45 km) ➔ ईडर गढ़ (+40 km) ➔ अहमदाबाद वापसी (~115 km)</div>
+          <div class="circuit-spots">
+            • <strong>प्रमुख स्थल:</strong> शामलाजी विष्णु मंदिर व मेश्वो डैम, पोलो फॉरेस्ट के प्राचीन मंदिर व हरियाली ट्रेक, तथा ऐतिहासिक ईडर गढ़।
+          </div>
+          <div class="circuit-km-note">📌 सुझाव: कुल ~330 km का यह पूरा ट्रिप 1 दिन के राउंड ट्रिप पैकेज (₹3,900 + टोल) में कवर हो जाता है।</div>
+        </div>
+
+        <!-- Circuit 8: Ahmedabad Local Darshan -->
+        <div class="circuit-box">
+          <div class="circuit-header">
+            <div class="circuit-title">8. अहमदाबाद व गांधीनगर फुल-डे लोकल दर्शन</div>
+            <span class="circuit-time-badge">⏱️ 8 से 12 घंटे लोकल पैकेज</span>
+          </div>
+          <div class="circuit-chain">गांधीनगर अक्षरधाम ➔ अडालज स्टेपवेल ➔ साबरमती आश्रम ➔ अटल ब्रिज व रिवरफ्रंट ➔ कांकरिया लेक ➔ साइंस सिटी</div>
+          <div class="circuit-spots">
+            • <strong>8 घंटे / 80 km पैकेज (₹1,800):</strong> साबरमती गांधी आश्रम, अटल फुट ब्रिज व रिवरफ्रंट, सीदी सैयद जाली, हठीसिंह जैन मंदिर, कांकरिया लेक व इस्कॉन मंदिर।<br>
+            • <strong>12 घंटे / 120 km पैकेज (₹2,500):</strong> उपरोक्त सभी स्थलों के साथ गांधीनगर अक्षरधाम मंदिर, अडालज की वाव (स्टेपवेल), त्रिमंदिर अडालज और गुजरात साइंस सिटी।
+          </div>
+          <div class="circuit-km-note">📌 सुझाव: बाहर से आने वाले मेहमानों व परिवार के लिए 12 घंटे / 120 km पैकेज सबसे बेस्ट रहता है।</div>
+        </div>
+      </div>
+    </div>
+
     <!-- All-India / Multi-State Tour Packages -->
     <div class="card">
       <div class="card-title" style="color: #6366f1;" id="tourHead">
@@ -631,32 +843,32 @@
           <div class="route-tag">MP दर्शन • 2 से 3 दिन पैकेज</div>
         </div>
         <div class="route-item" style="border-left: 3px solid #f59e0b;">
-          <div class="route-dest">ओंकारेश्वर ज्योतिर्लिंग & इंदौर</div>
-          <div class="route-tag">MP दर्शन • बेस्ट फैमिली टूर</div>
+          <div class="route-dest">ओंकारेश्वर, ममलेश्वर & महेश्वर</div>
+          <div class="route-tag">MP दर्शन • नर्मदा घाट टूर</div>
         </div>
         <div class="route-item" style="border-left: 3px solid #ec4899;">
-          <div class="route-dest">माउंट आबू & गुरु शिखर</div>
-          <div class="route-tag">राजस्थान • 2 दिन वीकेंड टूर</div>
+          <div class="route-dest">अंबाजी & माउंट आबू कॉम्बो</div>
+          <div class="route-tag">गुजरात-राजस्थान • 2 दिन टूर</div>
         </div>
         <div class="route-item" style="border-left: 3px solid #ec4899;">
-          <div class="route-dest">उदयपुर & नाथद्वारा (श्रीनाथजी)</div>
-          <div class="route-tag">राजस्थान • 3 दिन रॉयल टूर</div>
+          <div class="route-dest">उदयपुर, एकलिंगजी & नाथद्वारा</div>
+          <div class="route-tag">राजस्थान • 2 से 3 दिन टूर</div>
         </div>
         <div class="route-item" style="border-left: 3px solid #10b981;">
-          <div class="route-dest">द्वारका - सोमनाथ ज्योतिर्लिंग</div>
-          <div class="route-tag">गुजरात दर्शन • 3-4 दिन टूर</div>
-        </div>
-        <div class="route-item" style="border-left: 3px solid #10b981;">
-          <div class="route-dest">स्टैच्यू ऑफ यूनिटी (SOU)</div>
-          <div class="route-tag">गुजरात • 1 दिन की बेस्ट ट्रिप</div>
-        </div>
-        <div class="route-item" style="border-left: 3px solid #10b981;">
-          <div class="route-dest">अंबाजी शक्तिपीठ दर्शन</div>
+          <div class="route-dest">सारंगपुर हनुमानजी & चोटिला</div>
           <div class="route-tag">गुजरात • सेम डे रिटर्न</div>
         </div>
+        <div class="route-item" style="border-left: 3px solid #10b981;">
+          <div class="route-dest">द्वारका - सोमनाथ - सासन गिर</div>
+          <div class="route-tag">सौराष्ट्र दर्शन • 3-4 दिन टूर</div>
+        </div>
+        <div class="route-item" style="border-left: 3px solid #10b981;">
+          <div class="route-dest">डाकोर, पावागढ़ & SOU</div>
+          <div class="route-tag">गुजरात • 1 से 2 दिन पैकेज</div>
+        </div>
         <div class="route-item" style="border-left: 3px solid #2563eb;">
-          <div class="route-dest">अहमदाबाद एयरपोर्ट ट्रांसफर</div>
-          <div class="route-tag">₹499 से शुरू (15 किमी तक)</div>
+          <div class="route-dest">अहमदाबाद फुल-डे दर्शन</div>
+          <div class="route-tag">8 से 12 घंटे लोकल पैकेज</div>
         </div>
       </div>
     </div>
@@ -772,65 +984,11 @@
         o4Sub: "रात 10:00 बजे के बाद या रात्रि विश्राम",
         o4Price: "₹400 / रात",
         routePkgHead: "📍 प्रमुख आउटस्टेशन व रूट पैकेज (अहमदाबाद से)",
-        routeDetailList: `
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• 150 किमी तक कोई भी वन-वे ड्रॉप (वडोदरा, आणंद, मेहसाणा आदि) <span class="pkg-badge">No DA</span></span><span class="route-detail-fare">₹19 / किमी</span></div>
-            <div class="route-detail-sub">(उदाहरण: अहमदाबाद से वडोदरा ~115–125 किमी = लगभग <strong>₹2,185 से ₹2,375*</strong> | पिकअप से ड्रॉप तक वास्तविक मीटर दूरी के अनुसार किराया लगेगा — <strong>इसमें अलग से कोई ड्राइवर भत्ता (DA) नहीं लगेगा</strong> | टोल टैक्स व पार्किंग अतिरिक्त देय होंगे)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से वडोदरा और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹3,900*</span></div>
-            <div class="route-detail-sub">(राउंड ट्रिप न्यूनतम 300 किमी/दिन @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर अलाउंस | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी (One-Way / सिंगल ट्रिप)</span><span class="route-detail-fare">₹3,900*</span></div>
-            <div class="route-detail-sub">(न्यूनतम 300 किमी नियम @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह 150 किमी से अधिक की सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 300 किमी का भाड़ा लगता है</strong> | टोल टैक्स व पार्किंग अतिरिक्त देय होंगे)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹5,100*</span></div>
-            <div class="route-detail-sub">(कुल ~400 किमी @ ₹12/किमी = ₹4,800 + ₹300 ड्राइवर अलाउंस | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से उदयपुर (One-Way / सिंगल ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹4,200*</span></div>
-            <div class="route-detail-sub">(लगभग 260 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (325 किमी @ ₹12/किमी = ₹3,900) + ₹300 ड्राइवर भत्ता लागू</strong> | टोल टैक्स, राजस्थान बॉर्डर टैक्स और पार्किंग अतिरिक्त देय होंगे)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से उदयपुर और वापसी (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹7,500* से शुरू</span></div>
-            <div class="route-detail-sub">(2 दिन / 600 किमी औसत @ ₹12/किमी = ₹7,200 + 1 दिन DA ₹300 से शुरू | 600 किमी से अधिक चलने पर ₹12/किमी, नाइट चार्ज ₹400/रात, टोल व राजस्थान बॉर्डर टैक्स अतिरिक्त)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से माउंट आबू (One-Way / सिंगल ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹3,900*</span></div>
-            <div class="route-detail-sub">(लगभग 225 किमी दूरी — <strong>न्यूनतम 300 किमी सिंगल ट्रिप पैकेज @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता</strong> | टोल टैक्स, राजस्थान बॉर्डर टैक्स व आबू एंट्री पार्किंग अतिरिक्त देय होंगे)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से माउंट आबू और वापसी (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹7,500* से शुरू</span></div>
-            <div class="route-detail-sub">(2 दिन / 600 किमी औसत @ ₹12/किमी = ₹7,200 + ड्राइवर अलाउंस | 600 किमी से अधिक चलने पर ₹12/किमी, नाइट चार्ज ₹400/रात, टोल व राजस्थान बॉर्डर टैक्स अतिरिक्त)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से राजकोट या सूरत (One-Way) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹3,900*</span></div>
-            <div class="route-detail-sub">(लगभग 220–265 किमी दूरी — <strong>सिंगल ट्रिप 300 किमी पैकेज @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता</strong> | टोल टैक्स व पार्किंग वास्तविक रसीद के अनुसार देय)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से राजकोट या सूरत (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹6,300*</span></div>
-            <div class="route-detail-sub">(सेम-डे वापसी ~500 किमी @ ₹12/किमी = ₹6,000 + ₹300 ड्राइवर अलाउंस | टोल टैक्स व पार्किंग वास्तविक रसीद के अनुसार देय)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से उज्जैन (One-Way / सिंगल ट्रिप)</span><span class="route-detail-fare">₹6,300*</span></div>
-            <div class="route-detail-sub">(लगभग 400 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (500 किमी @ ₹12/किमी = ₹6,000) + ₹300 ड्राइवर भत्ता लगता है</strong> | टोल टैक्स, MP बॉर्डर टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से उज्जैन और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹10,200* से शुरू</span></div>
-            <div class="route-detail-sub">(कुल ~800 किमी @ ₹12/किमी = ₹9,600 + 2 दिन का अलाउंस ₹600 | नाइट चार्ज ₹400/रात, टोल टैक्स, MP बॉर्डर टैक्स व पार्किंग इस पैकेज में शामिल नहीं हैं)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से इंदौर (One-Way / सिंगल ट्रिप)</span><span class="route-detail-fare">₹6,300*</span></div>
-            <div class="route-detail-sub">(लगभग 400 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (500 किमी @ ₹12/किमी = ₹6,000) + ₹300 ड्राइवर भत्ता लगता है</strong> | टोल टैक्स, MP बॉर्डर टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
-          </li>
-          <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से इंदौर और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹10,200* से शुरू</span></div>
-            <div class="route-detail-sub">(कुल ~800 किमी @ ₹12/किमी = ₹9,600 + 2 दिन का अलाउंस ₹600 | नाइट चार्ज ₹400/रात, टोल टैक्स, MP बॉर्डर टैक्स व पार्किंग इस पैकेज में शामिल नहीं हैं)</div>
-          </li>
-        `,
+        routeDetailList: document.getElementById('routeDetailList').innerHTML,
         multiDayNote: "<strong>📌 3 दिन / 2 रात की यात्रा का उदाहरण:</strong> यदि आप पहले दिन जाते हैं, रात को वहां रुकते हैं और तीसरे दिन वापस आते हैं, तो पहले दिन का डे अलाउंस (₹300), दोनों रातों का नाइट चार्ज (₹400 × 2 = ₹800), दूसरे दिन का डे अलाउंस (₹300) और तीसरे दिन वापसी का डे अलाउंस (₹300) — यानी कुल <strong>3 दिन का DA (₹900) + 2 रात का नाइट चार्ज (₹800)</strong> लागू होगा।",
+        guideHead: "🧭 स्मार्ट टूर गाइड: यात्रा समय, आसपास के स्थल व दूरी चार्ट",
+        guideIntro: "<strong>💡 कस्टमर के लिए विशेष सुविधा:</strong> कमर्शियल गाड़ी की <strong>80 km/h स्पीड लिमिट</strong> व टी-ब्रेक के अनुसार नीचे हर रूट का सही ड्राइविंग समय दिया गया है। साथ ही, आप अपनी मुख्य यात्रा में सिर्फ <strong>40–80 किमी</strong> जोड़कर पास के प्रसिद्ध स्थल भी आसानी से घूम सकते हैं:",
+        guideCircuits: document.getElementById('guideCircuitsContainer').innerHTML,
         tourHead: "🏛️ लोकप्रिय तीर्थ एवं टूर पैकेज (अहमदाबाद से)",
         revHead: "⭐ ग्राहकों के अनुभव (Customer Reviews)",
         faqHead: "❓ अक्सर पूछे जाने वाले सवाल (FAQ)",
@@ -949,6 +1107,58 @@
           </li>
         `,
         multiDayNote: "<strong>📌 3 દિવસ / 2 રાતની મુસાફરીનું ઉદાહરણ:</strong> જો તમે પહેલા દિવસે જાઓ છો, રાત્રે ત્યાં રોકાઓ છો અને ત્રીજા દિવસે પરત આવો છો, તો કુલ <strong>3 દિવસનું DA (₹300 × 3 = ₹900)</strong> અને <strong>2 રાતનો નાઈટ ચાર્જ (₹400 × 2 = ₹800)</strong> લાગુ પડશે.",
+        guideHead: "🧭 સ્માર્ટ ટૂર ગાઈડ: મુસાફરી સમય, આસપાસના સ્થળો અને અંતર ચાર્ટ",
+        guideIntro: "<strong>💡 ગ્રાહકો માટે ખાસ સુવિધા:</strong> કોમર્શિયલ ગાડીની <strong>80 km/h સ્પીડ લિમિટ</strong> અને બ્રેક મુજબ દરેક રૂટનો અંદાજિત ડ્રાઈવિંગ સમય નીચે મુજબ છે. ઉપરાંત, ફક્ત <strong>40–80 કિમી</strong> ઉમેરીને નજીકના પ્રખ્યાત સ્થળો પણ ફરી શકાય છે:",
+        guideCircuits: `
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">1. મધ્ય પ્રદેશ જ્યોતિર્લિંગ અને નર્મદા ઘાટ સર્કિટ</div><span class="circuit-time-badge">⏱️ ~7.5–8 કલાક (ઉજ્જૈન)</span></div>
+            <div class="circuit-chain">અમદાવાદ (0 km) ➔ ઉજ્જૈન (400 km) ➔ ઈન્દોર (+55 km) ➔ ઓમકારેશ્વર-મમલેશ્વર (+80 km) ➔ મહેશ્વર (+65 km) ➔ અમદાવાદ પરત (~380 km)</div>
+            <div class="circuit-spots">• <strong>ઉજ્જૈન (લોકલ ~30 km):</strong> મહાકાલેશ્વર અને મહાકાલ લોક (0 km), હરસિદ્ધિ માતા અને બડે ગણપતિ (1 km), રામ ઘાટ (1.5 km), ચિંતામણ ગણેશ (6 km), મંગલનાથ (6.5 km), કાલ ભૈરવ (7 km), સાંદીપની આશ્રમ (7.5 km).<br>• <strong>ઈન્દોર (+55 km | લોકલ ~20 km):</strong> ખજરાના ગણેશ (5 km), રાજવાડા પેલેસ (0 km), લાલ બાગ પેલેસ (4 km), સરાફા બજાર અને 56 દુકાન.<br>• <strong>ઓમકારેશ્વર-મમલેશ્વર (+80 km):</strong> શ્રી ઓમકારેશ્વર જ્યોતિર્લિંગ (0 km), મમલેશ્વર જ્યોતિર્લિંગ (1 km), નર્મદા-કાવેરી સંગમ (2 km).<br>• <strong>મહેશ્વર બોનસ (+65 km):</strong> અહિલ્યા કિલ્લો, ભવ્ય નર્મદા ઘાટ (ફિલ્મ શૂટિંગ સ્થળ), સહસ્ત્રધારા ધોધ (4 km).</div>
+            <div class="circuit-km-note">📌 સૂચન: 2 થી 3 દિવસની રાઉન્ડ ટ્રિપમાં આ ચારેય શહેરો (~980–1,050 km) સરળતાથી ફરી શકાય છે.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">2. ઉદયપુર • એકલિંગજી • નાથદ્વારા રોયલ અને ભક્તિ સર્કિટ</div><span class="circuit-time-badge">⏱️ ~5–5.5 કલાક (ઉદયપુર)</span></div>
+            <div class="circuit-chain">અમદાવાદ (0 km) ➔ ઉદયપુર (260 km) ➔ એકલિંગજી (+22 km) ➔ નાથદ્વારા (+26 km) ➔ હલ્દીઘાટી (+18 km) ➔ અમદાવાદ પરત (~305 km)</div>
+            <div class="circuit-spots">• <strong>ઉદયપુર સિટી (લોકલ ~35 km):</strong> પિછોલા લેક અને સિટી પેલેસ (0 km), જગદીશ મંદિર (0.5 km), ફતેહ સાગર લેક (4 km), સહેલિયોં કી બાડી (5 km), કરણી માતા રોપ-વે (3 km), સજ્જનગઢ પેલેસ (9 km).<br>• <strong>એકલિંગજી અને નાથદ્વારા (+48 km):</strong> શ્રી એકલિંગજી મહાદેવ મંદિર (22 km), શ્રીનાથજી મંદિર નાથદ્વારા (26 km), વિશ્વાસ સ્વરૂપમ શિવ પ્રતિમા (2 km).<br>• <strong>બોનસ પોઈન્ટ્સ:</strong> હલ્દીઘાટી સ્મારક (18 km) અથવા કુંભલગઢ કિલ્લો (+50 km).</div>
+            <div class="circuit-km-note">📌 સૂચન: 2 થી 3 દિવસમાં ઉદયપુર સાથે એકલિંગજી અને શ્રીનાથજીના દર્શન આરામથી થઈ જાય છે.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">3. અંબાજી શક્તિપીઠ • માઉન્ટ આબુ • મહુડી સર્કિટ</div><span class="circuit-time-badge">⏱️ ~3.5–4 કલાક (અંબાજી)</span></div>
+            <div class="circuit-chain">અમદાવાદ (0 km) ➔ મહુડી (+55 km) ➔ તારંગા હિલ્સ (+65 km) ➔ અંબાજી (+55 km) ➔ માઉન્ટ આબુ (+45 km) ➔ અમદાવાદ પરત (~225 km)</div>
+            <div class="circuit-spots">• <strong>અંબાજી (લોકલ ~15 km):</strong> શ્રી આરાસુરી અંબાજી માતા મંદિર (0 km), ગબ્બર હિલ અને રોપ-વે (4 km), કોટેશ્વર મહાદેવ (6 km), કૈલાશ ટેકરી (2 km).<br>• <strong>માઉન્ટ આબુ બોનસ (+45 km | લોકલ ~35 km):</strong> નક્કી લેક (0 km), દિલવાડા જૈન મંદિર (2.5 km), અચલગઢ કિલ્લો (11 km), ગુરુ શિખર (15 km), સનસેટ પોઈન્ટ (2 km).</div>
+            <div class="circuit-km-note">📌 સૂચન: અંબાજીથી આબુ માત્ર 45 km છે; 2 દિવસમાં માતાજીના દર્શન અને હિલ સ્ટેશન બંનેનો આનંદ લો.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">4. સાળંગપુર કષ્ટભંજન હનુમાનજી • ચોટીલા શક્તિપીઠ સર્કિટ</div><span class="circuit-time-badge">⏱️ ~3–3.5 કલાક (સાળંગપુર)</span></div>
+            <div class="circuit-chain">અમદાવાદ (0 km) ➔ સાળંગપુર (155 km) ➔ ચોટીલા ચામુંડા માતા (+85 km) ➔ વીરપુર જલારામ બાપા (+95 km) ➔ અમદાવાદ પરત (~275 km)</div>
+            <div class="circuit-spots">• <strong>સાળંગપુર (બોટાદ):</strong> શ્રી કષ્ટભંજન દેવ હનુમાનજી મંદિર અને ભોજનાલય (0 km), BAPS સ્વામિનારાયણ મંદિર (1.5 km).<br>• <strong>ચોટીલા (+85 km):</strong> શ્રી ચામુંડા માતાજી ડુંગર મંદિર, જલારામ મંદિર ચોટીલા (2 km).<br>• <strong>બોનસ રૂટ:</strong> 1 રાત રોકાણ સાથે વીરપુર જલારામ બાપા, ખોડલધામ કાગવડ (+70 km) અથવા જૂનાગઢ પણ જોડી શકાય.</div>
+            <div class="circuit-km-note">📌 સૂચન: સાળંગપુર + ચોટીલા ફક્ત ~420–450 km માં 1 દિવસની રાઉન્ડ ટ્રિપમાં પૂર્ણ થઈ જાય છે!</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">5. દ્વારકા • સોમનાથ જ્યોતિર્લિંગ • સાસણ ગીર સર્કિટ</div><span class="circuit-time-badge">⏱️ ~8–8.5 કલાક (દ્વારકા)</span></div>
+            <div class="circuit-chain">અમદાવાદ (0 km) ➔ દ્વારકા (440 km) ➔ પોરબંદર (+105 km) ➔ સોમનાથ (+130 km) ➔ સાસણ ગીર (+45 km) ➔ અમદાવાદ પરત (~380 km)</div>
+            <div class="circuit-spots">• <strong>દ્વારકા (લોકલ ~55 km):</strong> દ્વારકાધીશ જગત મંદિર (0 km), ગોમતી ઘાટ અને સુદામા સેતુ (0.5 km), રુક્મિણી મંદિર (2 km), નાગેશ્વર જ્યોતિર્લિંગ (17 km), બેટ દ્વારકા (32 km).<br>• <strong>સોમનાથ (લોકલ ~15 km):</strong> શ્રી સોમનાથ જ્યોતિર્લિંગ (0 km), ભાલકા તીર્થ (4 km), ત્રિવેણી સંગમ (1.5 km).<br>• <strong>બોનસ:</strong> પોરબંદર કીર્તિ મંદિર અને સાસણ ગીર લાયન સફારી (+45 km).</div>
+            <div class="circuit-km-note">📌 સૂચન: આ સંપૂર્ણ સૌરાષ્ટ્ર દર્શન 3 થી 4 દિવસ (~1,150–1,250 km) માં આરામથી થાય છે.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">6. ડાકોર • પાવાગઢ • સ્ટેચ્યુ ઓફ યુનિટી (SOU) સર્કિટ</div><span class="circuit-time-badge">⏱️ ~2 કલાક (ડાકોર) | ~3.5 કલાક (SOU)</span></div>
+            <div class="circuit-chain">અમદાવાદ (0 km) ➔ ડાકોર (90 km) ➔ પાવાગઢ (+55 km) ➔ વડોદરા (+45 km) ➔ સ્ટેચ્યુ ઓફ યુનિટી (+90 km) ➔ અમદાવાદ પરત (~200 km)</div>
+            <div class="circuit-spots">• <strong>ડાકોર અને પાવાગઢ:</strong> શ્રી રણછોડરાયજી મંદિર, પાવાગઢ મહાકાળી શક્તિપીઠ રોપ-વે અને ચાંપાનેર.<br>• <strong>સ્ટેચ્યુ ઓફ યુનિટી (લોકલ ~25 km):</strong> સરદાર પટેલ પ્રતિમા, જંગલ સફારી, વેલી ઓફ ફ્લાવર્સ, ડેમ વ્યૂ પોઈન્ટ, સાંજનો લેઝર શો (7:30 PM).<br>• <strong>વડોદરા બોનસ:</strong> લક્ષ્મી વિલાસ પેલેસ, સયાજી બાગ અને EME મંદિર.</div>
+            <div class="circuit-km-note">📌 સૂચન: ડાકોર + પાવાગઢ 1 દિવસમાં (~310 km), અથવા SOU સાથે 2 દિવસનું ઉત્તમ ફેમિલી પેકેજ બને છે.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">7. શામળાજી • પોલો ફોરેસ્ટ • ઈડર ગઢ 1-ડે નેચર ટૂર</div><span class="circuit-time-badge">⏱️ ~2.5 કલાક (શામળાજી)</span></div>
+            <div class="circuit-chain">અમદાવાદ (0 km) ➔ શામળાજી મંદિર (130 km) ➔ પોલો ફોરેસ્ટ (+45 km) ➔ ઈડર ગઢ (+40 km) ➔ અમદાવાદ પરત (~115 km)</div>
+            <div class="circuit-spots">• <strong>મુખ્ય સ્થળો:</strong> શામળાજી વિષ્ણુ મંદિર અને મેશ્વો ડેમ, પોલો ફોરેસ્ટના પ્રાચીન મંદિરો, અને ઐતિહાસિક ઈડર ગઢ.</div>
+            <div class="circuit-km-note">📌 સૂચન: કુલ ~330 km ની આ ટ્રિપ 1 દિવસના રાઉન્ડ ટ્રિપ પેકેજ (₹3,900 + ટોલ) માં પૂર્ણ થાય છે.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">8. અમદાવાદ અને ગાંધીનગર ફુલ-ડે લોકલ દર્શન</div><span class="circuit-time-badge">⏱️ 8 થી 12 કલાક લોકલ પેકેજ</span></div>
+            <div class="circuit-chain">ગાંધીનગર અક્ષરધામ ➔ અડાલજની વાવ ➔ સાબરમતી આશ્રમ ➔ અટલ બ્રિજ અને રિવરફ્રન્ટ ➔ કાંકરિયા લેક ➔ સાયન્સ સિટી</div>
+            <div class="circuit-spots">• <strong>8 કલાક / 80 km પેકેજ (₹1,800):</strong> સાબરમતી ગાંધી આશ્રમ, અટલ ફૂટ બ્રિજ, સીદી સૈયદની જાળી, હઠીસિંહ દેરાસર, કાંકરિયા લેક અને ઈસ્કોન મંદિર.<br>• <strong>12 કલાક / 120 km પેકેજ (₹2,500):</strong> ઉપરના તમામ સ્થળો સાથે ગાંધીનગર અક્ષરધામ મંદિર, અડાલજ સ્ટેપવેલ, ત્રિમંદિર અને ગુજરાત સાયન્સ સિટી.</div>
+            <div class="circuit-km-note">📌 સૂચન: બહારથી આવતા મહેમાનો અને પરિવાર માટે 12 કલાક / 120 km પેકેજ સૌથી શ્રેષ્ઠ છે.</div>
+          </div>
+        `,
         tourHead: "🏛️ લોકપ્રિય યાત્રા પેકેજ (અમદાવાદથી)",
         revHead: "⭐ ગ્રાહકોના અનુભવ (Customer Reviews)",
         faqHead: "❓ વારંવાર પૂછાતા પ્રશ્નો (FAQ)",
@@ -1067,6 +1277,58 @@
           </li>
         `,
         multiDayNote: "<strong>📌 3 Days / 2 Nights Trip Example:</strong> If you depart on Day 1, stay 2 nights, and return on Day 3, you pay for <strong>3 Days DA (₹300 × 3 = ₹900)</strong> plus <strong>2 Nights Stay Charge (₹400 × 2 = ₹800)</strong>.",
+        guideHead: "🧭 Smart Trip Planner: Drive Time, Nearby Combos & Distance Chart",
+        guideIntro: "<strong>💡 Helpful Travel Guide:</strong> Based on the commercial <strong>80 km/h speed limit</strong> and tea breaks, here are realistic one-way driving times along with nearby bonus spots within <strong>40–80 km</strong> so your family can explore more:",
+        guideCircuits: `
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">1. MP Jyotirlinga & Narmada Ghats Circuit</div><span class="circuit-time-badge">⏱️ ~7.5–8 hrs (to Ujjain)</span></div>
+            <div class="circuit-chain">Ahmedabad (0 km) ➔ Ujjain (400 km) ➔ Indore (+55 km) ➔ Omkareshwar-Mamleshwar (+80 km) ➔ Maheshwar (+65 km) ➔ Return (~380 km)</div>
+            <div class="circuit-spots">• <strong>Ujjain (Local ~30 km):</strong> Mahakaleshwar & Mahakal Lok (0 km), Harsiddhi Mata & Bade Ganpati (1 km), Ram Ghat (1.5 km), Chintaman Ganesh (6 km), Mangalnath (6.5 km), Kal Bhairav (7 km), Sandipani Ashram (7.5 km).<br>• <strong>Indore (+55 km | Local ~20 km):</strong> Khajrana Ganesh (5 km), Rajwada Palace (0 km), Lal Bagh Palace (4 km), Sarafa Bazaar & 56 Dukan.<br>• <strong>Omkareshwar-Mamleshwar (+80 km):</strong> Omkareshwar Jyotirlinga (0 km), Mamleshwar Jyotirlinga (across river - 1 km), Narmada-Kaveri Sangam (2 km).<br>• <strong>Maheshwar Bonus (+65 km):</strong> Ahilya Fort, Narmada Ghats (film shooting site), Sahastradhara Falls (4 km).</div>
+            <div class="circuit-km-note">📌 Tip: Covers all 4 cities (~980–1,050 km total) comfortably in a 2 to 3-day round trip.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">2. Udaipur • Eklingji • Nathdwara Royal & Bhakti Circuit</div><span class="circuit-time-badge">⏱️ ~5–5.5 hrs (to Udaipur)</span></div>
+            <div class="circuit-chain">Ahmedabad (0 km) ➔ Udaipur (260 km) ➔ Eklingji (+22 km) ➔ Nathdwara (+26 km) ➔ Haldighati (+18 km) ➔ Return (~305 km)</div>
+            <div class="circuit-spots">• <strong>Udaipur City (Local ~35 km):</strong> Lake Pichola & City Palace (0 km), Jagdish Temple (0.5 km), Fateh Sagar Lake (4 km), Saheliyon Ki Bari (5 km), Karni Mata Ropeway (3 km), Monsoon Palace (9 km).<br>• <strong>Eklingji & Nathdwara (+48 km):</strong> Shri Eklingji Mahadev Temple (22 km from Udaipur), Shrinathji Temple Nathdwara (26 km ahead), Statue of Belief (2 km).<br>• <strong>Bonus Points:</strong> Haldighati Museum (18 km) or Kumbhalgarh Fort (+50 km).</div>
+            <div class="circuit-km-note">📌 Tip: Easily covered in 2 to 3 days with minimal extra highway distance.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">3. Ambaji Shaktipeeth • Mount Abu • Mahudi Circuit</div><span class="circuit-time-badge">⏱️ ~3.5–4 hrs (to Ambaji)</span></div>
+            <div class="circuit-chain">Ahmedabad (0 km) ➔ Mahudi (+55 km) ➔ Taranga Hills (+65 km) ➔ Ambaji (+55 km) ➔ Mount Abu (+45 km) ➔ Return (~225 km)</div>
+            <div class="circuit-spots">• <strong>Ambaji (Local ~15 km):</strong> Shri Arasuri Ambaji Mata Temple (0 km), Gabbar Hill & Ropeway (4 km), Koteshwar Mahadev (6 km), Kailash Tekri (2 km).<br>• <strong>Mount Abu Bonus (+45 km | Local ~35 km):</strong> Nakki Lake (0 km), Dilwara Jain Temples (2.5 km), Achalgarh Fort (11 km), Guru Shikhar (15 km), Sunset Point (2 km).</div>
+            <div class="circuit-km-note">📌 Tip: Mount Abu is just 45 km from Ambaji—combine temple darshan and hill station in 2 days!</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">4. Sarangpur Kashtabhanjan Hanumanji • Chotila Circuit</div><span class="circuit-time-badge">⏱️ ~3–3.5 hrs (to Sarangpur)</span></div>
+            <div class="circuit-chain">Ahmedabad (0 km) ➔ Sarangpur (155 km) ➔ Chotila Chamunda Mata (+85 km) ➔ Virpur Jalaram Bapa (+95 km) ➔ Return (~275 km)</div>
+            <div class="circuit-spots">• <strong>Sarangpur (Botad):</strong> Shri Kashtabhanjan Dev Hanumanji Temple (0 km), BAPS Swaminarayan Mandir (1.5 km).<br>• <strong>Chotila (+85 km):</strong> Shri Chamunda Mataji Hill Temple, Jalaram Temple Chotila (2 km).<br>• <strong>Extended Bonus:</strong> Add Virpur Jalaram Bapa, Khodaldham Kagvad (+70 km), or Junagadh with an overnight stay.</div>
+            <div class="circuit-km-note">📌 Tip: Sarangpur + Chotila (~420–450 km total) fits cleanly into a same-day round trip!</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">5. Dwarka • Somnath Jyotirlinga • Sasan Gir Circuit</div><span class="circuit-time-badge">⏱️ ~8–8.5 hrs (to Dwarka)</span></div>
+            <div class="circuit-chain">Ahmedabad (0 km) ➔ Dwarka (440 km) ➔ Porbandar (+105 km) ➔ Somnath (+130 km) ➔ Sasan Gir (+45 km) ➔ Return (~380 km)</div>
+            <div class="circuit-spots">• <strong>Dwarka (Local ~55 km):</strong> Dwarkadhish Temple (0 km), Gomti Ghat & Sudama Setu (0.5 km), Rukmini Temple (2 km), Nageshwar Jyotirlinga (17 km), Bet Dwarka via Sudarshan Setu (32 km).<br>• <strong>Somnath (Local ~15 km):</strong> Somnath Jyotirlinga (0 km), Bhalka Tirth (4 km), Triveni Sangam (1.5 km).<br>• <strong>Bonus:</strong> Porbandar Kirti Mandir & Sasan Gir Lion Safari (+45 km).</div>
+            <div class="circuit-km-note">📌 Tip: Complete Saurashtra circuit (~1,150–1,250 km) takes 3 to 4 comfortable days.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">6. Dakor • Pavagadh • Statue of Unity (SOU) Circuit</div><span class="circuit-time-badge">⏱️ ~2 hrs (Dakor) | ~3.5 hrs (SOU)</span></div>
+            <div class="circuit-chain">Ahmedabad (0 km) ➔ Dakor (90 km) ➔ Pavagadh (+55 km) ➔ Vadodara (+45 km) ➔ Statue of Unity (+90 km) ➔ Return (~200 km)</div>
+            <div class="circuit-spots">• <strong>Dakor & Pavagadh:</strong> Ranchhodraiji Temple Dakor, Pavagadh Mahakali Shaktipeeth Ropeway & Champaner.<br>• <strong>Statue of Unity (Local ~25 km):</strong> Sardar Patel Statue, Jungle Safari, Valley of Flowers, Dam View Point, Evening Laser Show (7:30 PM).<br>• <strong>Vadodara Bonus:</strong> Laxmi Vilas Palace, Sayaji Baug & EME Temple.</div>
+            <div class="circuit-km-note">📌 Tip: Dakor + Pavagadh takes 1 day (~310 km), or add SOU for a 2-day family getaway.</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">7. Shamlaji • Polo Forest • Idar Fort 1-Day Nature Tour</div><span class="circuit-time-badge">⏱️ ~2.5 hrs (to Shamlaji)</span></div>
+            <div class="circuit-chain">Ahmedabad (0 km) ➔ Shamlaji Temple (130 km) ➔ Polo Forest (+45 km) ➔ Idar Fort (+40 km) ➔ Return (~115 km)</div>
+            <div class="circuit-spots">• <strong>Key Highlights:</strong> Shamlaji Vishnu Temple & Meshwo Dam, ancient temples & greenery at Polo Forest, and historic Idar Fort.</div>
+            <div class="circuit-km-note">📌 Tip: Total ~330 km loop finishes inside a single-day round trip package (₹3,900 + tolls).</div>
+          </div>
+          <div class="circuit-box">
+            <div class="circuit-header"><div class="circuit-title">8. Ahmedabad & Gandhinagar Full-Day Local Sightseeing</div><span class="circuit-time-badge">⏱️ 8 to 12 Hrs Local Package</span></div>
+            <div class="circuit-chain">Gandhinagar Akshardham ➔ Adalaj Stepwell ➔ Sabarmati Ashram ➔ Atal Bridge & Riverfront ➔ Kankaria Lake ➔ Science City</div>
+            <div class="circuit-spots">• <strong>8 Hrs / 80 km Package (₹1,800):</strong> Sabarmati Gandhi Ashram, Atal Foot Bridge & Riverfront, Sidi Saiyyed Mosque, Hutheesing Jain Temple, Kankaria Lake & ISKCON Temple.<br>• <strong>12 Hrs / 120 km Package (₹2,500):</strong> All above spots plus Gandhinagar Akshardham Temple, Adalaj Stepwell, Trimandir & Gujarat Science City.</div>
+            <div class="circuit-km-note">📌 Tip: The 12 Hrs / 120 km package is ideal for visiting guests and family tours.</div>
+          </div>
+        `,
         tourHead: "🏛️ Popular Pilgrimage & Tours (From Ahmedabad)",
         revHead: "⭐ Customer Testimonials",
         faqHead: "❓ Frequently Asked Questions (FAQ)",
@@ -1080,6 +1342,10 @@
         waMsg: "Hello, I would like to book a cab with Kriyansh Travels."
       }
     };
+
+    // Store initial Hindi HTML safely before switching
+    data.hi.routeDetailList = document.getElementById('routeDetailList').innerHTML;
+    data.hi.guideCircuits = document.getElementById('guideCircuitsContainer').innerHTML;
 
     function setLang(lang, btn) {
       document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
@@ -1128,6 +1394,9 @@
       document.getElementById('routePkgHead').innerHTML = d.routePkgHead;
       document.getElementById('routeDetailList').innerHTML = d.routeDetailList;
       document.getElementById('multiDayNote').innerHTML = d.multiDayNote;
+      document.getElementById('guideHead').innerHTML = d.guideHead;
+      document.getElementById('guideIntro').innerHTML = d.guideIntro;
+      document.getElementById('guideCircuitsContainer').innerHTML = d.guideCircuits;
       document.getElementById('tourHead').innerHTML = d.tourHead;
       document.getElementById('revHead').innerHTML = d.revHead;
       document.getElementById('faqHead').innerHTML = d.faqHead;
