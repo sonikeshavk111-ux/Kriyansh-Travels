@@ -95,7 +95,7 @@
     /* Bold Royal Hero Section */
     .hero {
       background: linear-gradient(135deg, rgba(7, 25, 48, 0.94) 0%, rgba(15, 44, 89, 0.90) 55%, rgba(4, 120, 87, 0.88) 100%),
-                  url('car%20frount-side.jpg.jpeg') center/cover no-repeat;
+                  url('photo1.jpg'), url('car%20frount-side.jpg.jpeg') center/cover no-repeat;
       color: #ffffff;
       text-align: center;
       padding: 44px 18px 46px;
@@ -267,6 +267,13 @@
     }
 
     /* Gallery & Videos */
+    .tap-hint {
+      font-size: 12px;
+      color: var(--emerald);
+      font-weight: 700;
+      margin-bottom: 10px;
+      display: block;
+    }
     .dynamic-gallery {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -274,16 +281,72 @@
     }
     .gallery-item {
       width: 100%;
-      height: 140px;
+      height: 145px;
       object-fit: cover;
       border-radius: 12px;
       border: 2px solid #cbd5e1;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .gallery-item:active {
+      transform: scale(0.97);
     }
     .gallery-item.main-photo {
       grid-column: span 2;
-      height: 240px;
+      height: 230px;
       border-color: var(--navy-mid);
     }
+
+    /* Fullscreen Lightbox Popup */
+    .lightbox-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.94);
+      z-index: 9999;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+      flex-direction: column;
+    }
+    .lightbox-modal.open {
+      display: flex;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 18px;
+      background: #ef4444;
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      border-radius: 50%;
+      width: 42px;
+      height: 42px;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+      z-index: 10000;
+    }
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 82vh;
+      object-fit: contain;
+      border-radius: 10px;
+      border: 2px solid rgba(255, 255, 255, 0.25);
+    }
+    .lightbox-caption {
+      color: #fde68a;
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 12px;
+      text-align: center;
+    }
+
     .video-unit { margin-bottom: 14px; }
     .video-unit:last-child { margin-bottom: 0; }
     .video-box {
@@ -568,7 +631,7 @@
       box-shadow: 0 3px 10px rgba(4, 120, 87, 0.25);
     }
 
-    /* Reviews & FAQ */
+    /* Reviews & Terms */
     .review-card {
       background: #f8fafc;
       border: 1.5px solid #cbd5e1;
@@ -582,11 +645,6 @@
     .review-name { font-weight: 800; font-size: 13.5px; color: var(--navy-deep); }
     .review-stars { color: #f59e0b; font-size: 13px; letter-spacing: 1px; }
     .review-text { font-size: 12.5px; font-style: italic; color: var(--text-muted); }
-
-    .faq-item { border-bottom: 1.5px solid #e2e8f0; padding: 11px 0; }
-    .faq-item:last-child { border-bottom: none; }
-    .faq-q { font-weight: 800; font-size: 13.5px; color: var(--navy-deep); margin-bottom: 4px; }
-    .faq-a { font-size: 12.5px; color: var(--text-muted); }
 
     .terms-box {
       background: var(--navy-deep);
@@ -711,44 +769,45 @@
       </div>
     </div>
 
-    <!-- 10 Photos Dynamic Gallery -->
+    <!-- 10 Photos Dynamic Gallery with Tap-to-Zoom -->
     <div class="card card-emerald">
       <div class="card-title" id="galleryTitle">
         📸 गाड़ी की असली तस्वीरें (Photo Gallery)
       </div>
+      <span class="tap-hint" id="tapHint">🔍 पूरी तस्वीर देखने के लिए किसी भी फोटो पर टैप करें</span>
       <div class="dynamic-gallery">
-        <img src="car%20frount-side.jpg.jpeg" alt="Vehicle Front" class="gallery-item main-photo" onerror="this.src='photo1.jpg'; this.onerror=function(){this.style.display='none';}">
-        <img src="car%20side-view.jpg.jpeg" alt="Vehicle Side" class="gallery-item" onerror="this.src='photo2.jpg'; this.onerror=function(){this.style.display='none';}">
-        <img src="car%20left-side.jpg.jpeg" alt="Vehicle Angle" class="gallery-item" onerror="this.src='photo3.jpg'; this.onerror=function(){this.style.display='none';}">
-        <img src="car-boot.jpg" alt="Boot Space" class="gallery-item" onerror="this.src='photo4.jpg'; this.onerror=function(){this.style.display='none';}">
-        <img src="car-ac.jpg" alt="Rear AC" class="gallery-item" onerror="this.src='photo5.jpg'; this.onerror=function(){this.style.display='none';}">
-        <img src="car-interior.jpg" alt="Cabin" class="gallery-item" onerror="this.src='photo6.jpg'; this.onerror=function(){this.style.display='none';}">
-        <img src="photo7.jpg" alt="Fleet 7" class="gallery-item" onerror="this.style.display='none';">
-        <img src="photo8.jpg" alt="Fleet 8" class="gallery-item" onerror="this.style.display='none';">
-        <img src="photo9.jpg" alt="Fleet 9" class="gallery-item" onerror="this.style.display='none';">
-        <img src="photo10.jpg" alt="Fleet 10" class="gallery-item" onerror="this.style.display='none';">
+        <img src="photo1.jpg" alt="Hyundai Aura Front View" class="gallery-item main-photo" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car%20frount-side.jpg.jpeg';}else{this.style.display='none';}">
+        <img src="photo2.jpg" alt="Hyundai Aura Side View" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car%20side-view.jpg.jpeg';}else{this.style.display='none';}">
+        <img src="photo3.jpg" alt="Hyundai Aura Left Angle" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car%20left-side.jpg.jpeg';}else{this.style.display='none';}">
+        <img src="photo4.jpg" alt="Boot Space (4 Bags)" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car-boot.jpg';}else{this.style.display='none';}">
+        <img src="photo5.jpg" alt="Rear AC Vent" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car-ac.jpg';}else{this.style.display='none';}">
+        <img src="photo6.jpg" alt="Clean Cabin Interior" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car-interior.jpg';}else{this.style.display='none';}">
+        <img src="photo7.jpg" alt="Fleet Photo 7" class="gallery-item" onclick="openLightbox(this)" onerror="this.style.display='none';">
+        <img src="photo8.jpg" alt="Fleet Photo 8" class="gallery-item" onclick="openLightbox(this)" onerror="this.style.display='none';">
+        <img src="photo9.jpg" alt="Fleet Photo 9" class="gallery-item" onclick="openLightbox(this)" onerror="this.style.display='none';">
+        <img src="photo10.jpg" alt="Fleet Photo 10" class="gallery-item" onclick="openLightbox(this)" onerror="this.style.display='none';">
       </div>
     </div>
 
     <!-- Videos Dynamic Player -->
-    <div class="card">
+    <div class="card" id="videoCard">
       <div class="card-title" id="videoSectionTitle">
         🎥 गाड़ी के वीडियो टूर (Video Gallery)
       </div>
       <div class="video-unit" id="vidUnit1">
         <div class="video-box">
-          <video controls playsinline preload="metadata" onerror="document.getElementById('vidUnit1').style.display='none';">
-            <source src="car-vidio.mp4.mp4" type="video/mp4">
+          <video controls playsinline preload="metadata" onerror="handleVidError('vidUnit1')">
             <source src="video1.mp4" type="video/mp4">
+            <source src="car-vidio.mp4.mp4" type="video/mp4" onerror="handleVidError('vidUnit1')">
           </video>
         </div>
         <div class="video-caption" id="vc1">गाड़ी का 360° वीडियो वॉक-अराउंड</div>
       </div>
       <div class="video-unit" id="vidUnit2">
         <div class="video-box">
-          <video controls playsinline preload="metadata" onerror="document.getElementById('vidUnit2').style.display='none';">
+          <video controls playsinline preload="metadata" onerror="handleVidError('vidUnit2')">
             <source src="video2.mp4" type="video/mp4">
-            <source src="car-video2.mp4" type="video/mp4">
+            <source src="car-video2.mp4" type="video/mp4" onerror="handleVidError('vidUnit2')">
           </video>
         </div>
         <div class="video-caption" id="vc2">केबिन व इंटीरियर राइड वीडियो</div>
@@ -950,7 +1009,7 @@
       </ul>
     </div>
 
-    <!-- BOLD SMART TOUR PLANNER (Bullet Points + Interactive Accordion) -->
+    <!-- BOLD SMART TOUR PLANNER -->
     <div class="card guide-card">
       <div class="card-title" id="guideHead">
         🧭 स्मार्ट टूर प्लानर: समय, दर्शन स्थल व दूरी गाइड
@@ -1237,6 +1296,13 @@
 
   </div>
 
+  <!-- Fullscreen Photo Popup Modal -->
+  <div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox(event, true)" aria-label="Close">✕</button>
+    <img src="" alt="Full View" class="lightbox-img" id="lightboxImg">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
   <!-- Bottom Sticky Actions -->
   <div class="bottom-bar">
     <a href="tel:9725766190" class="btn btn-call" id="callBtn">📞 कॉल करें</a>
@@ -1244,6 +1310,36 @@
   </div>
 
   <script>
+    // Lightbox Functions
+    function openLightbox(imgEl) {
+      const modal = document.getElementById('lightboxModal');
+      const fullImg = document.getElementById('lightboxImg');
+      const caption = document.getElementById('lightboxCaption');
+      fullImg.src = imgEl.src;
+      caption.innerText = imgEl.alt || 'Kriyansh Travels - Hyundai Aura';
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox(e, forceClose) {
+      if (forceClose || e.target.id === 'lightboxModal') {
+        document.getElementById('lightboxModal').classList.remove('open');
+        document.body.style.overflow = '';
+      }
+    }
+
+    // Hide empty video boxes cleanly if file not uploaded yet
+    function handleVidError(unitId) {
+      const unit = document.getElementById(unitId);
+      if (unit) unit.style.display = 'none';
+      const u1 = document.getElementById('vidUnit1');
+      const u2 = document.getElementById('vidUnit2');
+      if (u1 && u2 && u1.style.display === 'none' && u2.style.display === 'none') {
+        const card = document.getElementById('videoCard');
+        if (card) card.style.display = 'none';
+      }
+    }
+
     function calculateFare() {
       const type = document.getElementById('calcType').value;
       const km = Math.max(0, parseFloat(document.getElementById('calcKm').value) || 0);
@@ -1287,6 +1383,7 @@
         st1: "कस्टमर रेटिंग", st2: "ऑन-टाइम पिकअप", st3: "डायरेक्ट सपोर्ट",
         calcTitle: "🧮 तुरंत किराया कैलकुलेटर (Live Fare Estimator)",
         lblTripType: "यात्रा का प्रकार चुनें", lblKm: "अनुमानित कुल दूरी (KM)", lblDays: "कुल दिन (Days)", lblNights: "नाइट स्टे (रात 10 के बाद)",
+        tapHint: "🔍 पूरी तस्वीर देखने के लिए किसी भी फोटो पर टैप करें",
         callBtn: "📞 कॉल करें", waBtn: "💬 व्हाट्सएप बुकिंग",
         waMsg: "नमस्ते, मुझे Kriyansh Travels से कैब बुक करनी है।"
       },
@@ -1297,6 +1394,7 @@
         st1: "ગ્રાહક રેટિંગ", st2: "ઓન-ટાઈમ પિકઅપ", st3: "ડાયરેક્ટ સપોર્ટ",
         calcTitle: "🧮 તુરંત ભાડું કેલ્ક્યુલેટર (Live Fare Estimator)",
         lblTripType: "મુસાફરીનો પ્રકાર", lblKm: "અંદાજિત કુલ અંતર (KM)", lblDays: "કુલ દિવસ (Days)", lblNights: "નાઈટ સ્ટે (રાત્રે 10 પછી)",
+        tapHint: "🔍 પૂરો ફોટો જોવા માટે કોઈપણ ફોટા પર ટેપ કરો",
         callBtn: "📞 કોલ કરો", waBtn: "💬 વોટ્સએપ બુકિંગ",
         waMsg: "હેલો, મને Kriyansh Travels માંથી કેબ બુક કરવી છે."
       },
@@ -1307,6 +1405,7 @@
         st1: "Customer Rating", st2: "On-Time Pickup", st3: "Direct Support",
         calcTitle: "🧮 Instant Live Fare Estimator",
         lblTripType: "Select Trip Type", lblKm: "Estimated Total KM", lblDays: "Total Days", lblNights: "Night Stays (After 10 PM)",
+        tapHint: "🔍 Tap any photo to view full screen",
         callBtn: "📞 Call Now", waBtn: "💬 WhatsApp Booking",
         waMsg: "Hello, I would like to book a cab with Kriyansh Travels."
       }
@@ -1327,6 +1426,7 @@
       document.getElementById('lblKm').innerText = d.lblKm;
       document.getElementById('lblDays').innerText = d.lblDays;
       document.getElementById('lblNights').innerText = d.lblNights;
+      document.getElementById('tapHint').innerText = d.tapHint;
       document.getElementById('callBtn').innerText = d.callBtn;
       document.getElementById('waBtn').innerText = d.waBtn;
       document.getElementById('waBtn').href = `https://wa.me/919725766190?text=${encodeURIComponent(d.waMsg)}`;
