@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
@@ -401,8 +400,9 @@
       <div class="quote-summary">
         <ul class="quote-list" id="quoteList">
           <li>• <strong>गाड़ी:</strong> Hyundai Aura (Sedan AC)</li>
-          <li>• <strong>किराया:</strong> ₹12 प्रति किलोमीटर (स्पेशल मार्केट रेट)</li>
-          <li>• <strong>न्यूनतम औसत:</strong> राउंड ट्रिप में 300 किमी/दिन (वन-वे में 250 किमी से शुरू)</li>
+          <li>• <strong>राउंड ट्रिप किराया:</strong> ₹12 प्रति किलोमीटर (न्यूनतम 300 किमी/दिन)</li>
+          <li>• <strong>वन-वे ड्रॉप (150 किमी तक):</strong> ₹19 प्रति किलोमीटर (पिकअप से ड्रॉप दूरी — <strong>कोई DA नहीं</strong>)</li>
+          <li>• <strong>वन-वे ड्रॉप (150 किमी से अधिक):</strong> न्यूनतम 250 किमी नियम (@ ₹12/किमी + ₹300 DA)</li>
           <li>• <strong>ड्राइवर भत्ता (DA):</strong> ₹300 प्रति दिन (सुबह 6:00 से रात 10:00 बजे तक)</li>
           <li>• <strong>नाइट चार्ज / स्टे:</strong> ₹400 प्रति रात (रात 10:00 बजे के बाद)</li>
           <li>• <strong>अन्य खर्चे:</strong> टोल टैक्स, स्टेट बॉर्डर एंट्री टैक्स और पार्किंग वास्तविक सरकारी रसीद के अनुसार कस्टमर द्वारा देय होंगे।</li>
@@ -465,22 +465,22 @@
       <table class="rate-table">
         <tr>
           <td>
-            <span class="rate-title" id="o1Title">किराया प्रति किलोमीटर</span>
-            <span class="rate-sub" id="o1Sub">हाईवे राइड्स (राउंड ट्रिप में दोनों तरफ की गणना)</span>
+            <span class="rate-title" id="o1Title">राउंड ट्रिप प्रति किलोमीटर</span>
+            <span class="rate-sub" id="o1Sub">हाईवे राइड्स (न्यूनतम 300 किमी/दिन + ₹300 DA)</span>
           </td>
           <td class="rate-price outstation-price" id="o1Price">₹12 / किमी</td>
         </tr>
         <tr>
           <td>
-            <span class="rate-title" id="o2Title">न्यूनतम रनिंग गणना</span>
-            <span class="rate-sub" id="o2Sub">राउंड ट्रिप: 300 किमी/दिन | वन-वे: न्यूनतम 250 किमी</span>
+            <span class="rate-title" id="o2Title">वन-वे ड्रॉप (150 किमी तक)</span>
+            <span class="rate-sub" id="o2Sub">पिकअप से ड्रॉप दूरी के अनुसार (कोई DA नहीं, टोल एक्स्ट्रा)</span>
           </td>
-          <td class="rate-price outstation-price" id="o2Price">250–300 किमी</td>
+          <td class="rate-price outstation-price" id="o2Price">₹19 / किमी</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title" id="o3Title">डे ड्राइवर अलाउंस (DA)</span>
-            <span class="rate-sub" id="o3Sub">सुबह 6:00 से रात 10:00 बजे तक</span>
+            <span class="rate-sub" id="o3Sub">सुबह 6:00 से रात 10:00 बजे तक (150+ किमी या राउंड ट्रिप में)</span>
           </td>
           <td class="rate-price outstation-price" id="o3Price">₹300 / दिन</td>
         </tr>
@@ -497,16 +497,16 @@
     <!-- Specific Outstation Route Packages (One-Way & Round Trip + Fixed Packages) -->
     <div class="card">
       <div class="card-title" style="color: var(--primary);" id="routePkgHead">
-        📍 प्रमुख आउटस्टेशन व फिक्स रूट पैकेज (अहमदाबाद से)
+        📍 प्रमुख आउटस्टेशन व रूट पैकेज (अहमदाबाद से)
       </div>
 
       <ul class="route-detail-list" id="routeDetailList">
         <li class="route-detail-item">
           <div class="route-detail-head">
-            <span>• अहमदाबाद से वडोदरा (One-Way / सिंगल ट्रिप)</span>
-            <span class="route-detail-fare">₹3,300*</span>
+            <span>• 150 किमी तक कोई भी वन-वे ड्रॉप (वडोदरा, आणंद, मेहसाणा आदि) <span class="pkg-badge">No DA</span></span>
+            <span class="route-detail-fare">₹19 / किमी</span>
           </div>
-          <div class="route-detail-sub">(न्यूनतम 250 किमी नियम @ ₹12/किमी = ₹3,000 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 250 किमी का भाड़ा लागू होता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(उदाहरण: अहमदाबाद से वडोदरा ~115–125 किमी = लगभग <strong>₹2,185 से ₹2,375*</strong> | पिकअप से ड्रॉप तक वास्तविक मीटर दूरी के अनुसार किराया लगेगा — <strong>इसमें अलग से कोई ड्राइवर भत्ता (DA) नहीं लगेगा</strong> | टोल टैक्स व पार्किंग अतिरिक्त देय होंगे)</div>
         </li>
 
         <li class="route-detail-item">
@@ -522,7 +522,7 @@
             <span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी (One-Way / सिंगल ट्रिप)</span>
             <span class="route-detail-fare">₹3,900*</span>
           </div>
-          <div class="route-detail-sub">(न्यूनतम 300 किमी नियम @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 300 किमी का भाड़ा लगता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(न्यूनतम 300 किमी नियम @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह 150 किमी से अधिक की सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 300 किमी का भाड़ा लगता है</strong> | टोल टैक्स व पार्किंग अतिरिक्त देय होंगे)</div>
         </li>
 
         <li class="route-detail-item">
@@ -712,7 +712,7 @@
       <strong>📌 आवश्यक नियम व जानकारी:</strong><br>
       • टोल टैक्स, स्टेट बॉर्डर टैक्स एवं पार्किंग शुल्क कस्टमर द्वारा वास्तविक पर्ची के अनुसार देय होगा।<br>
       • किलोमीटर एवं समय की गणना आपके पिकअप लोकेशन से शुरू होकर ड्रॉप लोकेशन पर समाप्त होगी।<br>
-      • डे ड्राइवर अलाउंस ₹300 सुबह 6:00 से रात 10:00 बजे तक लागू है; रात 10:00 बजे के बाद ₹400 नाइट चार्ज अतिरिक्त देय होगा।
+      • 150 किमी तक वन-वे ड्रॉप में ₹19/किमी लगेगा (अलग से DA नहीं); राउंड ट्रिप व 150+ किमी में डे ड्राइवर अलाउंस ₹300 (सुबह 6:00 से रात 10:00 बजे तक) एवं रात 10:00 बजे के बाद ₹400 नाइट चार्ज अतिरिक्त देय होगा।
     </div>
 
   </div>
@@ -737,8 +737,9 @@
         quoteHead: "📋 क्रियांश ट्रैवल्स - आउटस्टेशन कोटेशन व मुख्य नियम",
         quoteList: `
           <li>• <strong>गाड़ी:</strong> Hyundai Aura (Sedan AC)</li>
-          <li>• <strong>किराया:</strong> ₹12 प्रति किलोमीटर (स्पेशल मार्केट रेट)</li>
-          <li>• <strong>न्यूनतम औसत:</strong> राउंड ट्रिप में 300 किमी/दिन (वन-वे में 250 किमी से शुरू)</li>
+          <li>• <strong>राउंड ट्रिप किराया:</strong> ₹12 प्रति किलोमीटर (न्यूनतम 300 किमी/दिन)</li>
+          <li>• <strong>वन-वे ड्रॉप (150 किमी तक):</strong> ₹19 प्रति किलोमीटर (पिकअप से ड्रॉप दूरी — <strong>कोई DA नहीं</strong>)</li>
+          <li>• <strong>वन-वे ड्रॉप (150 किमी से अधिक):</strong> न्यूनतम 250 किमी नियम (@ ₹12/किमी + ₹300 DA)</li>
           <li>• <strong>ड्राइवर भत्ता (DA):</strong> ₹300 प्रति दिन (सुबह 6:00 से रात 10:00 बजे तक)</li>
           <li>• <strong>नाइट चार्ज / स्टे:</strong> ₹400 प्रति रात (रात 10:00 बजे के बाद)</li>
           <li>• <strong>अन्य खर्चे:</strong> टोल टैक्स, स्टेट बॉर्डर एंट्री टैक्स और पार्किंग वास्तविक सरकारी रसीद के अनुसार कस्टमर द्वारा देय होंगे।</li>
@@ -758,23 +759,23 @@
         r4Title: "12 घंटे / 120 किमी पैकेज",
         r4Sub: "(120 किमी के बाद <strong>₹12/किमी</strong> और 12 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)",
         outTitle: "🛣️ आउटस्टेशन दरें (बाहर गांव)",
-        o1Title: "किराया प्रति किलोमीटर",
-        o1Sub: "हाईवे राइड्स (राउंड ट्रिप में दोनों तरफ की गणना)",
+        o1Title: "राउंड ट्रिप प्रति किलोमीटर",
+        o1Sub: "हाईवे राइड्स (न्यूनतम 300 किमी/दिन + ₹300 DA)",
         o1Price: "₹12 / किमी",
-        o2Title: "न्यूनतम रनिंग गणना",
-        o2Sub: "राउंड ट्रिप: 300 किमी/दिन | वन-वे: न्यूनतम 250 किमी",
-        o2Price: "250–300 किमी",
+        o2Title: "वन-वे ड्रॉप (150 किमी तक)",
+        o2Sub: "पिकअप से ड्रॉप दूरी के अनुसार (कोई DA नहीं, टोल एक्स्ट्रा)",
+        o2Price: "₹19 / किमी",
         o3Title: "डे ड्राइवर अलाउंस (DA)",
-        o3Sub: "सुबह 6:00 से रात 10:00 बजे तक",
+        o3Sub: "सुबह 6:00 से रात 10:00 बजे तक (150+ किमी या राउंड ट्रिप में)",
         o3Price: "₹300 / दिन",
         o4Title: "नाइट चार्ज / स्टे",
         o4Sub: "रात 10:00 बजे के बाद या रात्रि विश्राम",
         o4Price: "₹400 / रात",
-        routePkgHead: "📍 प्रमुख आउटस्टेशन व फिक्स रूट पैकेज (अहमदाबाद से)",
+        routePkgHead: "📍 प्रमुख आउटस्टेशन व रूट पैकेज (अहमदाबाद से)",
         routeDetailList: `
           <li class="route-detail-item">
-            <div class="route-detail-head"><span>• अहमदाबाद से वडोदरा (One-Way / सिंगल ट्रिप)</span><span class="route-detail-fare">₹3,300*</span></div>
-            <div class="route-detail-sub">(न्यूनतम 250 किमी नियम @ ₹12/किमी = ₹3,000 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 250 किमी का भाड़ा लागू होता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+            <div class="route-detail-head"><span>• 150 किमी तक कोई भी वन-वे ड्रॉप (वडोदरा, आणंद, मेहसाणा आदि) <span class="pkg-badge">No DA</span></span><span class="route-detail-fare">₹19 / किमी</span></div>
+            <div class="route-detail-sub">(उदाहरण: अहमदाबाद से वडोदरा ~115–125 किमी = लगभग <strong>₹2,185 से ₹2,375*</strong> | पिकअप से ड्रॉप तक वास्तविक मीटर दूरी के अनुसार किराया लगेगा — <strong>इसमें अलग से कोई ड्राइवर भत्ता (DA) नहीं लगेगा</strong> | टोल टैक्स व पार्किंग अतिरिक्त देय होंगे)</div>
           </li>
           <li class="route-detail-item">
             <div class="route-detail-head"><span>• अहमदाबाद से वडोदरा और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹3,900*</span></div>
@@ -782,7 +783,7 @@
           </li>
           <li class="route-detail-item">
             <div class="route-detail-head"><span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी (One-Way / सिंगल ट्रिप)</span><span class="route-detail-fare">₹3,900*</span></div>
-            <div class="route-detail-sub">(न्यूनतम 300 किमी नियम @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 300 किमी का भाड़ा लगता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+            <div class="route-detail-sub">(न्यूनतम 300 किमी नियम @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह 150 किमी से अधिक की सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 300 किमी का भाड़ा लगता है</strong> | टोल टैक्स व पार्किंग अतिरिक्त देय होंगे)</div>
           </li>
           <li class="route-detail-item">
             <div class="route-detail-head"><span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹5,100*</span></div>
@@ -837,7 +838,7 @@
         fa1: "स्टेट बॉर्डर एंट्री टैक्स, टोल टैक्स और पार्किंग शुल्क वास्तविक सरकारी रसीद के अनुसार यात्री द्वारा देय होता है।",
         fq2: "क्या लंबी यात्रा के लिए कार में मोबाइल चार्जिंग और कंफर्ट की सुविधा है?",
         fa2: "हाँ, Aura Prime में आगे और पीछे दोनों जगह 12V फास्ट मोबाइल चार्जिंग, चिल्ड रियर AC और आरामदायक कुशन सीटें उपलब्ध हैं।",
-        terms: "<strong>📌 आवश्यक नियम व जानकारी:</strong><br>• टोल टैक्स, स्टेट बॉर्डर टैक्स एवं पार्किंग शुल्क कस्टमर द्वारा वास्तविक पर्ची के अनुसार देय होगा।<br>• किलोमीटर एवं समय की गणना आपके पिकअप लोकेशन से शुरू होकर ड्रॉप लोकेशन पर समाप्त होगी।<br>• डे ड्राइवर अलाउंस ₹300 सुबह 6:00 से रात 10:00 बजे तक लागू है; रात 10:00 बजे के बाद ₹400 नाइट चार्ज अतिरिक्त देय होगा।",
+        terms: "<strong>📌 आवश्यक नियम व जानकारी:</strong><br>• टोल टैक्स, स्टेट बॉर्डर टैक्स एवं पार्किंग शुल्क कस्टमर द्वारा वास्तविक पर्ची के अनुसार देय होगा।<br>• किलोमीटर एवं समय की गणना आपके पिकअप लोकेशन से शुरू होकर ड्रॉप लोकेशन पर समाप्त होगी।<br>• 150 किमी तक वन-वे ड्रॉप में ₹19/किमी लगेगा (अलग से DA नहीं); राउंड ट्रिप व 150+ किमी में डे ड्राइवर अलाउंस ₹300 (सुबह 6:00 से रात 10:00 बजे तक) एवं रात 10:00 बजे के बाद ₹400 नाइट चार्ज अतिरिक्त देय होगा।",
         callBtn: "📞 कॉल करें",
         waBtn: "💬 व्हाट्सएप बुकिंग",
         waMsg: "नमस्ते, मुझे Kriyansh Travels से कैब बुक करनी है।"
@@ -854,8 +855,9 @@
         quoteHead: "📋 ક્રિયાંશ ટ્રાવેલ્સ - આઉટસ્ટેશન કોટેશન અને મુખ્ય નિયમો",
         quoteList: `
           <li>• <strong>ગાડી:</strong> Hyundai Aura (Sedan AC)</li>
-          <li>• <strong>ભાડું:</strong> ₹12 પ્રતિ કિલોમીટર (સ્પેશિયલ માર્કેટ રેટ)</li>
-          <li>• <strong>ન્યૂનતમ એવરેજ:</strong> રાઉન્ડ ટ્રિપમાં 300 કિમી/દિવસ (વન-વેમાં 250 કિમીથી શરૂ)</li>
+          <li>• <strong>રાઉન્ડ ટ્રિપ ભાડું:</strong> ₹12 પ્રતિ કિલોમીટર (ન્યૂનતમ 300 કિમી/દિવસ)</li>
+          <li>• <strong>વન-વે ડ્રોપ (150 કિમી સુધી):</strong> ₹19 પ્રતિ કિલોમીટર (પિકઅપથી ડ્રોપ અંતર — <strong>કોઈ DA નહીં</strong>)</li>
+          <li>• <strong>વન-વે ડ્રોપ (150 કિમીથી વધુ):</strong> ન્યૂનતમ 250 કિમી નિયમ (@ ₹12/કિમી + ₹300 DA)</li>
           <li>• <strong>ડ્રાઈવર ભથ્થું (DA):</strong> ₹300 પ્રતિ દિવસ (સવારે 6:00 થી રાત્રે 10:00 સુધી)</li>
           <li>• <strong>નાઈટ ચાર્જ / સ્ટે:</strong> ₹400 પ્રતિ રાત (રાત્રે 10:00 વાગ્યા પછી)</li>
           <li>• <strong>અન્ય ખર્ચ:</strong> ટોલ ટેક્સ, સ્ટેટ બોર્ડર એન્ટ્રી ટેક્સ અને પાર્કિંગ અસલ સરકારી રસીદ મુજબ ગ્રાહકે ચૂકવવાના રહેશે.</li>
@@ -875,23 +877,23 @@
         r4Title: "12 કલાક / 120 કિમી પેકેજ",
         r4Sub: "(120 કિમી પછી <strong>₹12/કિમી</strong> અને 12 કલાક પછી <strong>₹150/કલાક</strong> વધારાનો ચાર્જ લાગશે | પાર્કિંગ અને ટોલ સામેલ નથી)",
         outTitle: "🛣️ આઉટસ્ટેશન દરો (બહાર ગામ)",
-        o1Title: "ભાડું પ્રતિ કિલોમીટર",
-        o1Sub: "હાઈવે રાઈડ્સ (રાઉન્ડ ટ્રિપમાં બંને તરફ)",
+        o1Title: "રાઉન્ડ ટ્રિપ પ્રતિ કિલોમીટર",
+        o1Sub: "હાઈવે રાઈડ્સ (ન્યૂનતમ 300 કિમી/દિવસ + ₹300 DA)",
         o1Price: "₹12 / કિમી",
-        o2Title: "ન્યૂનતમ રનિંગ ગણતરી",
-        o2Sub: "રાઉન્ડ ટ્રિપ: 300 કિમી/દિવસ | વન-વે: ન્યૂનતમ 250 કિમી",
-        o2Price: "250–300 કિમી",
+        o2Title: "વન-વે ડ્રોપ (150 કિમી સુધી)",
+        o2Sub: "પિકઅપથી ડ્રોપ અંતર મુજબ (કોઈ DA નહીં, ટોલ અલગથી)",
+        o2Price: "₹19 / કિમી",
         o3Title: "ડે ડ્રાઈવર ભથ્થું (DA)",
-        o3Sub: "સવારે 6:00 થી રાત્રે 10:00 સુધી",
+        o3Sub: "સવારે 6:00 થી રાત્રે 10:00 સુધી (150+ કિમી અથવા રાઉન્ડ ટ્રિપમાં)",
         o3Price: "₹300 / દિવસ",
         o4Title: "નાઈટ ચાર્જ / સ્ટે",
         o4Sub: "રાત્રે 10:00 પછી અથવા રાત્રિ રોકાણ",
         o4Price: "₹400 / રાત",
-        routePkgHead: "📍 મુખ્ય આઉટસ્ટેશન અને ફિક્સ રૂટ પેકેજ (અમદાવાદથી)",
+        routePkgHead: "📍 મુખ્ય આઉટસ્ટેશન અને રૂટ પેકેજ (અમદાવાદથી)",
         routeDetailList: `
           <li class="route-detail-item">
-            <div class="route-detail-head"><span>• અમદાવાદથી વડોદરા (One-Way / સિંગલ ટ્રિપ)</span><span class="route-detail-fare">₹3,300*</span></div>
-            <div class="route-detail-sub">(ન્યૂનતમ 250 કિમી નિયમ @ ₹12/કિમી = ₹3,000 + ₹300 ડ્રાઈવર ભથ્થું — <strong>સિંગલ ટ્રિપમાં ગાડી ખાલી પરત આવતી હોવાથી ન્યૂનતમ 250 કિમીનું ભાડું લાગુ પડે છે</strong> | ટોલ અને પાર્કિંગ અલગથી)</div>
+            <div class="route-detail-head"><span>• 150 કિમી સુધી કોઈ પણ વન-વે ડ્રોપ (વડોદરા, આણંદ, મહેસાણા વગેરે) <span class="pkg-badge">No DA</span></span><span class="route-detail-fare">₹19 / કિમી</span></div>
+            <div class="route-detail-sub">(ઉદાહરણ: અમદાવાદથી વડોદરા ~115–125 કિમી = આશરે <strong>₹2,185 થી ₹2,375*</strong> | પિકઅપથી ડ્રોપ સુધી અસલ મીટર અંતર મુજબ ભાડું લાગશે — <strong>અલગથી કોઈ ડ્રાઈવર ભથ્થું (DA) નહીં લાગે</strong> | ટોલ અને પાર્કિંગ અલગથી)</div>
           </li>
           <li class="route-detail-item">
             <div class="route-detail-head"><span>• અમદાવાદથી વડોદરા અને પરત (રાઉન્ડ ટ્રિપ)</span><span class="route-detail-fare">₹3,900*</span></div>
@@ -899,7 +901,7 @@
           </li>
           <li class="route-detail-item">
             <div class="route-detail-head"><span>• અમદાવાદથી સ્ટેચ્યુ ઓફ યુનિટી (One-Way / સિંગલ ટ્રિપ)</span><span class="route-detail-fare">₹3,900*</span></div>
-            <div class="route-detail-sub">(ન્યૂનતમ 300 કિમી નિયમ @ ₹12/કિમી = ₹3,600 + ₹300 ડ્રાઈવર ભથ્થું — <strong>સિંગલ ટ્રિપમાં ગાડી ખાલી પરત આવતી હોવાથી ન્યૂનતમ 300 કિમીનું ભાડું લાગુ</strong> | ટોલ અને પાર્કિંગ અલગથી)</div>
+            <div class="route-detail-sub">(ન્યૂનતમ 300 કિમી નિયમ @ ₹12/કિમી = ₹3,600 + ₹300 ડ્રાઈવર ભથ્થું — <strong>150 કિમીથી વધુની સિંગલ ટ્રિપમાં ગાડી ખાલી પરત આવતી હોવાથી ન્યૂનતમ 300 કિમીનું ભાડું લાગુ</strong> | ટોલ અને પાર્કિંગ અલગથી)</div>
           </li>
           <li class="route-detail-item">
             <div class="route-detail-head"><span>• અમદાવાદથી સ્ટેચ્યુ ઓફ યુનિટી અને પરત (રાઉન્ડ ટ્રિપ)</span><span class="route-detail-fare">₹5,100*</span></div>
@@ -954,7 +956,7 @@
         fa1: "સ્ટેટ બોર્ડર એન્ટ્રી ટેક્સ, ટોલ ટેક્સ અને પાર્કિંગ ચાર્જ અસલ સરકારી રસીદ મુજબ મુસાફરે ચૂકવવાના રહેશે.",
         fq2: "શું લાંબી મુસાફરી માટે કારમાં મોબાઈલ ચાર્જિંગ સુવિધા છે?",
         fa2: "હા, Aura Prime માં આગળ અને પાછળ બંને જગ્યાએ 12V ફાસ્ટ ચાર્જિંગ, ચિલ્ડ રીઅર AC અને આરામદાયક સીટો ઉપલબ્ધ છે.",
-        terms: "<strong>📌 જરૂરી નિયમો અને માહિતી:</strong><br>• ટોલ ટેક્સ, સ્ટેટ બોર્ડર ટેક્સ અને પાર્કિંગ ચાર્જ ગ્રાહકે અલગથી ચૂકવવાનો રહેશે.<br>• કિલોમીટર અને સમયની ગણતરી તમારા પિકઅપ પોઈન્ટથી શરૂ થઈને ડ્રોપ પોઈન્ટ પર પૂર્ણ થશે.<br>• ડે ડ્રાઈવર એલાઉન્સ ₹300 સવારે 6:00 થી રાત્રે 10:00 સુધી લાગુ છે; રાત્રે 10:00 પછી ₹400 નાઈટ ચાર્જ વધારાનો ચૂકવવો પડશે.",
+        terms: "<strong>📌 જરૂરી નિયમો અને માહિતી:</strong><br>• ટોલ ટેક્સ, સ્ટેટ બોર્ડર ટેક્સ અને પાર્કિંગ ચાર્જ ગ્રાહકે અલગથી ચૂકવવાનો રહેશે.<br>• કિલોમીટર અને સમયની ગણતરી તમારા પિકઅપ પોઈન્ટથી શરૂ થઈને ડ્રોપ પોઈન્ટ પર પૂર્ણ થશે.<br>• 150 કિમી સુધીના વન-વે ડ્રોપમાં ₹19/કિમી લાગુ પડશે (અલગથી DA નહીં); રાઉન્ડ ટ્રિપ અને 150+ કિમીમાં ડે ડ્રાઈવર એલાઉન્સ ₹300 (સવારે 6:00 થી રાત્રે 10:00 સુધી) અને રાત્રે 10:00 પછી ₹400 નાઈટ ચાર્જ વધારાનો ચૂકવવો પડશે.",
         callBtn: "📞 કોલ કરો",
         waBtn: "💬 વોટ્સએપ",
         waMsg: "હેલો, મને Kriyansh Travels માંથી કેબ બુક કરવી છે."
@@ -971,8 +973,9 @@
         quoteHead: "📋 Kriyansh Travels - Outstation Quotation & Rules",
         quoteList: `
           <li>• <strong>Vehicle:</strong> Hyundai Aura (Sedan AC)</li>
-          <li>• <strong>Rate:</strong> ₹12 per kilometer (Special Market Rate)</li>
-          <li>• <strong>Minimum Average:</strong> 300 km/day for Round Trips (250 km min. for One-Way)</li>
+          <li>• <strong>Round Trip Rate:</strong> ₹12 per kilometer (Min. 300 km/day)</li>
+          <li>• <strong>One-Way Drop (Up to 150 km):</strong> ₹19 per kilometer (Pickup to drop distance — <strong>No DA</strong>)</li>
+          <li>• <strong>One-Way Drop (Beyond 150 km):</strong> Min. 250 km rule (@ ₹12/km + ₹300 DA)</li>
           <li>• <strong>Driver Allowance (DA):</strong> ₹300 per day (6:00 AM to 10:00 PM)</li>
           <li>• <strong>Night Charge / Stay:</strong> ₹400 per night (After 10:00 PM)</li>
           <li>• <strong>Other Expenses:</strong> Toll tax, state border entry tax, and parking are payable by the customer as per actual government receipts.</li>
@@ -992,23 +995,23 @@
         r4Title: "12 Hours / 120 km Package",
         r4Sub: "(Beyond 120 km: <strong>₹12/km</strong> & beyond 12 hrs: <strong>₹150/hr</strong> extra | Parking & tolls excluded)",
         outTitle: "🛣️ Outstation Rates",
-        o1Title: "Per Kilometer Fare",
-        o1Sub: "Highway rides (both-way calculation for round trips)",
+        o1Title: "Round Trip Per Kilometer",
+        o1Sub: "Highway rides (min. 300 km/day + ₹300 DA)",
         o1Price: "₹12 / km",
-        o2Title: "Minimum Running Limit",
-        o2Sub: "Round Trip: 300 km/day | One-Way: Min. 250 km",
-        o2Price: "250–300 km",
+        o2Title: "One-Way Drop (Up to 150 km)",
+        o2Sub: "Pickup to drop distance (No DA, tolls extra)",
+        o2Price: "₹19 / km",
         o3Title: "Day Driver Allowance (DA)",
-        o3Sub: "6:00 AM to 10:00 PM",
+        o3Sub: "6:00 AM to 10:00 PM (For 150+ km or round trips)",
         o3Price: "₹300 / day",
         o4Title: "Night Charge / Stay",
         o4Sub: "After 10:00 PM or overnight halt",
         o4Price: "₹400 / night",
-        routePkgHead: "📍 Popular Outstation & Fixed Route Packages (From Ahmedabad)",
+        routePkgHead: "📍 Popular Outstation & Route Packages (From Ahmedabad)",
         routeDetailList: `
           <li class="route-detail-item">
-            <div class="route-detail-head"><span>• Ahmedabad to Vadodara (One-Way Drop)</span><span class="route-detail-fare">₹3,300*</span></div>
-            <div class="route-detail-sub">(Min. 250 km rule @ ₹12/km = ₹3,000 + ₹300 Driver Allowance — <strong>applies as vehicle returns empty on single drops</strong> | Tolls & parking extra)</div>
+            <div class="route-detail-head"><span>• Any One-Way Drop up to 150 km (Vadodara, Anand, Mehsana, etc.) <span class="pkg-badge">No DA</span></span><span class="route-detail-fare">₹19 / km</span></div>
+            <div class="route-detail-sub">(Example: Ahmedabad to Vadodara ~115–125 km = approx. <strong>₹2,185 to ₹2,375*</strong> | Billed as per actual pickup-to-drop km — <strong>no separate Driver Allowance (DA) applies</strong> | Tolls & parking extra)</div>
           </li>
           <li class="route-detail-item">
             <div class="route-detail-head"><span>• Ahmedabad to Vadodara & Return (Round Trip)</span><span class="route-detail-fare">₹3,900*</span></div>
@@ -1016,7 +1019,7 @@
           </li>
           <li class="route-detail-item">
             <div class="route-detail-head"><span>• Ahmedabad to Statue of Unity (One-Way Drop)</span><span class="route-detail-fare">₹3,900*</span></div>
-            <div class="route-detail-sub">(Min. 300 km rule @ ₹12/km = ₹3,600 + ₹300 Driver Allowance — <strong>applies as vehicle returns empty on single drops</strong> | Tolls & parking extra)</div>
+            <div class="route-detail-sub">(Min. 300 km rule @ ₹12/km = ₹3,600 + ₹300 Driver Allowance — <strong>applies as vehicle returns empty on single drops beyond 150 km</strong> | Tolls & parking extra)</div>
           </li>
           <li class="route-detail-item">
             <div class="route-detail-head"><span>• Ahmedabad to Statue of Unity & Return (Round Trip)</span><span class="route-detail-fare">₹5,100*</span></div>
@@ -1071,7 +1074,7 @@
         fa1: "All inter-state commercial border permits, highway toll receipts, and parking fees are directly paid by passenger as per actual slips.",
         fq2: "Is fast mobile charging available for long trips?",
         fa2: "Yes, our Hyundai Aura Prime is equipped with dual 12V fast charging ports, rear AC vents, and ergonomic luxury seats.",
-        terms: "<strong>📌 Terms & Conditions:</strong><br>• Toll taxes, state border permits, and parking charges are payable by the customer as per actual receipts.<br>• Kilometers and hours are calculated from pickup location to final drop point.<br>• Day Driver Allowance (₹300) applies from 6:00 AM to 10:00 PM; after 10:00 PM, ₹400 night charge applies.",
+        terms: "<strong>📌 Terms & Conditions:</strong><br>• Toll taxes, state border permits, and parking charges are payable by the customer as per actual receipts.<br>• Kilometers and hours are calculated from pickup location to final drop point.<br>• One-way drops up to 150 km are billed at ₹19/km (no separate DA); for round trips and 150+ km drops, Day Driver Allowance (₹300, 6:00 AM–10:00 PM) and ₹400 night charge (after 10:00 PM) apply.",
         callBtn: "📞 Call Now",
         waBtn: "💬 WhatsApp Booking",
         waMsg: "Hello, I would like to book a cab with Kriyansh Travels."
