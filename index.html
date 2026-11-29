@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
@@ -209,6 +210,17 @@
       margin-top: 4px;
       line-height: 1.5;
     }
+    .pkg-badge {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
 
     .routes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .route-item { background: #ffffff; border: 1px solid #cbd5e1; padding: 12px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.02); }
@@ -389,7 +401,7 @@
       <div class="quote-summary">
         <ul class="quote-list" id="quoteList">
           <li>• <strong>गाड़ी:</strong> Hyundai Aura (Sedan AC)</li>
-          <li>• <strong>किराया:</strong> ₹14 प्रति किलोमीटर</li>
+          <li>• <strong>किराया:</strong> ₹12 प्रति किलोमीटर (स्पेशल मार्केट रेट)</li>
           <li>• <strong>न्यूनतम औसत:</strong> राउंड ट्रिप में 300 किमी/दिन (वन-वे में 250 किमी से शुरू)</li>
           <li>• <strong>ड्राइवर भत्ता (DA):</strong> ₹300 प्रति दिन (सुबह 6:00 से रात 10:00 बजे तक)</li>
           <li>• <strong>नाइट चार्ज / स्टे:</strong> ₹400 प्रति रात (रात 10:00 बजे के बाद)</li>
@@ -419,26 +431,26 @@
             <span class="rate-title" id="r1Title">पॉइंट-टू-पॉइंट (शॉर्ट ट्रिप)</span>
             <span class="rate-sub" id="r1Sub">(शहर के अंदर आने-जाने के लिए | न्यूनतम किराया ₹300)</span>
           </td>
-          <td class="rate-price" id="r1Price">₹16 / किमी</td>
+          <td class="rate-price" id="r1Price">₹15 / किमी</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title" id="r2Title">4 घंटे / 40 किमी पैकेज</span>
-            <span class="rate-sub" id="r2Sub">(40 किमी के बाद <strong>₹14/किमी</strong> और 4 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)</span>
+            <span class="rate-sub" id="r2Sub">(40 किमी के बाद <strong>₹12/किमी</strong> और 4 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)</span>
           </td>
           <td class="rate-price">₹1,000</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title" id="r3Title">8 घंटे / 80 किमी पैकेज</span>
-            <span class="rate-sub" id="r3Sub">(80 किमी के बाद <strong>₹14/किमी</strong> और 8 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)</span>
+            <span class="rate-sub" id="r3Sub">(80 किमी के बाद <strong>₹12/किमी</strong> और 8 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)</span>
           </td>
           <td class="rate-price">₹1,800</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title" id="r4Title">12 घंटे / 120 किमी पैकेज</span>
-            <span class="rate-sub" id="r4Sub">(120 किमी के बाद <strong>₹14/किमी</strong> और 12 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)</span>
+            <span class="rate-sub" id="r4Sub">(120 किमी के बाद <strong>₹12/किमी</strong> और 12 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)</span>
           </td>
           <td class="rate-price">₹2,500</td>
         </tr>
@@ -456,7 +468,7 @@
             <span class="rate-title" id="o1Title">किराया प्रति किलोमीटर</span>
             <span class="rate-sub" id="o1Sub">हाईवे राइड्स (राउंड ट्रिप में दोनों तरफ की गणना)</span>
           </td>
-          <td class="rate-price outstation-price" id="o1Price">₹14 / किमी</td>
+          <td class="rate-price outstation-price" id="o1Price">₹12 / किमी</td>
         </tr>
         <tr>
           <td>
@@ -482,75 +494,123 @@
       </table>
     </div>
 
-    <!-- Specific Outstation Route Packages (One-Way & Round Trip) -->
+    <!-- Specific Outstation Route Packages (One-Way & Round Trip + Fixed Packages) -->
     <div class="card">
       <div class="card-title" style="color: var(--primary);" id="routePkgHead">
-        📍 प्रमुख आउटस्टेशन रूट पैकेज (अहमदाबाद से)
+        📍 प्रमुख आउटस्टेशन व फिक्स रूट पैकेज (अहमदाबाद से)
       </div>
 
       <ul class="route-detail-list" id="routeDetailList">
         <li class="route-detail-item">
           <div class="route-detail-head">
             <span>• अहमदाबाद से वडोदरा (One-Way / सिंगल ट्रिप)</span>
-            <span class="route-detail-fare">₹3,800*</span>
+            <span class="route-detail-fare">₹3,300*</span>
           </div>
-          <div class="route-detail-sub">(न्यूनतम 250 किमी नियम @ ₹14/किमी = ₹3,500 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 250 किमी का भाड़ा लागू होता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(न्यूनतम 250 किमी नियम @ ₹12/किमी = ₹3,000 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 250 किमी का भाड़ा लागू होता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
         </li>
 
         <li class="route-detail-item">
           <div class="route-detail-head">
             <span>• अहमदाबाद से वडोदरा और वापसी (राउंड ट्रिप)</span>
-            <span class="route-detail-fare">₹4,500*</span>
+            <span class="route-detail-fare">₹3,900*</span>
           </div>
-          <div class="route-detail-sub">(राउंड ट्रिप न्यूनतम 300 किमी/दिन @ ₹14/किमी = ₹4,200 + ₹300 ड्राइवर अलाउंस | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(राउंड ट्रिप न्यूनतम 300 किमी/दिन @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर अलाउंस | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
         </li>
 
         <li class="route-detail-item">
           <div class="route-detail-head">
             <span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी (One-Way / सिंगल ट्रिप)</span>
-            <span class="route-detail-fare">₹4,500*</span>
+            <span class="route-detail-fare">₹3,900*</span>
           </div>
-          <div class="route-detail-sub">(न्यूनतम 300 किमी नियम @ ₹14/किमी = ₹4,200 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए डेढ़ा / न्यूनतम 300 किमी का भाड़ा लगता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(न्यूनतम 300 किमी नियम @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 300 किमी का भाड़ा लगता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
         </li>
 
         <li class="route-detail-item">
           <div class="route-detail-head">
             <span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी और वापसी (राउंड ट्रिप)</span>
-            <span class="route-detail-fare">₹5,900*</span>
+            <span class="route-detail-fare">₹5,100*</span>
           </div>
-          <div class="route-detail-sub">(कुल ~400 किमी @ ₹14/किमी + ₹300 ड्राइवर अलाउंस | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(कुल ~400 किमी @ ₹12/किमी = ₹4,800 + ₹300 ड्राइवर अलाउंस | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+        </li>
+
+        <li class="route-detail-item">
+          <div class="route-detail-head">
+            <span>• अहमदाबाद से उदयपुर (One-Way / सिंगल ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span>
+            <span class="route-detail-fare">₹4,200*</span>
+          </div>
+          <div class="route-detail-sub">(लगभग 260 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (325 किमी @ ₹12/किमी = ₹3,900) + ₹300 ड्राइवर भत्ता लागू</strong> | टोल टैक्स, राजस्थान बॉर्डर टैक्स और पार्किंग अतिरिक्त देय होंगे)</div>
+        </li>
+
+        <li class="route-detail-item">
+          <div class="route-detail-head">
+            <span>• अहमदाबाद से उदयपुर और वापसी (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span>
+            <span class="route-detail-fare">₹7,500* से शुरू</span>
+          </div>
+          <div class="route-detail-sub">(2 दिन / 600 किमी औसत @ ₹12/किमी = ₹7,200 + 1 दिन DA ₹300 से शुरू | 600 किमी से अधिक चलने पर ₹12/किमी, नाइट चार्ज ₹400/रात, टोल व राजस्थान बॉर्डर टैक्स अतिरिक्त)</div>
+        </li>
+
+        <li class="route-detail-item">
+          <div class="route-detail-head">
+            <span>• अहमदाबाद से माउंट आबू (One-Way / सिंगल ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span>
+            <span class="route-detail-fare">₹3,900*</span>
+          </div>
+          <div class="route-detail-sub">(लगभग 225 किमी दूरी — <strong>न्यूनतम 300 किमी सिंगल ट्रिप पैकेज @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता</strong> | टोल टैक्स, राजस्थान बॉर्डर टैक्स व आबू एंट्री पार्किंग अतिरिक्त देय होंगे)</div>
+        </li>
+
+        <li class="route-detail-item">
+          <div class="route-detail-head">
+            <span>• अहमदाबाद से माउंट आबू और वापसी (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span>
+            <span class="route-detail-fare">₹7,500* से शुरू</span>
+          </div>
+          <div class="route-detail-sub">(2 दिन / 600 किमी औसत @ ₹12/किमी = ₹7,200 + ड्राइवर अलाउंस | 600 किमी से अधिक चलने पर ₹12/किमी, नाइट चार्ज ₹400/रात, टोल व राजस्थान बॉर्डर टैक्स अतिरिक्त)</div>
+        </li>
+
+        <li class="route-detail-item">
+          <div class="route-detail-head">
+            <span>• अहमदाबाद से राजकोट या सूरत (One-Way) <span class="pkg-badge">Fixed Pkg</span></span>
+            <span class="route-detail-fare">₹3,900*</span>
+          </div>
+          <div class="route-detail-sub">(लगभग 220–265 किमी दूरी — <strong>सिंगल ट्रिप 300 किमी पैकेज @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता</strong> | टोल टैक्स व पार्किंग वास्तविक रसीद के अनुसार देय)</div>
+        </li>
+
+        <li class="route-detail-item">
+          <div class="route-detail-head">
+            <span>• अहमदाबाद से राजकोट या सूरत (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span>
+            <span class="route-detail-fare">₹6,300*</span>
+          </div>
+          <div class="route-detail-sub">(सेम-डे वापसी ~500 किमी @ ₹12/किमी = ₹6,000 + ₹300 ड्राइवर अलाउंस | टोल टैक्स व पार्किंग वास्तविक रसीद के अनुसार देय)</div>
         </li>
 
         <li class="route-detail-item">
           <div class="route-detail-head">
             <span>• अहमदाबाद से उज्जैन (One-Way / सिंगल ट्रिप)</span>
-            <span class="route-detail-fare">₹7,300*</span>
+            <span class="route-detail-fare">₹6,300*</span>
           </div>
-          <div class="route-detail-sub">(लगभग 400 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (500 किमी @ ₹14/किमी = ₹7,000) + ₹300 ड्राइवर भत्ता लगता है</strong> | टोल टैक्स, MP बॉर्डर टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(लगभग 400 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (500 किमी @ ₹12/किमी = ₹6,000) + ₹300 ड्राइवर भत्ता लगता है</strong> | टोल टैक्स, MP बॉर्डर टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
         </li>
 
         <li class="route-detail-item">
           <div class="route-detail-head">
             <span>• अहमदाबाद से उज्जैन और वापसी (राउंड ट्रिप)</span>
-            <span class="route-detail-fare">₹11,800* से शुरू</span>
+            <span class="route-detail-fare">₹10,200* से शुरू</span>
           </div>
-          <div class="route-detail-sub">(कुल ~800 किमी @ ₹14/किमी + 2 दिन का अलाउंस ₹600 | नाइट चार्ज ₹400/रात, टोल टैक्स, MP बॉर्डर टैक्स व पार्किंग इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(कुल ~800 किमी @ ₹12/किमी = ₹9,600 + 2 दिन का अलाउंस ₹600 | नाइट चार्ज ₹400/रात, टोल टैक्स, MP बॉर्डर टैक्स व पार्किंग इस पैकेज में शामिल नहीं हैं)</div>
         </li>
 
         <li class="route-detail-item">
           <div class="route-detail-head">
             <span>• अहमदाबाद से इंदौर (One-Way / सिंगल ट्रिप)</span>
-            <span class="route-detail-fare">₹7,300*</span>
+            <span class="route-detail-fare">₹6,300*</span>
           </div>
-          <div class="route-detail-sub">(लगभग 400 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (500 किमी @ ₹14/किमी = ₹7,000) + ₹300 ड्राइवर भत्ता लगता है</strong> | टोल टैक्स, MP बॉर्डर टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(लगभग 400 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (500 किमी @ ₹12/किमी = ₹6,000) + ₹300 ड्राइवर भत्ता लगता है</strong> | टोल टैक्स, MP बॉर्डर टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
         </li>
 
         <li class="route-detail-item">
           <div class="route-detail-head">
             <span>• अहमदाबाद से इंदौर और वापसी (राउंड ट्रिप)</span>
-            <span class="route-detail-fare">₹11,800* से शुरू</span>
+            <span class="route-detail-fare">₹10,200* से शुरू</span>
           </div>
-          <div class="route-detail-sub">(कुल ~800 किमी @ ₹14/किमी + 2 दिन का अलाउंस ₹600 | नाइट चार्ज ₹400/रात, टोल टैक्स, MP बॉर्डर टैक्स व पार्किंग इस पैकेज में शामिल नहीं हैं)</div>
+          <div class="route-detail-sub">(कुल ~800 किमी @ ₹12/किमी = ₹9,600 + 2 दिन का अलाउंस ₹600 | नाइट चार्ज ₹400/रात, टोल टैक्स, MP बॉर्डर टैक्स व पार्किंग इस पैकेज में शामिल नहीं हैं)</div>
         </li>
       </ul>
 
@@ -677,7 +737,7 @@
         quoteHead: "📋 क्रियांश ट्रैवल्स - आउटस्टेशन कोटेशन व मुख्य नियम",
         quoteList: `
           <li>• <strong>गाड़ी:</strong> Hyundai Aura (Sedan AC)</li>
-          <li>• <strong>किराया:</strong> ₹14 प्रति किलोमीटर</li>
+          <li>• <strong>किराया:</strong> ₹12 प्रति किलोमीटर (स्पेशल मार्केट रेट)</li>
           <li>• <strong>न्यूनतम औसत:</strong> राउंड ट्रिप में 300 किमी/दिन (वन-वे में 250 किमी से शुरू)</li>
           <li>• <strong>ड्राइवर भत्ता (DA):</strong> ₹300 प्रति दिन (सुबह 6:00 से रात 10:00 बजे तक)</li>
           <li>• <strong>नाइट चार्ज / स्टे:</strong> ₹400 प्रति रात (रात 10:00 बजे के बाद)</li>
@@ -690,17 +750,17 @@
         r0Price: "₹499*<br><small style='font-size:11px; color:#64748b;'>(15 किमी तक)</small>",
         r1Title: "पॉइंट-टू-पॉइंट (शॉर्ट ट्रिप)",
         r1Sub: "(शहर के अंदर आने-जाने के लिए | न्यूनतम किराया ₹300)",
-        r1Price: "₹16 / किमी",
+        r1Price: "₹15 / किमी",
         r2Title: "4 घंटे / 40 किमी पैकेज",
-        r2Sub: "(40 किमी के बाद <strong>₹14/किमी</strong> और 4 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)",
+        r2Sub: "(40 किमी के बाद <strong>₹12/किमी</strong> और 4 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)",
         r3Title: "8 घंटे / 80 किमी पैकेज",
-        r3Sub: "(80 किमी के बाद <strong>₹14/किमी</strong> और 8 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)",
+        r3Sub: "(80 किमी के बाद <strong>₹12/किमी</strong> और 8 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)",
         r4Title: "12 घंटे / 120 किमी पैकेज",
-        r4Sub: "(120 किमी के बाद <strong>₹14/किमी</strong> और 12 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)",
+        r4Sub: "(120 किमी के बाद <strong>₹12/किमी</strong> और 12 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त चार्ज लगेगा | पार्किंग व टोल शामिल नहीं हैं)",
         outTitle: "🛣️ आउटस्टेशन दरें (बाहर गांव)",
         o1Title: "किराया प्रति किलोमीटर",
         o1Sub: "हाईवे राइड्स (राउंड ट्रिप में दोनों तरफ की गणना)",
-        o1Price: "₹14 / किमी",
+        o1Price: "₹12 / किमी",
         o2Title: "न्यूनतम रनिंग गणना",
         o2Sub: "राउंड ट्रिप: 300 किमी/दिन | वन-वे: न्यूनतम 250 किमी",
         o2Price: "250–300 किमी",
@@ -710,7 +770,65 @@
         o4Title: "नाइट चार्ज / स्टे",
         o4Sub: "रात 10:00 बजे के बाद या रात्रि विश्राम",
         o4Price: "₹400 / रात",
-        routePkgHead: "📍 प्रमुख आउटस्टेशन रूट पैकेज (अहमदाबाद से)",
+        routePkgHead: "📍 प्रमुख आउटस्टेशन व फिक्स रूट पैकेज (अहमदाबाद से)",
+        routeDetailList: `
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से वडोदरा (One-Way / सिंगल ट्रिप)</span><span class="route-detail-fare">₹3,300*</span></div>
+            <div class="route-detail-sub">(न्यूनतम 250 किमी नियम @ ₹12/किमी = ₹3,000 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 250 किमी का भाड़ा लागू होता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से वडोदरा और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(राउंड ट्रिप न्यूनतम 300 किमी/दिन @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर अलाउंस | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी (One-Way / सिंगल ट्रिप)</span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(न्यूनतम 300 किमी नियम @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता — <strong>चूंकि यह सिंगल ट्रिप है और गाड़ी खाली वापस आती है, इसलिए न्यूनतम 300 किमी का भाड़ा लगता है</strong> | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹5,100*</span></div>
+            <div class="route-detail-sub">(कुल ~400 किमी @ ₹12/किमी = ₹4,800 + ₹300 ड्राइवर अलाउंस | टोल टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से उदयपुर (One-Way / सिंगल ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹4,200*</span></div>
+            <div class="route-detail-sub">(लगभग 260 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (325 किमी @ ₹12/किमी = ₹3,900) + ₹300 ड्राइवर भत्ता लागू</strong> | टोल टैक्स, राजस्थान बॉर्डर टैक्स और पार्किंग अतिरिक्त देय होंगे)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से उदयपुर और वापसी (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹7,500* से शुरू</span></div>
+            <div class="route-detail-sub">(2 दिन / 600 किमी औसत @ ₹12/किमी = ₹7,200 + 1 दिन DA ₹300 से शुरू | 600 किमी से अधिक चलने पर ₹12/किमी, नाइट चार्ज ₹400/रात, टोल व राजस्थान बॉर्डर टैक्स अतिरिक्त)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से माउंट आबू (One-Way / सिंगल ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(लगभग 225 किमी दूरी — <strong>न्यूनतम 300 किमी सिंगल ट्रिप पैकेज @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता</strong> | टोल टैक्स, राजस्थान बॉर्डर टैक्स व आबू एंट्री पार्किंग अतिरिक्त देय होंगे)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से माउंट आबू और वापसी (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹7,500* से शुरू</span></div>
+            <div class="route-detail-sub">(2 दिन / 600 किमी औसत @ ₹12/किमी = ₹7,200 + ड्राइवर अलाउंस | 600 किमी से अधिक चलने पर ₹12/किमी, नाइट चार्ज ₹400/रात, टोल व राजस्थान बॉर्डर टैक्स अतिरिक्त)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से राजकोट या सूरत (One-Way) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(लगभग 220–265 किमी दूरी — <strong>सिंगल ट्रिप 300 किमी पैकेज @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर भत्ता</strong> | टोल टैक्स व पार्किंग वास्तविक रसीद के अनुसार देय)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से राजकोट या सूरत (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹6,300*</span></div>
+            <div class="route-detail-sub">(सेम-डे वापसी ~500 किमी @ ₹12/किमी = ₹6,000 + ₹300 ड्राइवर अलाउंस | टोल टैक्स व पार्किंग वास्तविक रसीद के अनुसार देय)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से उज्जैन (One-Way / सिंगल ट्रिप)</span><span class="route-detail-fare">₹6,300*</span></div>
+            <div class="route-detail-sub">(लगभग 400 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (500 किमी @ ₹12/किमी = ₹6,000) + ₹300 ड्राइवर भत्ता लगता है</strong> | टोल टैक्स, MP बॉर्डर टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से उज्जैन और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹10,200* से शुरू</span></div>
+            <div class="route-detail-sub">(कुल ~800 किमी @ ₹12/किमी = ₹9,600 + 2 दिन का अलाउंस ₹600 | नाइट चार्ज ₹400/रात, टोल टैक्स, MP बॉर्डर टैक्स व पार्किंग इस पैकेज में शामिल नहीं हैं)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से इंदौर (One-Way / सिंगल ट्रिप)</span><span class="route-detail-fare">₹6,300*</span></div>
+            <div class="route-detail-sub">(लगभग 400 किमी दूरी — <strong>सिंगल ट्रिप में गाड़ी खाली वापस आने के कारण 1.25x भाड़ा (500 किमी @ ₹12/किमी = ₹6,000) + ₹300 ड्राइवर भत्ता लगता है</strong> | टोल टैक्स, MP बॉर्डर टैक्स, पार्किंग और अन्य खर्चे इस पैकेज में शामिल नहीं हैं)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• अहमदाबाद से इंदौर और वापसी (राउंड ट्रिप)</span><span class="route-detail-fare">₹10,200* से शुरू</span></div>
+            <div class="route-detail-sub">(कुल ~800 किमी @ ₹12/किमी = ₹9,600 + 2 दिन का अलाउंस ₹600 | नाइट चार्ज ₹400/रात, टोल टैक्स, MP बॉर्डर टैक्स व पार्किंग इस पैकेज में शामिल नहीं हैं)</div>
+          </li>
+        `,
         multiDayNote: "<strong>📌 3 दिन / 2 रात की यात्रा का उदाहरण:</strong> यदि आप पहले दिन जाते हैं, रात को वहां रुकते हैं और तीसरे दिन वापस आते हैं, तो पहले दिन का डे अलाउंस (₹300), दोनों रातों का नाइट चार्ज (₹400 × 2 = ₹800), दूसरे दिन का डे अलाउंस (₹300) और तीसरे दिन वापसी का डे अलाउंस (₹300) — यानी कुल <strong>3 दिन का DA (₹900) + 2 रात का नाइट चार्ज (₹800)</strong> लागू होगा।",
         tourHead: "🏛️ लोकप्रिय तीर्थ एवं टूर पैकेज (अहमदाबाद से)",
         revHead: "⭐ ग्राहकों के अनुभव (Customer Reviews)",
@@ -736,7 +854,7 @@
         quoteHead: "📋 ક્રિયાંશ ટ્રાવેલ્સ - આઉટસ્ટેશન કોટેશન અને મુખ્ય નિયમો",
         quoteList: `
           <li>• <strong>ગાડી:</strong> Hyundai Aura (Sedan AC)</li>
-          <li>• <strong>ભાડું:</strong> ₹14 પ્રતિ કિલોમીટર</li>
+          <li>• <strong>ભાડું:</strong> ₹12 પ્રતિ કિલોમીટર (સ્પેશિયલ માર્કેટ રેટ)</li>
           <li>• <strong>ન્યૂનતમ એવરેજ:</strong> રાઉન્ડ ટ્રિપમાં 300 કિમી/દિવસ (વન-વેમાં 250 કિમીથી શરૂ)</li>
           <li>• <strong>ડ્રાઈવર ભથ્થું (DA):</strong> ₹300 પ્રતિ દિવસ (સવારે 6:00 થી રાત્રે 10:00 સુધી)</li>
           <li>• <strong>નાઈટ ચાર્જ / સ્ટે:</strong> ₹400 પ્રતિ રાત (રાત્રે 10:00 વાગ્યા પછી)</li>
@@ -749,17 +867,17 @@
         r0Price: "₹499*<br><small style='font-size:11px; color:#64748b;'>(15 કિમી સુધી)</small>",
         r1Title: "પોઈન્ટ-ટુ-પોઈન્ટ (શોર્ટ ટ્રિપ)",
         r1Sub: "(શહેરમાં જવા-આવવા માટે | ન્યૂનતમ ભાડું ₹300)",
-        r1Price: "₹16 / કિમી",
+        r1Price: "₹15 / કિમી",
         r2Title: "4 કલાક / 40 કિમી પેકેજ",
-        r2Sub: "(40 કિમી પછી <strong>₹14/કિમી</strong> અને 4 કલાક પછી <strong>₹150/કલાક</strong> વધારાનો ચાર્જ લાગશે | પાર્કિંગ અને ટોલ સામેલ નથી)",
+        r2Sub: "(40 કિમી પછી <strong>₹12/કિમી</strong> અને 4 કલાક પછી <strong>₹150/કલાક</strong> વધારાનો ચાર્જ લાગશે | પાર્કિંગ અને ટોલ સામેલ નથી)",
         r3Title: "8 કલાક / 80 કિમી પેકેજ",
-        r3Sub: "(80 કિમી પછી <strong>₹14/કિમી</strong> અને 8 કલાક પછી <strong>₹150/કલાક</strong> વધારાનો ચાર્જ લાગશે | પાર્કિંગ અને ટોલ સામેલ નથી)",
+        r3Sub: "(80 કિમી પછી <strong>₹12/કિમી</strong> અને 8 કલાક પછી <strong>₹150/કલાક</strong> વધારાનો ચાર્જ લાગશે | પાર્કિંગ અને ટોલ સામેલ નથી)",
         r4Title: "12 કલાક / 120 કિમી પેકેજ",
-        r4Sub: "(120 કિમી પછી <strong>₹14/કિમી</strong> અને 12 કલાક પછી <strong>₹150/કલાક</strong> વધારાનો ચાર્જ લાગશે | પાર્કિંગ અને ટોલ સામેલ નથી)",
+        r4Sub: "(120 કિમી પછી <strong>₹12/કિમી</strong> અને 12 કલાક પછી <strong>₹150/કલાક</strong> વધારાનો ચાર્જ લાગશે | પાર્કિંગ અને ટોલ સામેલ નથી)",
         outTitle: "🛣️ આઉટસ્ટેશન દરો (બહાર ગામ)",
         o1Title: "ભાડું પ્રતિ કિલોમીટર",
         o1Sub: "હાઈવે રાઈડ્સ (રાઉન્ડ ટ્રિપમાં બંને તરફ)",
-        o1Price: "₹14 / કિમી",
+        o1Price: "₹12 / કિમી",
         o2Title: "ન્યૂનતમ રનિંગ ગણતરી",
         o2Sub: "રાઉન્ડ ટ્રિપ: 300 કિમી/દિવસ | વન-વે: ન્યૂનતમ 250 કિમી",
         o2Price: "250–300 કિમી",
@@ -769,7 +887,65 @@
         o4Title: "નાઈટ ચાર્જ / સ્ટે",
         o4Sub: "રાત્રે 10:00 પછી અથવા રાત્રિ રોકાણ",
         o4Price: "₹400 / રાત",
-        routePkgHead: "📍 મુખ્ય આઉટસ્ટેશન રૂટ પેકેજ (અમદાવાદથી)",
+        routePkgHead: "📍 મુખ્ય આઉટસ્ટેશન અને ફિક્સ રૂટ પેકેજ (અમદાવાદથી)",
+        routeDetailList: `
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી વડોદરા (One-Way / સિંગલ ટ્રિપ)</span><span class="route-detail-fare">₹3,300*</span></div>
+            <div class="route-detail-sub">(ન્યૂનતમ 250 કિમી નિયમ @ ₹12/કિમી = ₹3,000 + ₹300 ડ્રાઈવર ભથ્થું — <strong>સિંગલ ટ્રિપમાં ગાડી ખાલી પરત આવતી હોવાથી ન્યૂનતમ 250 કિમીનું ભાડું લાગુ પડે છે</strong> | ટોલ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી વડોદરા અને પરત (રાઉન્ડ ટ્રિપ)</span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(રાઉન્ડ ટ્રિપ ન્યૂનતમ 300 કિમી/દિવસ @ ₹12/કિમી = ₹3,600 + ₹300 ડ્રાઈવર ભથ્થું | ટોલ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી સ્ટેચ્યુ ઓફ યુનિટી (One-Way / સિંગલ ટ્રિપ)</span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(ન્યૂનતમ 300 કિમી નિયમ @ ₹12/કિમી = ₹3,600 + ₹300 ડ્રાઈવર ભથ્થું — <strong>સિંગલ ટ્રિપમાં ગાડી ખાલી પરત આવતી હોવાથી ન્યૂનતમ 300 કિમીનું ભાડું લાગુ</strong> | ટોલ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી સ્ટેચ્યુ ઓફ યુનિટી અને પરત (રાઉન્ડ ટ્રિપ)</span><span class="route-detail-fare">₹5,100*</span></div>
+            <div class="route-detail-sub">(કુલ ~400 કિમી @ ₹12/કિમી = ₹4,800 + ₹300 ડ્રાઈવર ભથ્થું | ટોલ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી ઉદયપુર (One-Way / સિંગલ ટ્રિપ) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹4,200*</span></div>
+            <div class="route-detail-sub">(આશરે 260 કિમી અંતર — <strong>સિંગલ ટ્રિપમાં 1.25x ભાડું (325 કિમી @ ₹12/કિમી = ₹3,900) + ₹300 ડ્રાઈવર ભથ્થું</strong> | ટોલ, રાજસ્થાન બોર્ડર ટેક્સ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી ઉદયપુર અને પરત (રાઉન્ડ ટ્રિપ) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹7,500* થી શરૂ</span></div>
+            <div class="route-detail-sub">(2 દિવસ / 600 કિમી એવરેજ @ ₹12/કિમી = ₹7,200 + 1 દિવસ DA ₹300 થી શરૂ | નાઈટ ચાર્જ ₹400/રાત, ટોલ અને બોર્ડર ટેક્સ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી માઉન્ટ આબુ (One-Way / સિંગલ ટ્રિપ) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(આશરે 225 કિમી અંતર — <strong>ન્યૂનતમ 300 કિમી સિંગલ ટ્રિપ પેકેજ @ ₹12/કિમી = ₹3,600 + ₹300 ડ્રાઈવર ભથ્થું</strong> | ટોલ, રાજસ્થાન બોર્ડર ટેક્સ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી માઉન્ટ આબુ અને પરત (રાઉન્ડ ટ્રિપ) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹7,500* થી શરૂ</span></div>
+            <div class="route-detail-sub">(2 દિવસ / 600 કિમી એવરેજ @ ₹12/કિમી = ₹7,200 + ડ્રાઈવર એલાઉન્સ | નાઈટ ચાર્જ ₹400/રાત, ટોલ અને બોર્ડર ટેક્સ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી રાજકોટ અથવા સુરત (One-Way) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(આશરે 220–265 કિમી અંતર — <strong>સિંગલ ટ્રિપ 300 કિમી પેકેજ @ ₹12/કિમી = ₹3,600 + ₹300 ડ્રાઈવર ભથ્થું</strong> | ટોલ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી રાજકોટ અથવા સુરત (રાઉન્ડ ટ્રિપ) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹6,300*</span></div>
+            <div class="route-detail-sub">(સેમ-ડે રિટર્ન ~500 કિમી @ ₹12/કિમી = ₹6,000 + ₹300 ડ્રાઈવર એલાઉન્સ | ટોલ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી ઉજ્જૈન (One-Way / સિંગલ ટ્રિપ)</span><span class="route-detail-fare">₹6,300*</span></div>
+            <div class="route-detail-sub">(આશરે 400 કિમી અંતર — <strong>સિંગલ ટ્રિપમાં 1.25x ભાડું (500 કિમી @ ₹12/કિમી = ₹6,000) + ₹300 ડ્રાઈવર ભથ્થું</strong> | ટોલ, MP બોર્ડર ટેક્સ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી ઉજ્જૈન અને પરત (રાઉન્ડ ટ્રિપ)</span><span class="route-detail-fare">₹10,200* થી શરૂ</span></div>
+            <div class="route-detail-sub">(કુલ ~800 કિમી @ ₹12/કિમી = ₹9,600 + 2 દિવસ DA ₹600 | નાઈટ ચાર્જ ₹400/રાત, ટોલ, MP બોર્ડર ટેક્સ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી ઈન્દોર (One-Way / સિંગલ ટ્રિપ)</span><span class="route-detail-fare">₹6,300*</span></div>
+            <div class="route-detail-sub">(આશરે 400 કિમી અંતર — <strong>સિંગલ ટ્રિપમાં 1.25x ભાડું (500 કિમી @ ₹12/કિમી = ₹6,000) + ₹300 ડ્રાઈવર ભથ્થું</strong> | ટોલ, MP બોર્ડર ટેક્સ અને પાર્કિંગ અલગથી)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• અમદાવાદથી ઈન્દોર અને પરત (રાઉન્ડ ટ્રિપ)</span><span class="route-detail-fare">₹10,200* થી શરૂ</span></div>
+            <div class="route-detail-sub">(કુલ ~800 કિમી @ ₹12/કિમી = ₹9,600 + 2 દિવસ DA ₹600 | નાઈટ ચાર્જ ₹400/રાત, ટોલ, MP બોર્ડર ટેક્સ અને પાર્કિંગ અલગથી)</div>
+          </li>
+        `,
         multiDayNote: "<strong>📌 3 દિવસ / 2 રાતની મુસાફરીનું ઉદાહરણ:</strong> જો તમે પહેલા દિવસે જાઓ છો, રાત્રે ત્યાં રોકાઓ છો અને ત્રીજા દિવસે પરત આવો છો, તો કુલ <strong>3 દિવસનું DA (₹300 × 3 = ₹900)</strong> અને <strong>2 રાતનો નાઈટ ચાર્જ (₹400 × 2 = ₹800)</strong> લાગુ પડશે.",
         tourHead: "🏛️ લોકપ્રિય યાત્રા પેકેજ (અમદાવાદથી)",
         revHead: "⭐ ગ્રાહકોના અનુભવ (Customer Reviews)",
@@ -795,7 +971,7 @@
         quoteHead: "📋 Kriyansh Travels - Outstation Quotation & Rules",
         quoteList: `
           <li>• <strong>Vehicle:</strong> Hyundai Aura (Sedan AC)</li>
-          <li>• <strong>Rate:</strong> ₹14 per kilometer</li>
+          <li>• <strong>Rate:</strong> ₹12 per kilometer (Special Market Rate)</li>
           <li>• <strong>Minimum Average:</strong> 300 km/day for Round Trips (250 km min. for One-Way)</li>
           <li>• <strong>Driver Allowance (DA):</strong> ₹300 per day (6:00 AM to 10:00 PM)</li>
           <li>• <strong>Night Charge / Stay:</strong> ₹400 per night (After 10:00 PM)</li>
@@ -808,17 +984,17 @@
         r0Price: "₹499*<br><small style='font-size:11px; color:#64748b;'>(Up to 15 km)</small>",
         r1Title: "Point-to-Point (Short Trips)",
         r1Sub: "(For intracity travels & commute | Minimum fare ₹300)",
-        r1Price: "₹16 / km",
+        r1Price: "₹15 / km",
         r2Title: "4 Hours / 40 km Package",
-        r2Sub: "(Beyond 40 km: <strong>₹14/km</strong> & beyond 4 hrs: <strong>₹150/hr</strong> extra | Parking & tolls excluded)",
+        r2Sub: "(Beyond 40 km: <strong>₹12/km</strong> & beyond 4 hrs: <strong>₹150/hr</strong> extra | Parking & tolls excluded)",
         r3Title: "8 Hours / 80 km Package",
-        r3Sub: "(Beyond 80 km: <strong>₹14/km</strong> & beyond 8 hrs: <strong>₹150/hr</strong> extra | Parking & tolls excluded)",
+        r3Sub: "(Beyond 80 km: <strong>₹12/km</strong> & beyond 8 hrs: <strong>₹150/hr</strong> extra | Parking & tolls excluded)",
         r4Title: "12 Hours / 120 km Package",
-        r4Sub: "(Beyond 120 km: <strong>₹14/km</strong> & beyond 12 hrs: <strong>₹150/hr</strong> extra | Parking & tolls excluded)",
+        r4Sub: "(Beyond 120 km: <strong>₹12/km</strong> & beyond 12 hrs: <strong>₹150/hr</strong> extra | Parking & tolls excluded)",
         outTitle: "🛣️ Outstation Rates",
         o1Title: "Per Kilometer Fare",
         o1Sub: "Highway rides (both-way calculation for round trips)",
-        o1Price: "₹14 / km",
+        o1Price: "₹12 / km",
         o2Title: "Minimum Running Limit",
         o2Sub: "Round Trip: 300 km/day | One-Way: Min. 250 km",
         o2Price: "250–300 km",
@@ -828,7 +1004,65 @@
         o4Title: "Night Charge / Stay",
         o4Sub: "After 10:00 PM or overnight halt",
         o4Price: "₹400 / night",
-        routePkgHead: "📍 Popular Outstation Route Packages (From Ahmedabad)",
+        routePkgHead: "📍 Popular Outstation & Fixed Route Packages (From Ahmedabad)",
+        routeDetailList: `
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Vadodara (One-Way Drop)</span><span class="route-detail-fare">₹3,300*</span></div>
+            <div class="route-detail-sub">(Min. 250 km rule @ ₹12/km = ₹3,000 + ₹300 Driver Allowance — <strong>applies as vehicle returns empty on single drops</strong> | Tolls & parking extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Vadodara & Return (Round Trip)</span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(Round trip min. 300 km/day @ ₹12/km = ₹3,600 + ₹300 Driver Allowance | Tolls & parking extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Statue of Unity (One-Way Drop)</span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(Min. 300 km rule @ ₹12/km = ₹3,600 + ₹300 Driver Allowance — <strong>applies as vehicle returns empty on single drops</strong> | Tolls & parking extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Statue of Unity & Return (Round Trip)</span><span class="route-detail-fare">₹5,100*</span></div>
+            <div class="route-detail-sub">(Total ~400 km @ ₹12/km = ₹4,800 + ₹300 Driver Allowance | Tolls & parking extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Udaipur (One-Way Drop) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹4,200*</span></div>
+            <div class="route-detail-sub">(~260 km distance — <strong>1.25x single-drop return coverage (325 km @ ₹12/km = ₹3,900) + ₹300 DA</strong> | Tolls, Rajasthan border tax & parking extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Udaipur & Return (Round Trip) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹7,500* onwards</span></div>
+            <div class="route-detail-sub">(2 Days / 600 km avg @ ₹12/km = ₹7,200 + DA | Extra km @ ₹12/km, night stay ₹400/night, tolls & Rajasthan border tax extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Mount Abu (One-Way Drop) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(~225 km distance — <strong>Min. 300 km one-way package @ ₹12/km = ₹3,600 + ₹300 DA</strong> | Tolls, Rajasthan border tax & Abu parking extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Mount Abu & Return (Round Trip) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹7,500* onwards</span></div>
+            <div class="route-detail-sub">(2 Days / 600 km avg @ ₹12/km = ₹7,200 + DA | Extra km @ ₹12/km, night stay ₹400/night, tolls & Rajasthan border tax extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Rajkot or Surat (One-Way) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹3,900*</span></div>
+            <div class="route-detail-sub">(~220–265 km distance — <strong>300 km one-way package @ ₹12/km = ₹3,600 + ₹300 DA</strong> | Tolls & parking payable as per actual receipts)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Rajkot or Surat (Round Trip) <span class="pkg-badge">Fixed Pkg</span></span><span class="route-detail-fare">₹6,300*</span></div>
+            <div class="route-detail-sub">(Same-day return ~500 km @ ₹12/km = ₹6,000 + ₹300 Driver Allowance | Tolls & parking payable as per actual receipts)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Ujjain (One-Way Drop)</span><span class="route-detail-fare">₹6,300*</span></div>
+            <div class="route-detail-sub">(~400 km distance — <strong>1.25x single-drop return coverage (500 km @ ₹12/km = ₹6,000) + ₹300 DA</strong> | Tolls, MP border tax & parking extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Ujjain & Return (Round Trip)</span><span class="route-detail-fare">₹10,200* onwards</span></div>
+            <div class="route-detail-sub">(Total ~800 km @ ₹12/km = ₹9,600 + 2 Days DA ₹600 | Night stay ₹400/night, tolls, MP border tax & parking extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Indore (One-Way Drop)</span><span class="route-detail-fare">₹6,300*</span></div>
+            <div class="route-detail-sub">(~400 km distance — <strong>1.25x single-drop return coverage (500 km @ ₹12/km = ₹6,000) + ₹300 DA</strong> | Tolls, MP border tax & parking extra)</div>
+          </li>
+          <li class="route-detail-item">
+            <div class="route-detail-head"><span>• Ahmedabad to Indore & Return (Round Trip)</span><span class="route-detail-fare">₹10,200* onwards</span></div>
+            <div class="route-detail-sub">(Total ~800 km @ ₹12/km = ₹9,600 + 2 Days DA ₹600 | Night stay ₹400/night, tolls, MP border tax & parking extra)</div>
+          </li>
+        `,
         multiDayNote: "<strong>📌 3 Days / 2 Nights Trip Example:</strong> If you depart on Day 1, stay 2 nights, and return on Day 3, you pay for <strong>3 Days DA (₹300 × 3 = ₹900)</strong> plus <strong>2 Nights Stay Charge (₹400 × 2 = ₹800)</strong>.",
         tourHead: "🏛️ Popular Pilgrimage & Tours (From Ahmedabad)",
         revHead: "⭐ Customer Testimonials",
@@ -889,6 +1123,7 @@
       document.getElementById('o4Sub').innerHTML = d.o4Sub;
       document.getElementById('o4Price').innerHTML = d.o4Price;
       document.getElementById('routePkgHead').innerHTML = d.routePkgHead;
+      document.getElementById('routeDetailList').innerHTML = d.routeDetailList;
       document.getElementById('multiDayNote').innerHTML = d.multiDayNote;
       document.getElementById('tourHead').innerHTML = d.tourHead;
       document.getElementById('revHead').innerHTML = d.revHead;
