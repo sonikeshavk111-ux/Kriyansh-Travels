@@ -40,7 +40,6 @@
       padding-bottom: 95px;
     }
 
-    /* Sticky Top Navbar - Rich Navy */
     .top-nav {
       background: var(--navy-deep);
       padding: 13px 18px;
@@ -92,10 +91,10 @@
       box-shadow: 0 2px 8px rgba(245, 158, 11, 0.45);
     }
 
-    /* Bold Royal Hero Section */
+    /* Hero Banner synced with photo1.jpeg */
     .hero {
-      background: linear-gradient(135deg, rgba(7, 25, 48, 0.94) 0%, rgba(15, 44, 89, 0.90) 55%, rgba(4, 120, 87, 0.88) 100%),
-                  url('photo1.jpg'), url('car%20frount-side.jpg.jpeg') center/cover no-repeat;
+      background: linear-gradient(135deg, rgba(7, 25, 48, 0.92) 0%, rgba(15, 44, 89, 0.88) 55%, rgba(4, 120, 87, 0.85) 100%),
+                  url('photo1.jpeg') center/cover no-repeat;
       color: #ffffff;
       text-align: center;
       padding: 44px 18px 46px;
@@ -135,7 +134,6 @@
       padding: 0 14px;
     }
 
-    /* Bold Cards */
     .card {
       background: var(--card-white);
       border-radius: 18px;
@@ -161,7 +159,6 @@
       border-bottom: 2px solid #e2e8f0;
     }
 
-    /* Trust Strip */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -187,7 +184,6 @@
       margin-top: 2px;
     }
 
-    /* Why Choose Us Pills */
     .trust-pills {
       display: flex;
       flex-wrap: wrap;
@@ -205,7 +201,6 @@
       border-radius: 20px;
     }
 
-    /* Instant Fare Calculator - Bold Dark Navy Card */
     .calc-card {
       background: linear-gradient(145deg, #071930 0%, #0f2c59 100%);
       color: #ffffff;
@@ -267,13 +262,6 @@
     }
 
     /* Gallery & Videos */
-    .tap-hint {
-      font-size: 12px;
-      color: var(--emerald);
-      font-weight: 700;
-      margin-bottom: 10px;
-      display: block;
-    }
     .dynamic-gallery {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -281,72 +269,16 @@
     }
     .gallery-item {
       width: 100%;
-      height: 145px;
+      height: 140px;
       object-fit: cover;
       border-radius: 12px;
       border: 2px solid #cbd5e1;
-      cursor: pointer;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .gallery-item:active {
-      transform: scale(0.97);
     }
     .gallery-item.main-photo {
       grid-column: span 2;
-      height: 230px;
+      height: 240px;
       border-color: var(--navy-mid);
     }
-
-    /* Fullscreen Lightbox Popup */
-    .lightbox-modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.94);
-      z-index: 9999;
-      justify-content: center;
-      align-items: center;
-      padding: 16px;
-      flex-direction: column;
-    }
-    .lightbox-modal.open {
-      display: flex;
-    }
-    .lightbox-close {
-      position: absolute;
-      top: 16px;
-      right: 18px;
-      background: #ef4444;
-      color: #ffffff;
-      border: 2px solid #ffffff;
-      border-radius: 50%;
-      width: 42px;
-      height: 42px;
-      font-size: 22px;
-      font-weight: 800;
-      line-height: 1;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
-      z-index: 10000;
-    }
-    .lightbox-img {
-      max-width: 100%;
-      max-height: 82vh;
-      object-fit: contain;
-      border-radius: 10px;
-      border: 2px solid rgba(255, 255, 255, 0.25);
-    }
-    .lightbox-caption {
-      color: #fde68a;
-      font-size: 13px;
-      font-weight: 700;
-      margin-top: 12px;
-      text-align: center;
-    }
-
     .video-unit { margin-bottom: 14px; }
     .video-unit:last-child { margin-bottom: 0; }
     .video-box {
@@ -365,7 +297,6 @@
       margin-top: 6px;
     }
 
-    /* Quotation Rules */
     .quote-summary {
       background: #f8fafc;
       border: 1.5px solid #93c5fd;
@@ -404,7 +335,6 @@
       line-height: 1.55;
     }
 
-    /* Rate Tables */
     .rate-table { width: 100%; border-collapse: collapse; }
     .rate-table tr { border-bottom: 1.5px solid #e2e8f0; }
     .rate-table tr:last-child { border-bottom: none; }
@@ -421,7 +351,6 @@
     }
     .outstation-price { color: var(--emerald) !important; }
 
-    /* Route Packages */
     .route-detail-list { list-style: none; }
     .route-detail-item {
       padding: 13px 0;
@@ -464,7 +393,6 @@
       vertical-align: middle;
     }
 
-    /* Bold Smart Tour Planner (Bullet Points + Expandable Accordion) */
     .guide-card {
       background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%);
       border: 2px solid #f59e0b;
@@ -631,7 +559,6 @@
       box-shadow: 0 3px 10px rgba(4, 120, 87, 0.25);
     }
 
-    /* Reviews & Terms */
     .review-card {
       background: #f8fafc;
       border: 1.5px solid #cbd5e1;
@@ -657,781 +584,5 @@
     }
     .terms-box strong { color: var(--gold-bright); }
 
-    /* Bottom Sticky CTA */
     .bottom-bar {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: rgba(7, 25, 48, 0.96);
-      backdrop-filter: blur(8px);
-      padding: 12px 16px;
-      display: flex;
-      gap: 12px;
-      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.25);
-      border-top: 2px solid var(--gold-bright);
-      z-index: 1000;
-    }
-    .btn {
-      flex: 1;
-      padding: 13px 0;
-      border-radius: 30px;
-      text-align: center;
-      text-decoration: none;
-      font-weight: 800;
-      font-size: 15px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-    .btn-call { background: linear-gradient(135deg, #f59e0b, #d97706); color: #071930; }
-    .btn-wa { background: linear-gradient(135deg, #10b981, #047857); color: #ffffff; }
-  </style>
-</head>
-<body>
-
-  <!-- Top Sticky Nav -->
-  <div class="top-nav">
-    <div class="brand-title">🚖 Kriyansh <span>Travels</span></div>
-    <div class="lang-switcher">
-      <button class="lang-btn active" onclick="setLang('hi', this)">हिन्दी</button>
-      <button class="lang-btn" onclick="setLang('gu', this)">ગુજરાતી</button>
-      <button class="lang-btn" onclick="setLang('en', this)">EN</button>
-    </div>
-  </div>
-
-  <!-- Hero Banner -->
-  <div class="hero">
-    <span class="hero-badge" id="heroBadge">अहमदाबाद • गुजरात • मध्य प्रदेश • राजस्थान</span>
-    <h1 id="heroTitle">सटीक, सुरक्षित एवं प्रीमियम कैब सेवा</h1>
-    <p id="heroSub">नई Hyundai Aura Prime AC सेडान के साथ आपका हर सफर बने यादगार और आरामदायक।</p>
-  </div>
-
-  <div class="container">
-
-    <!-- Trust Stats & Why Choose Us -->
-    <div class="card" style="margin-top: 4px; padding: 16px;">
-      <div class="stats-grid">
-        <div class="stat-box">
-          <div class="stat-num">4.9 ★</div>
-          <div class="stat-lbl" id="st1">कस्टमर रेटिंग</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num">100%</div>
-          <div class="stat-lbl" id="st2">ऑन-टाइम पिकअप</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num">24x7</div>
-          <div class="stat-lbl" id="st3">डायरेक्ट सपोर्ट</div>
-        </div>
-      </div>
-      <div class="trust-pills" id="trustPills">
-        <span class="t-pill">✔ नो सर्ज प्राइसिंग</span>
-        <span class="t-pill">✔ चिल्ड रियर AC</span>
-        <span class="t-pill">✔ 4-बैग बूट स्पेस</span>
-        <span class="t-pill">✔ अनुभवी हाईवे ड्राइवर</span>
-      </div>
-    </div>
-
-    <!-- Instant Live Fare Calculator -->
-    <div class="card calc-card">
-      <div class="card-title" id="calcTitle">
-        🧮 तुरंत किराया कैलकुलेटर (Live Fare Estimator)
-      </div>
-      <div class="calc-grid">
-        <div class="calc-group">
-          <label id="lblTripType">यात्रा का प्रकार चुनें</label>
-          <select id="calcType" onchange="calculateFare()">
-            <option value="round">राउंड ट्रिप (जाना + आना @ ₹12/km)</option>
-            <option value="oneway">वन-वे ड्रॉप (Single Drop)</option>
-          </select>
-        </div>
-        <div class="calc-group">
-          <label id="lblKm">अनुमानित कुल दूरी (KM)</label>
-          <input type="number" id="calcKm" value="300" min="10" max="5000" oninput="calculateFare()">
-        </div>
-        <div class="calc-group" id="daysGroup">
-          <label id="lblDays">कुल दिन (Days)</label>
-          <input type="number" id="calcDays" value="1" min="1" max="30" oninput="calculateFare()">
-        </div>
-        <div class="calc-group" id="nightsGroup">
-          <label id="lblNights">नाइट स्टे (रात 10 के बाद)</label>
-          <input type="number" id="calcNights" value="0" min="0" max="30" oninput="calculateFare()">
-        </div>
-      </div>
-      <div class="calc-result">
-        <div>
-          <div class="calc-res-title" id="calcRuleText">न्यूनतम 300 km/दिन @ ₹12/km + ₹300 DA</div>
-          <div class="calc-res-sub" id="calcExtraNote">*टोल टैक्स व पार्किंग वास्तविक रसीद अनुसार अतिरिक्त</div>
-        </div>
-        <div class="calc-res-amount" id="calcAmount">₹3,900*</div>
-      </div>
-    </div>
-
-    <!-- 10 Photos Dynamic Gallery with Tap-to-Zoom -->
-    <div class="card card-emerald">
-      <div class="card-title" id="galleryTitle">
-        📸 गाड़ी की असली तस्वीरें (Photo Gallery)
-      </div>
-      <span class="tap-hint" id="tapHint">🔍 पूरी तस्वीर देखने के लिए किसी भी फोटो पर टैप करें</span>
-      <div class="dynamic-gallery">
-        <img src="photo1.jpg" alt="Hyundai Aura Front View" class="gallery-item main-photo" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car%20frount-side.jpg.jpeg';}else{this.style.display='none';}">
-        <img src="photo2.jpg" alt="Hyundai Aura Side View" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car%20side-view.jpg.jpeg';}else{this.style.display='none';}">
-        <img src="photo3.jpg" alt="Hyundai Aura Left Angle" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car%20left-side.jpg.jpeg';}else{this.style.display='none';}">
-        <img src="photo4.jpg" alt="Boot Space (4 Bags)" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car-boot.jpg';}else{this.style.display='none';}">
-        <img src="photo5.jpg" alt="Rear AC Vent" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car-ac.jpg';}else{this.style.display='none';}">
-        <img src="photo6.jpg" alt="Clean Cabin Interior" class="gallery-item" onclick="openLightbox(this)" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='car-interior.jpg';}else{this.style.display='none';}">
-        <img src="photo7.jpg" alt="Fleet Photo 7" class="gallery-item" onclick="openLightbox(this)" onerror="this.style.display='none';">
-        <img src="photo8.jpg" alt="Fleet Photo 8" class="gallery-item" onclick="openLightbox(this)" onerror="this.style.display='none';">
-        <img src="photo9.jpg" alt="Fleet Photo 9" class="gallery-item" onclick="openLightbox(this)" onerror="this.style.display='none';">
-        <img src="photo10.jpg" alt="Fleet Photo 10" class="gallery-item" onclick="openLightbox(this)" onerror="this.style.display='none';">
-      </div>
-    </div>
-
-    <!-- Videos Dynamic Player -->
-    <div class="card" id="videoCard">
-      <div class="card-title" id="videoSectionTitle">
-        🎥 गाड़ी के वीडियो टूर (Video Gallery)
-      </div>
-      <div class="video-unit" id="vidUnit1">
-        <div class="video-box">
-          <video controls playsinline preload="metadata" onerror="handleVidError('vidUnit1')">
-            <source src="video1.mp4" type="video/mp4">
-            <source src="car-vidio.mp4.mp4" type="video/mp4" onerror="handleVidError('vidUnit1')">
-          </video>
-        </div>
-        <div class="video-caption" id="vc1">गाड़ी का 360° वीडियो वॉक-अराउंड</div>
-      </div>
-      <div class="video-unit" id="vidUnit2">
-        <div class="video-box">
-          <video controls playsinline preload="metadata" onerror="handleVidError('vidUnit2')">
-            <source src="video2.mp4" type="video/mp4">
-            <source src="car-video2.mp4" type="video/mp4" onerror="handleVidError('vidUnit2')">
-          </video>
-        </div>
-        <div class="video-caption" id="vc2">केबिन व इंटीरियर राइड वीडियो</div>
-      </div>
-    </div>
-
-    <!-- Outstation Quotation Rules -->
-    <div class="card">
-      <div class="card-title" id="quoteHead">
-        📋 आउटस्टेशन कोटेशन व मुख्य नियम
-      </div>
-      <div class="quote-summary">
-        <ul class="quote-list" id="quoteList">
-          <li><strong>गाड़ी:</strong> Hyundai Aura Prime (Sedan AC)</li>
-          <li><strong>राउंड ट्रिप किराया:</strong> ₹12 प्रति किलोमीटर (न्यूनतम 300 किमी/दिन)</li>
-          <li><strong>वन-वे ड्रॉप (150 किमी तक):</strong> ₹19 प्रति किलोमीटर (पिकअप से ड्रॉप दूरी — <strong>कोई DA नहीं</strong>)</li>
-          <li><strong>वन-वे ड्रॉप (150 किमी से अधिक):</strong> न्यूनतम 250 किमी नियम (@ ₹12/किमी + ₹300 DA)</li>
-          <li><strong>ड्राइवर भत्ता (DA):</strong> ₹300 प्रति दिन (सुबह 6:00 से रात 10:00 बजे तक)</li>
-          <li><strong>नाइट चार्ज / स्टे:</strong> ₹400 प्रति रात (रात 10:00 बजे के बाद)</li>
-          <li><strong>अन्य खर्चे:</strong> टोल टैक्स, स्टेट बॉर्डर एंट्री टैक्स और पार्किंग वास्तविक सरकारी रसीद के अनुसार देय।</li>
-        </ul>
-        <div class="night-rule-alert" id="nightRuleAlert">
-          <strong>⏰ समय व नाइट चार्ज का नियम:</strong> डे ड्राइवर अलाउंस ₹300 सुबह 6:00 से रात 10:00 बजे तक का रहेगा। यदि यात्रा रात 10:00 बजे के बाद जारी रहती है या रात में वापसी होती है, तो ₹400 नाइट ड्राइविंग चार्ज अतिरिक्त देय होगा।
-        </div>
-      </div>
-    </div>
-
-    <!-- Airport & Local City Packages -->
-    <div class="card">
-      <div class="card-title" id="localTitle">
-        📍 एयरपोर्ट व लोकल सिटी पैकेज (Ahmedabad / Gandhinagar)
-      </div>
-      <table class="rate-table">
-        <tr>
-          <td>
-            <span class="rate-title" id="r0Title">✈️ अहमदाबाद एयरपोर्ट पिक एंड ड्रॉप</span>
-            <span class="rate-sub" id="r0Sub">(यह ₹499 का विशेष रेट केवल <strong>15 किमी के दायरे</strong> — जैसे चांदखेड़ा, मोटेरा, साबरमती, कोबा, शाहीबाग आदि के लिए मान्य है। 15 किमी से अधिक दूरी वाले क्षेत्रों — जैसे एसजी हाईवे, बोपल, प्रह्लादनगर आदि के लिए कुल दूरी के अनुसार <strong>₹20/किमी</strong> लागू होगा। पार्किंग व टोल अतिरिक्त।)</span>
-          </td>
-          <td class="rate-price" id="r0Price">₹499*<br><small style="font-size:11px; color:#475569;">(15 किमी तक)</small></td>
-        </tr>
-        <tr>
-          <td>
-            <span class="rate-title" id="r1Title">पॉइंट-टू-पॉइंट (शॉर्ट ट्रिप)</span>
-            <span class="rate-sub" id="r1Sub">(शहर के अंदर आने-जाने के लिए | न्यूनतम किराया ₹300)</span>
-          </td>
-          <td class="rate-price" id="r1Price">₹15 / किमी</td>
-        </tr>
-        <tr>
-          <td>
-            <span class="rate-title" id="r2Title">4 घंटे / 40 किमी पैकेज</span>
-            <span class="rate-sub" id="r2Sub">(40 किमी के बाद <strong>₹12/किमी</strong> और 4 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त | पार्किंग व टोल शामिल नहीं)</span>
-          </td>
-          <td class="rate-price">₹1,000</td>
-        </tr>
-        <tr>
-          <td>
-            <span class="rate-title" id="r3Title">8 घंटे / 80 किमी पैकेज</span>
-            <span class="rate-sub" id="r3Sub">(80 किमी के बाद <strong>₹12/किमी</strong> और 8 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त | पार्किंग व टोल शामिल नहीं)</span>
-          </td>
-          <td class="rate-price">₹1,800</td>
-        </tr>
-        <tr>
-          <td>
-            <span class="rate-title" id="r4Title">12 घंटे / 120 किमी पैकेज</span>
-            <span class="rate-sub" id="r4Sub">(120 किमी के बाद <strong>₹12/किमी</strong> और 12 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त | पार्किंग व टोल शामिल नहीं)</span>
-          </td>
-          <td class="rate-price">₹2,500</td>
-        </tr>
-      </table>
-    </div>
-
-    <!-- Outstation Base Rates -->
-    <div class="card card-emerald">
-      <div class="card-title" id="outTitle">
-        🛣️ आउटस्टेशन दरें (बाहर गांव)
-      </div>
-      <table class="rate-table">
-        <tr>
-          <td>
-            <span class="rate-title" id="o1Title">राउंड ट्रिप प्रति किलोमीटर</span>
-            <span class="rate-sub" id="o1Sub">हाईवे राइड्स (न्यूनतम 300 किमी/दिन + ₹300 DA)</span>
-          </td>
-          <td class="rate-price outstation-price" id="o1Price">₹12 / किमी</td>
-        </tr>
-        <tr>
-          <td>
-            <span class="rate-title" id="o2Title">वन-वे ड्रॉप (150 किमी तक)</span>
-            <span class="rate-sub" id="o2Sub">पिकअप से ड्रॉप दूरी के अनुसार (कोई DA नहीं, टोल एक्स्ट्रा)</span>
-          </td>
-          <td class="rate-price outstation-price" id="o2Price">₹19 / किमी</td>
-        </tr>
-        <tr>
-          <td>
-            <span class="rate-title" id="o3Title">डे ड्राइवर अलाउंस (DA)</span>
-            <span class="rate-sub" id="o3Sub">सुबह 6:00 से रात 10:00 बजे तक (150+ किमी या राउंड ट्रिप में)</span>
-          </td>
-          <td class="rate-price outstation-price" id="o3Price">₹300 / दिन</td>
-        </tr>
-        <tr>
-          <td>
-            <span class="rate-title" id="o4Title">नाइट चार्ज / स्टे</span>
-            <span class="rate-sub" id="o4Sub">रात 10:00 बजे के बाद या रात्रि विश्राम</span>
-          </td>
-          <td class="rate-price outstation-price" id="o4Price">₹400 / रात</td>
-        </tr>
-      </table>
-    </div>
-
-    <!-- Specific Outstation Route Packages -->
-    <div class="card">
-      <div class="card-title" id="routePkgHead">
-        📍 प्रमुख आउटस्टेशन व रूट पैकेज (अहमदाबाद से)
-      </div>
-      <ul class="route-detail-list" id="routeDetailList">
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• 150 किमी तक कोई भी वन-वे ड्रॉप (वडोदरा, आणंद, मेहसाणा) <span class="pkg-badge">No DA</span></span>
-            <span class="route-detail-fare">₹19 / किमी</span>
-          </div>
-          <div class="route-detail-sub">(उदाहरण: अहमदाबाद से वडोदरा ~115–125 किमी = लगभग <strong>₹2,185 से ₹2,375*</strong> | पिकअप से ड्रॉप तक वास्तविक मीटर दूरी के अनुसार — <strong>कोई अलग DA नहीं</strong> | टोल व पार्किंग अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से वडोदरा और वापसी (राउंड ट्रिप)</span>
-            <span class="route-detail-fare">₹3,900*</span>
-          </div>
-          <div class="route-detail-sub">(न्यूनतम 300 किमी/दिन @ ₹12/किमी = ₹3,600 + ₹300 ड्राइवर अलाउंस | टोल व पार्किंग अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी (One-Way ड्रॉप)</span>
-            <span class="route-detail-fare">₹3,900*</span>
-          </div>
-          <div class="route-detail-sub">(न्यूनतम 300 किमी नियम @ ₹12/किमी = ₹3,600 + ₹300 DA — गाड़ी खाली वापस आने के कारण लागू | टोल व पार्किंग अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से स्टैच्यू ऑफ यूनिटी और वापसी (राउंड ट्रिप)</span>
-            <span class="route-detail-fare">₹5,100*</span>
-          </div>
-          <div class="route-detail-sub">(कुल ~400 किमी @ ₹12/किमी = ₹4,800 + ₹300 ड्राइवर अलाउंस | टोल व पार्किंग अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से उदयपुर (One-Way ड्रॉप) <span class="pkg-badge">Fixed Pkg</span></span>
-            <span class="route-detail-fare">₹4,200*</span>
-          </div>
-          <div class="route-detail-sub">(~260 किमी दूरी — 1.25x सिंगल ट्रिप भाड़ा 325 किमी @ ₹12/किमी = ₹3,900 + ₹300 DA | टोल व राजस्थान बॉर्डर टैक्स अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से उदयपुर और वापसी (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span>
-            <span class="route-detail-fare">₹7,500* से शुरू</span>
-          </div>
-          <div class="route-detail-sub">(2 दिन / 600 किमी औसत @ ₹12/किमी = ₹7,200 + DA | नाइट चार्ज ₹400/रात, टोल व राजस्थान बॉर्डर टैक्स अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से माउंट आबू (One-Way ड्रॉप) <span class="pkg-badge">Fixed Pkg</span></span>
-            <span class="route-detail-fare">₹3,900*</span>
-          </div>
-          <div class="route-detail-sub">(~225 किमी दूरी — न्यूनतम 300 किमी सिंगल ट्रिप @ ₹12/किमी = ₹3,600 + ₹300 DA | टोल, राजस्थान बॉर्डर टैक्स व पार्किंग अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से माउंट आबू और वापसी (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span>
-            <span class="route-detail-fare">₹7,500* से शुरू</span>
-          </div>
-          <div class="route-detail-sub">(2 दिन / 600 किमी औसत @ ₹12/किमी = ₹7,200 + DA | नाइट चार्ज ₹400/रात, टोल व राजस्थान बॉर्डर टैक्स अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से राजकोट या सूरत (One-Way) <span class="pkg-badge">Fixed Pkg</span></span>
-            <span class="route-detail-fare">₹3,900*</span>
-          </div>
-          <div class="route-detail-sub">(~220–265 किमी दूरी — 300 किमी सिंगल ट्रिप पैकेज @ ₹12/किमी = ₹3,600 + ₹300 DA | टोल व पार्किंग अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से राजकोट या सूरत (राउंड ट्रिप) <span class="pkg-badge">Fixed Pkg</span></span>
-            <span class="route-detail-fare">₹6,300*</span>
-          </div>
-          <div class="route-detail-sub">(सेम-डे वापसी ~500 किमी @ ₹12/किमी = ₹6,000 + ₹300 ड्राइवर अलाउंस | टोल व पार्किंग अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से उज्जैन या इंदौर (One-Way ड्रॉप)</span>
-            <span class="route-detail-fare">₹6,300*</span>
-          </div>
-          <div class="route-detail-sub">(~400 किमी दूरी — 1.25x सिंगल ट्रिप भाड़ा 500 किमी @ ₹12/किमी = ₹6,000 + ₹300 DA | टोल, MP बॉर्डर टैक्स व पार्किंग अतिरिक्त)</div>
-        </li>
-        <li class="route-detail-item">
-          <div class="route-detail-head">
-            <span>• अहमदाबाद से उज्जैन या इंदौर (राउंड ट्रिप)</span>
-            <span class="route-detail-fare">₹10,200* से शुरू</span>
-          </div>
-          <div class="route-detail-sub">(कुल ~800 किमी @ ₹12/किमी = ₹9,600 + 2 दिन DA ₹600 | नाइट चार्ज ₹400/रात, टोल, MP बॉर्डर टैक्स व पार्किंग अतिरिक्त)</div>
-        </li>
-      </ul>
-    </div>
-
-    <!-- BOLD SMART TOUR PLANNER -->
-    <div class="card guide-card">
-      <div class="card-title" id="guideHead">
-        🧭 स्मार्ट टूर प्लानर: समय, दर्शन स्थल व दूरी गाइड
-      </div>
-      <div class="guide-intro" id="guideIntro">
-        <strong>💡 कस्टमर गाइड (80 km/h स्पीड अनुसार):</strong> किसी भी रूट पर टैप करें और देखें—पहुंचने का सही समय, आसपास के बोनस स्थल (40–80 किमी के दायरे में), और हर मंदिर/पॉइंट की दूरी <strong>साफ बुलेट पॉइंट्स</strong> में:
-      </div>
-
-      <div id="guideCircuitsContainer">
-        <!-- Circuit 1 -->
-        <details class="circuit-acc" open>
-          <summary>
-            <div class="acc-left">
-              <div class="acc-title">1. उज्जैन • इंदौर • ओंकारेश्वर • महेश्वर (MP सर्किट)</div>
-              <div class="acc-meta">
-                <span class="acc-badge-time">⏱️ ~7.5–8 घंटे (उज्जैन तक)</span>
-                <span class="acc-badge-km">2–3 दिन • ~1,000 km</span>
-              </div>
-            </div>
-            <span class="acc-toggle-icon">देखें ▼</span>
-          </summary>
-          <div class="acc-body">
-            <div class="circuit-chain">अहमदाबाद (0 km) ➔ उज्जैन (400 km) ➔ इंदौर (+55 km) ➔ ओंकारेश्वर (+80 km) ➔ महेश्वर (+65 km) ➔ वापसी (~380 km)</div>
-            
-            <div class="city-group-title">📍 उज्जैन दर्शन (लोकल कुल रनिंग ~30 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>श्री महाकालेश्वर ज्योतिर्लिंग & महाकाल लोक</strong> (मुख्य केंद्र)</span><span class="km-pill">0 km</span></li>
-              <li><span><strong>बड़े गणपति मंदिर & हरसिद्धि माता शक्तिपीठ</strong></span><span class="km-pill">1 km</span></li>
-              <li><span><strong>राम घाट (शिप्रा आरती) & चारधाम मंदिर</strong></span><span class="km-pill">1.5 km</span></li>
-              <li><span><strong>चिंतामण गणेश मंदिर & गढ़कालिका माता</strong></span><span class="km-pill">6 km</span></li>
-              <li><span><strong>मंगलनाथ मंदिर & काल भैरव मंदिर</strong></span><span class="km-pill">7 km</span></li>
-              <li><span><strong>सांदीपनि आश्रम (श्रीकृष्ण शिक्षा स्थली)</strong></span><span class="km-pill">7.5 km</span></li>
-            </ul>
-
-            <div class="city-group-title">📍 इंदौर (+55 km | लोकल ~20 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>राजवाड़ा पैलेस & सराफा नाइट फूड मार्केट</strong></span><span class="km-pill">0 km</span></li>
-              <li><span><strong>लाल बाग पैलेस & 56 दुकान</strong></span><span class="km-pill">4 km</span></li>
-              <li><span><strong>खजराना गणेश मंदिर</strong></span><span class="km-pill">5 km</span></li>
-            </ul>
-
-            <div class="city-group-title">📍 ओंकारेश्वर (+80 km) & महेश्वर (+65 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>श्री ओंकारेश्वर ज्योतिर्लिंग & ममलेश्वर ज्योतिर्लिंग</strong></span><span class="km-pill">0–1 km</span></li>
-              <li><span><strong>महेश्वर राजवाड़ा, अहिल्या किला & नर्मदा घाट</strong> (वापसी रूट पर)</span><span class="km-pill">65 km</span></li>
-              <li><span><strong>सहस्त्रधारा जलप्रपात (महेश्वर)</strong></span><span class="km-pill">+4 km</span></li>
-            </ul>
-
-            <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> महाकाल भस्म आरती के लिए ऑनलाइन एडवांस परमिट ज़रूरी है। ओंकारेश्वर से लौटते समय महेश्वर घाट ज़रूर देखें—यह अहमदाबाद वापसी के रास्ते में ही पड़ता है!</div>
-            <a href="https://wa.me/919725766190?text=नमस्ते%2C%20मुझे%20उज्जैन-इंदौर-ओंकारेश्वर-महेश्वर%20टूर%20का%20रेट%20चाहिए।" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पाएं</a>
-          </div>
-        </details>
-
-        <!-- Circuit 2 -->
-        <details class="circuit-acc">
-          <summary>
-            <div class="acc-left">
-              <div class="acc-title">2. उदयपुर • एकलिंगजी • नाथद्वारा (राजस्थान सर्किट)</div>
-              <div class="acc-meta">
-                <span class="acc-badge-time">⏱️ ~5–5.5 घंटे (उदयपुर तक)</span>
-                <span class="acc-badge-km">2–3 दिन • ~660 km</span>
-              </div>
-            </div>
-            <span class="acc-toggle-icon">देखें ▼</span>
-          </summary>
-          <div class="acc-body">
-            <div class="circuit-chain">अहमदाबाद (0 km) ➔ उदयपुर (260 km) ➔ एकलिंगजी (+22 km) ➔ नाथद्वारा (+26 km) ➔ हल्दीघाटी (+18 km) ➔ वापसी (~305 km)</div>
-            
-            <div class="city-group-title">📍 उदयपुर प्रमुख स्थल (लोकल ~35 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>पिछोला लेक, सिटी पैलेस & जगदीश मंदिर</strong></span><span class="km-pill">0–0.5 km</span></li>
-              <li><span><strong>करणी माता मंदिर रोप-वे</strong></span><span class="km-pill">3 km</span></li>
-              <li><span><strong>फतेह सागर लेक & सहेलियों की बाड़ी</strong></span><span class="km-pill">4–5 km</span></li>
-              <li><span><strong>सज्जनगढ़ मानसून पैलेस</strong></span><span class="km-pill">9 km</span></li>
-            </ul>
-
-            <div class="city-group-title">📍 एकलिंगजी, नाथद्वारा & हल्दीघाटी</div>
-            <ul class="spot-bullets">
-              <li><span><strong>श्री एकलिंगजी महादेव मंदिर</strong> (उदयपुर से)</span><span class="km-pill">+22 km</span></li>
-              <li><span><strong>श्रीनाथजी मंदिर, नाथद्वारा & विश्वास स्वरूपम</strong></span><span class="km-pill">+26 km</span></li>
-              <li><span><strong>महाराणा प्रताप स्मारक, हल्दीघाटी</strong></span><span class="km-pill">+18 km</span></li>
-            </ul>
-
-            <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> श्रीनाथजी मंदिर में दर्शन के निश्चित समय (झांकी) होते हैं—सुबह या शाम की झांकी के अनुसार समय सेट करें।</div>
-            <a href="https://wa.me/919725766190?text=नमस्ते%2C%20मुझे%20उदयपुर-एकलिंगजी-नाथद्वारा%20टूर%20का%20रेट%20चाहिए।" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पाएं</a>
-          </div>
-        </details>
-
-        <!-- Circuit 3 -->
-        <details class="circuit-acc">
-          <summary>
-            <div class="acc-left">
-              <div class="acc-title">3. अंबाजी शक्तिपीठ • माउंट आबू • महुडी कॉम्बो</div>
-              <div class="acc-meta">
-                <span class="acc-badge-time">⏱️ ~3.5–4 घंटे (अंबाजी तक)</span>
-                <span class="acc-badge-km">2 दिन • ~500 km</span>
-              </div>
-            </div>
-            <span class="acc-toggle-icon">देखें ▼</span>
-          </summary>
-          <div class="acc-body">
-            <div class="circuit-chain">अहमदाबाद (0 km) ➔ महुडी (+55 km) ➔ तारंगा हिल्स (+65 km) ➔ अंबाजी (+55 km) ➔ माउंट आबू (+45 km) ➔ वापसी (~225 km)</div>
-            
-            <div class="city-group-title">📍 अंबाजी व रास्ते के तीर्थ (लोकल ~15 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>महुडी घंटाकर्ण महावीर मंदिर & तारंगा हिल्स</strong></span><span class="km-pill">रास्ते में</span></li>
-              <li><span><strong>श्री आरासुरी अंबाजी माता मंदिर</strong></span><span class="km-pill">0 km</span></li>
-              <li><span><strong>गब्बर हिल रोप-वे & कोटेश्वर महादेव</strong></span><span class="km-pill">4–6 km</span></li>
-            </ul>
-
-            <div class="city-group-title">📍 माउंट आबू बोनस (अंबाजी से सिर्फ +45 km | लोकल ~35 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>नक्की लेक & सनसेट पॉइंट</strong></span><span class="km-pill">0–2 km</span></li>
-              <li><span><strong>दिलवाड़ा जैन मंदिर</strong></span><span class="km-pill">2.5 km</span></li>
-              <li><span><strong>अचलगढ़ किला & गुरु शिखर</strong></span><span class="km-pill">11–15 km</span></li>
-            </ul>
-
-            <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> अंबाजी से माउंट आबू सिर्फ 45 km है—1 रात आबू रुककर आप मंदिर दर्शन और हिल स्टेशन दोनों का आनंद ले सकते हैं।</div>
-            <a href="https://wa.me/919725766190?text=नमस्ते%2C%20मुझे%20अंबाजी-माउंट%20आबू%202-दिन%20टूर%20का%20रेट%20चाहिए।" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पाएं</a>
-          </div>
-        </details>
-
-        <!-- Circuit 4 -->
-        <details class="circuit-acc">
-          <summary>
-            <div class="acc-left">
-              <div class="acc-title">4. सारंगपुर हनुमानजी • चोटिला • वीरपुर सर्किट</div>
-              <div class="acc-meta">
-                <span class="acc-badge-time">⏱️ ~3–3.5 घंटे (सारंगपुर तक)</span>
-                <span class="acc-badge-km">1 दिन • ~440 km</span>
-              </div>
-            </div>
-            <span class="acc-toggle-icon">देखें ▼</span>
-          </summary>
-          <div class="acc-body">
-            <div class="circuit-chain">अहमदाबाद (0 km) ➔ सारंगपुर (155 km) ➔ चोटिला (+85 km) ➔ अहमदाबाद वापसी (~170 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>श्री कष्टभंजन देव हनुमानजी मंदिर, सारंगपुर</strong></span><span class="km-pill">155 km</span></li>
-              <li><span><strong>BAPS स्वामीनारायण मंदिर, सारंगपुर</strong></span><span class="km-pill">+1.5 km</span></li>
-              <li><span><strong>श्री चामुंडा माताजी पहाड़ी मंदिर, चोटिला</strong></span><span class="km-pill">+85 km</span></li>
-              <li><span><strong>बोनस (2-दिन ट्रिप):</strong> वीरपुर जलाराम बापा व खोडलधाम कागवड</span><span class="km-pill">+95 km</span></li>
-            </ul>
-            <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> सारंगपुर और चोटिला दोनों एक ही दिन (Same-Day Round Trip) में आराम से कवर हो जाते हैं।</div>
-            <a href="https://wa.me/919725766190?text=नमस्ते%2C%20मुझे%20सारंगपुर-चोटिला%20टूर%20का%20रेट%20चाहिए।" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पाएं</a>
-          </div>
-        </details>
-
-        <!-- Circuit 5 -->
-        <details class="circuit-acc">
-          <summary>
-            <div class="acc-left">
-              <div class="acc-title">5. द्वारका • सोमनाथ ज्योतिर्लिंग • सासन गिर</div>
-              <div class="acc-meta">
-                <span class="acc-badge-time">⏱️ ~8–8.5 घंटे (द्वारका तक)</span>
-                <span class="acc-badge-km">3–4 दिन • ~1,200 km</span>
-              </div>
-            </div>
-            <span class="acc-toggle-icon">देखें ▼</span>
-          </summary>
-          <div class="acc-body">
-            <div class="circuit-chain">अहमदाबाद (0 km) ➔ द्वारका (440 km) ➔ पोरबंदर (+105 km) ➔ सोमनाथ (+130 km) ➔ सासन गिर (+45 km) ➔ वापसी (~380 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>द्वारकाधीश मंदिर, गोमती घाट & सुदामा सेतु</strong></span><span class="km-pill">0–0.5 km</span></li>
-              <li><span><strong>रुक्मिणी देवी मंदिर (द्वारका)</strong></span><span class="km-pill">2 km</span></li>
-              <li><span><strong>नागेश्वर ज्योतिर्लिंग & गोपी तालाब</strong></span><span class="km-pill">17 km</span></li>
-              <li><span><strong>बेट द्वारका (सुदर्शन केबल ब्रिज से)</strong></span><span class="km-pill">32 km</span></li>
-              <li><span><strong>पोरबंदर कीर्ति मंदिर व सुदामा मंदिर</strong> (रास्ते में)</span><span class="km-pill">+105 km</span></li>
-              <li><span><strong>श्री सोमनाथ ज्योतिर्लिंग, भालका तीर्थ & त्रिवेणी संगम</strong></span><span class="km-pill">+130 km</span></li>
-              <li><span><strong>सासन गिर लायन सफारी</strong> (बोनस पॉइंट)</span><span class="km-pill">+45 km</span></li>
-            </ul>
-            <a href="https://wa.me/919725766190?text=नमस्ते%2C%20मुझे%20द्वारका-सोमनाथ%20सौराष्ट्र%20टूर%20का%20रेट%20चाहिए।" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पाएं</a>
-          </div>
-        </details>
-
-        <!-- Circuit 6 -->
-        <details class="circuit-acc">
-          <summary>
-            <div class="acc-left">
-              <div class="acc-title">6. डाकोर • पावागढ़ • स्टैच्यू ऑफ यूनिटी (SOU)</div>
-              <div class="acc-meta">
-                <span class="acc-badge-time">⏱️ ~2 घंटे (डाकोर) | ~3.5 घंटे (SOU)</span>
-                <span class="acc-badge-km">1–2 दिन • ~480 km</span>
-              </div>
-            </div>
-            <span class="acc-toggle-icon">देखें ▼</span>
-          </summary>
-          <div class="acc-body">
-            <div class="circuit-chain">अहमदाबाद (0 km) ➔ डाकोर (90 km) ➔ पावागढ़ (+55 km) ➔ वडोदरा (+45 km) ➔ SOU (+90 km) ➔ वापसी (~200 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>श्री रणछोड़रायजी मंदिर & गोमती तालाब (डाकोर)</strong></span><span class="km-pill">90 km</span></li>
-              <li><span><strong>पावागढ़ महाकाली शक्तिपीठ रोप-वे & चांपानेर</strong></span><span class="km-pill">+55 km</span></li>
-              <li><span><strong>स्टैच्यू ऑफ यूनिटी, जंगल सफारी & वैली ऑफ फ्लावर्स</strong></span><span class="km-pill">लोकल ~25 km</span></li>
-              <li><span><strong>सरदार सरोवर डैम व्यू पॉइंट & लेजर शो (7:30 PM)</strong></span><span class="km-pill">SOU</span></li>
-            </ul>
-            <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> स्टैच्यू ऑफ यूनिटी (SOU) हर सोमवार को बंद रहता है—सोमवार के अलावा किसी भी दिन प्लान करें।</div>
-            <a href="https://wa.me/919725766190?text=नमस्ते%2C%20मुझे%20डाकोर-पावागढ़-SOU%20टूर%20का%20रेट%20चाहिए।" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पाएं</a>
-          </div>
-        </details>
-
-        <!-- Circuit 7 -->
-        <details class="circuit-acc">
-          <summary>
-            <div class="acc-left">
-              <div class="acc-title">7. शामलाजी • पोलो फॉरेस्ट • ईडर गढ़ 1-डे नेचर टूर</div>
-              <div class="acc-meta">
-                <span class="acc-badge-time">⏱️ ~2.5 घंटे (शामलाजी तक)</span>
-                <span class="acc-badge-km">1 दिन • ~330 km</span>
-              </div>
-            </div>
-            <span class="acc-toggle-icon">देखें ▼</span>
-          </summary>
-          <div class="acc-body">
-            <div class="circuit-chain">अहमदाबाद (0 km) ➔ शामलाजी (130 km) ➔ पोलो फॉरेस्ट (+45 km) ➔ ईडर गढ़ (+40 km) ➔ वापसी (~115 km)</div>
-            <ul class="spot-bullets">
-              <li><span><strong>शामलाजी विष्णु मंदिर & मेश्वो डैम</strong></span><span class="km-pill">130 km</span></li>
-              <li><span><strong>पोलो फॉरेस्ट (प्राचीन मंदिर, नदी व हरियाली ट्रेक)</strong></span><span class="km-pill">+45 km</span></li>
-              <li><span><strong>ऐतिहासिक ईडर गढ़</strong> (वापसी रूट पर)</span><span class="km-pill">+40 km</span></li>
-            </ul>
-            <a href="https://wa.me/919725766190?text=नमस्ते%2C%20मुझे%20शामलाजी-पोलो%20फॉरेस्ट%201-डे%20टूर%20का%20रेट%20चाहिए।" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पाएं</a>
-          </div>
-        </details>
-
-        <!-- Circuit 8 -->
-        <details class="circuit-acc">
-          <summary>
-            <div class="acc-left">
-              <div class="acc-title">8. अहमदाबाद व गांधीनगर फुल-डे लोकल दर्शन</div>
-              <div class="acc-meta">
-                <span class="acc-badge-time">⏱️ 8 से 12 घंटे पैकेज</span>
-                <span class="acc-badge-km">80–120 km लोकल</span>
-              </div>
-            </div>
-            <span class="acc-toggle-icon">देखें ▼</span>
-          </summary>
-          <div class="acc-body">
-            <ul class="spot-bullets">
-              <li><span><strong>गांधीनगर अक्षरधाम मंदिर & त्रिमंदिर अडालज</strong></span><span class="km-pill">12 Hr Pkg</span></li>
-              <li><span><strong>अडालज की ऐतिहासिक वाव (Stepwell)</strong></span><span class="km-pill">12 Hr Pkg</span></li>
-              <li><span><strong>साबरमती गांधी आश्रम & अटल फुट ब्रिज / रिवरफ्रंट</strong></span><span class="km-pill">8 & 12 Hr</span></li>
-              <li><span><strong>सीदी सैयद जाली, हठीसिंह जैन मंदिर & कांकरिया लेक</strong></span><span class="km-pill">8 & 12 Hr</span></li>
-              <li><span><strong>गुजरात साइंस सिटी (एक्वाटिक गैलरी) & इस्कॉन मंदिर</strong></span><span class="km-pill">12 Hr Pkg</span></li>
-            </ul>
-            <a href="https://wa.me/919725766190?text=नमस्ते%2C%20मुझे%20अहमदाबाद%20फुल-डे%20लोकल%20दर्शन%20कैब%20बुक%20करनी%20है।" class="wa-route-btn">📲 लोकल दर्शन कैब बुक करें</a>
-          </div>
-        </details>
-      </div>
-    </div>
-
-    <!-- Customer Reviews -->
-    <div class="card card-gold">
-      <div class="card-title" id="revHead">
-        ⭐ ग्राहकों के अनुभव (Customer Reviews)
-      </div>
-      <div class="review-card">
-        <div class="review-head">
-          <span class="review-name">अमित व्यास (चांदखेड़ा, अहमदाबाद)</span>
-          <span class="review-stars">★★★★★</span>
-        </div>
-        <div class="review-text">"हम परिवार के साथ उज्जैन महाकाल और ओंकारेश्वर दर्शन के लिए गए थे। गाड़ी बिल्कुल नई थी और हाईवे पर ड्राइविंग बहुत सुरक्षित थी। रियर AC ने सफर बहुत सुहाना बना दिया।"</div>
-      </div>
-      <div class="review-card">
-        <div class="review-head">
-          <span class="review-name">दिनेश जोशी (गांधीनगर)</span>
-          <span class="review-stars">★★★★★</span>
-        </div>
-        <div class="review-text">"माउंट आबू और अंबाजी की 2 दिन की ट्रिप की थी। बूट स्पेस बहुत बड़ा था, 4 बैग आराम से आ गए। कोई छिपा हुआ चार्ज नहीं लिया गया। बेस्ट सर्विस!"</div>
-      </div>
-      <div class="review-card">
-        <div class="review-head">
-          <span class="review-name">राजेश प्रजापति (नवरंगपुरा)</span>
-          <span class="review-stars">★★★★★</span>
-        </div>
-        <div class="review-text">"एयरपोर्ट पिकअप और स्टैच्यू ऑफ यूनिटी दोनों बार समय से 10 मिनट पहले ही गाड़ी आ गई। साफ-सुथरी कार और शांत स्वभाव के ड्राइवर।"</div>
-      </div>
-    </div>
-
-    <!-- Terms -->
-    <div class="terms-box" id="termsBox">
-      <strong>📌 आवश्यक नियम व जानकारी:</strong><br>
-      • टोल टैक्स, स्टेट बॉर्डर टैक्स एवं पार्किंग शुल्क कस्टमर द्वारा वास्तविक पर्ची के अनुसार देय होगा।<br>
-      • किलोमीटर एवं समय की गणना आपके पिकअप लोकेशन से शुरू होकर ड्रॉप लोकेशन पर समाप्त होगी।<br>
-      • 150 किमी तक वन-वे ड्रॉप में ₹19/किमी लगेगा (अलग से DA नहीं); राउंड ट्रिप व 150+ किमी में डे ड्राइवर अलाउंस ₹300 (सुबह 6:00 से रात 10:00 बजे तक) एवं रात 10:00 बजे के बाद ₹400 नाइट चार्ज अतिरिक्त देय होगा।
-    </div>
-
-  </div>
-
-  <!-- Fullscreen Photo Popup Modal -->
-  <div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox(event)">
-    <button class="lightbox-close" onclick="closeLightbox(event, true)" aria-label="Close">✕</button>
-    <img src="" alt="Full View" class="lightbox-img" id="lightboxImg">
-    <div class="lightbox-caption" id="lightboxCaption"></div>
-  </div>
-
-  <!-- Bottom Sticky Actions -->
-  <div class="bottom-bar">
-    <a href="tel:9725766190" class="btn btn-call" id="callBtn">📞 कॉल करें</a>
-    <a href="https://wa.me/919725766190?text=नमस्ते%2C%20मुझे%20Kriyansh%20Travels%20से%20कैब%20बुक%20करनी%20है।" class="btn btn-wa" id="waBtn">💬 व्हाट्सएप बुकिंग</a>
-  </div>
-
-  <script>
-    // Lightbox Functions
-    function openLightbox(imgEl) {
-      const modal = document.getElementById('lightboxModal');
-      const fullImg = document.getElementById('lightboxImg');
-      const caption = document.getElementById('lightboxCaption');
-      fullImg.src = imgEl.src;
-      caption.innerText = imgEl.alt || 'Kriyansh Travels - Hyundai Aura';
-      modal.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeLightbox(e, forceClose) {
-      if (forceClose || e.target.id === 'lightboxModal') {
-        document.getElementById('lightboxModal').classList.remove('open');
-        document.body.style.overflow = '';
-      }
-    }
-
-    // Hide empty video boxes cleanly if file not uploaded yet
-    function handleVidError(unitId) {
-      const unit = document.getElementById(unitId);
-      if (unit) unit.style.display = 'none';
-      const u1 = document.getElementById('vidUnit1');
-      const u2 = document.getElementById('vidUnit2');
-      if (u1 && u2 && u1.style.display === 'none' && u2.style.display === 'none') {
-        const card = document.getElementById('videoCard');
-        if (card) card.style.display = 'none';
-      }
-    }
-
-    function calculateFare() {
-      const type = document.getElementById('calcType').value;
-      const km = Math.max(0, parseFloat(document.getElementById('calcKm').value) || 0);
-      const days = Math.max(1, parseInt(document.getElementById('calcDays').value) || 1);
-      const nights = Math.max(0, parseInt(document.getElementById('calcNights').value) || 0);
-
-      let total = 0;
-      let rule = "";
-
-      if (type === 'oneway') {
-        document.getElementById('daysGroup').style.opacity = '0.45';
-        document.getElementById('nightsGroup').style.opacity = '0.45';
-        if (km <= 150) {
-          total = Math.round(km * 19);
-          rule = `${km} km × ₹19/km (कोई DA नहीं)`;
-        } else {
-          const billedKm = Math.max(250, km);
-          total = Math.round(billedKm * 12 + 300);
-          rule = `150+ km नियम: ${billedKm} km × ₹12 + ₹300 DA`;
-        }
-      } else {
-        document.getElementById('daysGroup').style.opacity = '1';
-        document.getElementById('nightsGroup').style.opacity = '1';
-        const minKm = days * 300;
-        const billedKm = Math.max(minKm, km);
-        const daTotal = days * 300;
-        const nightTotal = nights * 400;
-        total = Math.round(billedKm * 12 + daTotal + nightTotal);
-        rule = `${billedKm} km × ₹12 + ₹${daTotal} DA` + (nightTotal > 0 ? ` + ₹${nightTotal} Night` : '');
-      }
-
-      document.getElementById('calcRuleText').innerText = rule;
-      document.getElementById('calcAmount').innerText = `₹${total.toLocaleString('en-IN')}*`;
-    }
-
-    const langData = {
-      hi: {
-        badge: "अहमदाबाद • गुजरात • मध्य प्रदेश • राजस्थान",
-        heroTitle: "सटीक, सुरक्षित एवं प्रीमियम कैब सेवा",
-        heroSub: "नई Hyundai Aura Prime AC सेडान के साथ आपका हर सफर बने यादगार और आरामदायक।",
-        st1: "कस्टमर रेटिंग", st2: "ऑन-टाइम पिकअप", st3: "डायरेक्ट सपोर्ट",
-        calcTitle: "🧮 तुरंत किराया कैलकुलेटर (Live Fare Estimator)",
-        lblTripType: "यात्रा का प्रकार चुनें", lblKm: "अनुमानित कुल दूरी (KM)", lblDays: "कुल दिन (Days)", lblNights: "नाइट स्टे (रात 10 के बाद)",
-        tapHint: "🔍 पूरी तस्वीर देखने के लिए किसी भी फोटो पर टैप करें",
-        callBtn: "📞 कॉल करें", waBtn: "💬 व्हाट्सएप बुकिंग",
-        waMsg: "नमस्ते, मुझे Kriyansh Travels से कैब बुक करनी है।"
-      },
-      gu: {
-        badge: "અમદાવાદ • ગુજરાત • મધ્ય પ્રદેશ • રાજસ્થાન",
-        heroTitle: "સટીક, સુરક્ષિત અને પ્રીમિયમ કેબ સેવા",
-        heroSub: "નવી Hyundai Aura Prime AC સેડાન સાથે તમારી મુસાફરી બનશે યાદગાર અને આરામદાયક.",
-        st1: "ગ્રાહક રેટિંગ", st2: "ઓન-ટાઈમ પિકઅપ", st3: "ડાયરેક્ટ સપોર્ટ",
-        calcTitle: "🧮 તુરંત ભાડું કેલ્ક્યુલેટર (Live Fare Estimator)",
-        lblTripType: "મુસાફરીનો પ્રકાર", lblKm: "અંદાજિત કુલ અંતર (KM)", lblDays: "કુલ દિવસ (Days)", lblNights: "નાઈટ સ્ટે (રાત્રે 10 પછી)",
-        tapHint: "🔍 પૂરો ફોટો જોવા માટે કોઈપણ ફોટા પર ટેપ કરો",
-        callBtn: "📞 કોલ કરો", waBtn: "💬 વોટ્સએપ બુકિંગ",
-        waMsg: "હેલો, મને Kriyansh Travels માંથી કેબ બુક કરવી છે."
-      },
-      en: {
-        badge: "Ahmedabad • Gujarat • Madhya Pradesh • Rajasthan",
-        heroTitle: "Reliable, Safe & Premium Cab Service",
-        heroSub: "Make every journey comfortable with our brand-new Hyundai Aura Prime AC Sedan.",
-        st1: "Customer Rating", st2: "On-Time Pickup", st3: "Direct Support",
-        calcTitle: "🧮 Instant Live Fare Estimator",
-        lblTripType: "Select Trip Type", lblKm: "Estimated Total KM", lblDays: "Total Days", lblNights: "Night Stays (After 10 PM)",
-        tapHint: "🔍 Tap any photo to view full screen",
-        callBtn: "📞 Call Now", waBtn: "💬 WhatsApp Booking",
-        waMsg: "Hello, I would like to book a cab with Kriyansh Travels."
-      }
-    };
-
-    function setLang(lang, btn) {
-      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-      if (btn) btn.classList.add('active');
-      const d = langData[lang];
-      document.getElementById('heroBadge').innerText = d.badge;
-      document.getElementById('heroTitle').innerText = d.heroTitle;
-      document.getElementById('heroSub').innerText = d.heroSub;
-      document.getElementById('st1').innerText = d.st1;
-      document.getElementById('st2').innerText = d.st2;
-      document.getElementById('st3').innerText = d.st3;
-      document.getElementById('calcTitle').innerText = d.calcTitle;
-      document.getElementById('lblTripType').innerText = d.lblTripType;
-      document.getElementById('lblKm').innerText = d.lblKm;
-      document.getElementById('lblDays').innerText = d.lblDays;
-      document.getElementById('lblNights').innerText = d.lblNights;
-      document.getElementById('tapHint').innerText = d.tapHint;
-      document.getElementById('callBtn').innerText = d.callBtn;
-      document.getElementById('waBtn').innerText = d.waBtn;
-      document.getElementById('waBtn').href = `https://wa.me/919725766190?text=${encodeURIComponent(d.waMsg)}`;
-    }
-  </script>
-
-</body>
-</html>
+      position: fixed
