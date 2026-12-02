@@ -12,15 +12,15 @@
 
   <style>
     :root {
-      --maroon-deep: #4a040e;
-      --maroon-rich: #7f1d1d;
-      --maroon-mid: #991b1b;
+      --navy-deep: #071930;
+      --navy-mid: #0f2c59;
       --emerald: #047857;
       --emerald-bright: #10b981;
-      --gold: #b45309;
+      --gold: #d97706;
       --gold-bright: #f59e0b;
-      --text-main: #27090e;
-      --text-muted: #57242c;
+      --wine-dark: #6b1426;
+      --text-main: #0f172a;
+      --text-muted: #334155;
     }
 
     * {
@@ -30,17 +30,16 @@
       font-family: 'Plus Jakarta Sans', 'Noto Sans Gujarati', sans-serif;
     }
 
-    /* Warm Royal Champagne & Blush Page Background (No Plain White) */
     body {
-      background: linear-gradient(180deg, #f3d9dc 0%, #f9ebe6 35%, #fdf3e7 75%, #f5e1d8 100%);
+      background: linear-gradient(180deg, #cbd5e1 0%, #e2e8f0 35%, #f1f5f9 100%);
       color: var(--text-main);
       line-height: 1.6;
       padding-bottom: 95px;
     }
 
-    /* Sticky Top Navbar - Deep Royal Maroon */
+    /* Original Royal Navy Top Navbar */
     .top-nav {
-      background: linear-gradient(90deg, var(--maroon-deep) 0%, var(--maroon-rich) 100%);
+      background: var(--navy-deep);
       padding: 13px 18px;
       display: flex;
       justify-content: space-between;
@@ -49,7 +48,7 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      box-shadow: 0 4px 18px rgba(74, 4, 14, 0.4);
+      box-shadow: 0 4px 18px rgba(7, 25, 48, 0.35);
     }
     .brand-title {
       font-family: 'Playfair Display', serif;
@@ -68,10 +67,10 @@
 
     .lang-switcher {
       display: flex;
-      background: rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.12);
       border-radius: 22px;
       padding: 3px;
-      border: 1px solid rgba(253, 230, 138, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.25);
     }
     .lang-btn {
       border: none;
@@ -81,18 +80,18 @@
       font-weight: 700;
       border-radius: 18px;
       cursor: pointer;
-      color: #fde68a;
+      color: #e2e8f0;
       transition: all 0.2s ease;
     }
     .lang-btn.active {
-      background: linear-gradient(135deg, var(--gold-bright), #d97706);
-      color: #27090e;
+      background: linear-gradient(135deg, var(--gold-bright), #ea580c);
+      color: #ffffff;
       box-shadow: 0 2px 8px rgba(245, 158, 11, 0.45);
     }
 
-    /* Royal Crimson Maroon & Gold Hero Banner */
+    /* Original Royal Navy & Emerald Hero Banner */
     .hero {
-      background: linear-gradient(135deg, rgba(74, 4, 14, 0.94) 0%, rgba(127, 29, 29, 0.88) 55%, rgba(180, 83, 9, 0.86) 100%),
+      background: linear-gradient(135deg, rgba(7, 25, 48, 0.92) 0%, rgba(15, 44, 89, 0.88) 55%, rgba(4, 120, 87, 0.85) 100%),
                   url('photo1.jpeg') center/cover no-repeat;
       color: #ffffff;
       text-align: center;
@@ -101,7 +100,7 @@
     }
     .hero-badge {
       display: inline-block;
-      background: rgba(245, 158, 11, 0.22);
+      background: linear-gradient(90deg, rgba(245, 158, 11, 0.25), rgba(16, 185, 129, 0.25));
       color: #fde68a;
       padding: 6px 16px;
       border-radius: 24px;
@@ -117,12 +116,12 @@
       font-weight: 800;
       margin-bottom: 8px;
       color: #ffffff;
-      text-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+      text-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
     }
     .hero p {
       font-size: 14.5px;
       font-style: italic;
-      color: #fef3c7;
+      color: #e2e8f0;
       max-width: 520px;
       margin: 0 auto;
     }
@@ -133,41 +132,36 @@
       padding: 0 14px;
     }
 
-    /* Colorful Tinted Cards (Replacing Plain White Backgrounds) */
+    /* Decorative Pink-Wine Floral & Vine Pattern ONLY where plain white used to be */
     .card {
-      background: linear-gradient(160deg, #fff5f5 0%, #fde8e8 55%, #fef3c7 100%);
+      background-color: #fbe8ee;
+      background-image:
+        url("data:image/svg+xml,%3Csvg width='90' height='90' viewBox='0 0 90 90' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%239d174d' stroke-width='1.1' stroke-opacity='0.14'%3E%3Cpath d='M0 45 Q22.5 20 45 45 T90 45'/%3E%3Cpath d='M45 0 Q20 22.5 45 45 T45 90'/%3E%3Ccircle cx='45' cy='45' r='5' fill='%23be185d' fill-opacity='0.10'/%3E%3Cpath d='M45 33 C41 27 49 27 45 33 M45 57 C41 63 49 63 45 57 M33 45 C27 41 27 49 33 45 M57 45 C63 41 63 49 57 45' fill='%239d174d' fill-opacity='0.10'/%3E%3Cpath d='M18 18 Q25 12 28 20 Q20 24 18 18 Z M72 72 Q65 66 62 74 Q70 78 72 72 Z M72 18 Q66 25 74 28 Q78 20 72 18 Z M18 72 Q24 65 16 62 Q12 70 18 72 Z' fill='%23881337' fill-opacity='0.10'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(155deg, #fdf2f6 0%, #f9dce6 55%, #f5cbd9 100%);
       border-radius: 18px;
       padding: 20px;
       margin-bottom: 20px;
-      box-shadow: 0 10px 26px rgba(74, 4, 14, 0.14);
-      border: 1.5px solid #e5a9b0;
-      border-top: 5px solid var(--maroon-rich);
+      box-shadow: 0 10px 28px rgba(136, 19, 55, 0.12);
+      border: 1.5px solid #e5a3b8;
+      border-top: 5px solid var(--navy-mid);
     }
-    .card-emerald {
-      background: linear-gradient(160deg, #ecfdf5 0%, #d1fae5 60%, #fef3c7 100%);
-      border-color: #6ee7b7;
-      border-top-color: var(--emerald);
-    }
-    .card-gold {
-      background: linear-gradient(160deg, #fffbeb 0%, #fde68a 65%, #fed7aa 100%);
-      border-color: #f59e0b;
-      border-top-color: var(--gold);
-    }
+    .card-emerald { border-top-color: var(--emerald); }
+    .card-gold { border-top-color: var(--gold); }
 
     .card-title {
       font-family: 'Playfair Display', 'Noto Sans Gujarati', serif;
       font-size: 19px;
       font-weight: 800;
-      color: var(--maroon-deep);
+      color: var(--navy-deep);
       display: flex;
       align-items: center;
       gap: 9px;
       margin-bottom: 14px;
       padding-bottom: 10px;
-      border-bottom: 2px solid rgba(127, 29, 29, 0.2);
+      border-bottom: 2px solid rgba(157, 23, 77, 0.22);
     }
 
-    /* Trust Stats */
+    /* Original Navy Trust Stats */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -175,14 +169,14 @@
       text-align: center;
     }
     .stat-box {
-      background: linear-gradient(145deg, var(--maroon-deep), var(--maroon-rich));
+      background: linear-gradient(145deg, var(--navy-deep), var(--navy-mid));
       padding: 14px 8px;
       border-radius: 14px;
       border-bottom: 3px solid var(--gold-bright);
       color: #ffffff;
     }
     .stat-num { font-size: 19px; font-weight: 800; color: var(--gold-bright); }
-    .stat-lbl { font-size: 11.5px; color: #fef3c7; font-weight: 600; margin-top: 2px; }
+    .stat-lbl { font-size: 11.5px; color: #f1f5f9; font-weight: 600; margin-top: 2px; }
 
     .trust-pills {
       display: flex;
@@ -192,38 +186,39 @@
       justify-content: center;
     }
     .t-pill {
-      background: var(--maroon-deep);
-      color: #fde68a;
-      border: 1px solid var(--gold-bright);
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #6ee7b7;
       font-size: 11.5px;
       font-weight: 700;
       padding: 5px 11px;
       border-radius: 20px;
     }
 
-    /* Royal Maroon Live Fare Calculator */
+    /* Original Dark Navy Live Fare Estimator */
     .calc-card {
-      background: linear-gradient(145deg, #4a040e 0%, #7f1d1d 60%, #991b1b 100%);
+      background-image: none;
+      background: linear-gradient(145deg, #071930 0%, #0f2c59 100%);
       color: #ffffff;
       border: 2px solid var(--gold-bright);
       border-top: 5px solid var(--gold-bright);
     }
-    .calc-card .card-title { color: var(--gold-bright); border-bottom-color: rgba(253, 230, 138, 0.25); }
+    .calc-card .card-title { color: var(--gold-bright); border-bottom-color: rgba(255, 255, 255, 0.18); }
     .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
     .calc-group label { display: block; font-size: 11.5px; font-weight: 700; color: #fde68a; margin-bottom: 4px; }
     .calc-group select, .calc-group input {
       width: 100%;
       padding: 10px 12px;
       border-radius: 10px;
-      border: 1.5px solid var(--gold-bright);
-      background: #fffbeb;
-      color: #27090e;
+      border: 1.5px solid #3b82f6;
+      background: #ffffff;
+      color: #0f172a;
       font-weight: 700;
       font-size: 14px;
     }
     .calc-result {
-      background: rgba(0, 0, 0, 0.28);
-      border: 1.5px solid var(--gold-bright);
+      background: rgba(16, 185, 129, 0.18);
+      border: 1.5px solid #10b981;
       border-radius: 12px;
       padding: 13px 15px;
       display: flex;
@@ -231,15 +226,15 @@
       align-items: center;
       gap: 10px;
     }
-    .calc-res-title { font-size: 12px; color: #fde68a; font-weight: 700; }
-    .calc-res-sub { font-size: 11px; color: #fed7aa; font-style: italic; }
-    .calc-res-amount { font-size: 22px; font-weight: 800; color: #ffffff; white-space: nowrap; }
+    .calc-res-title { font-size: 12px; color: #a7f3d0; font-weight: 600; }
+    .calc-res-sub { font-size: 11px; color: #e2e8f0; font-style: italic; }
+    .calc-res-amount { font-size: 22px; font-weight: 800; color: var(--gold-bright); white-space: nowrap; }
 
-    /* Photo Gallery */
+    /* Photo Gallery (Main Photo Fixed + Click-to-Zoom Lightbox) */
     .tap-hint {
       font-size: 12px;
       font-style: italic;
-      color: var(--emerald);
+      color: var(--wine-dark);
       font-weight: 700;
       margin: -6px 0 10px;
     }
@@ -253,9 +248,10 @@
       height: 150px;
       object-fit: cover;
       border-radius: 12px;
-      border: 2px solid var(--maroon-rich);
+      border: 2px solid #d48ca3;
       cursor: zoom-in;
       transition: transform 0.2s ease, border-color 0.2s ease;
+      display: block;
     }
     .gallery-item:hover {
       transform: scale(1.02);
@@ -263,16 +259,16 @@
     }
     .gallery-item.main-photo {
       grid-column: span 2;
-      height: 240px;
-      border-color: var(--maroon-deep);
+      height: 245px;
+      border: 2.5px solid var(--navy-mid);
     }
 
-    /* Fullscreen Lightbox */
+    /* Fullscreen Lightbox Modal */
     .lightbox-modal {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(74, 4, 14, 0.95);
+      background: rgba(7, 25, 48, 0.94);
       z-index: 2000;
       justify-content: center;
       align-items: center;
@@ -290,7 +286,7 @@
     .lightbox-close {
       margin-top: 14px;
       background: var(--gold-bright);
-      color: var(--maroon-deep);
+      color: var(--navy-deep);
       border: none;
       padding: 9px 22px;
       border-radius: 25px;
@@ -306,78 +302,66 @@
       width: 100%;
       border-radius: 12px;
       overflow: hidden;
-      background: #27090e;
-      border: 2px solid var(--maroon-rich);
+      background: #0f172a;
+      border: 2px solid var(--navy-mid);
     }
     .video-box video { width: 100%; max-height: 400px; display: block; }
     .video-caption {
       font-size: 12.5px;
       font-weight: 700;
       font-style: italic;
-      color: var(--maroon-rich);
+      color: var(--navy-mid);
       margin-top: 6px;
     }
 
-    /* Quotation Rules */
+    /* Quotation Rules over Pink-Wine Floral Card */
     .quote-summary {
-      background: rgba(255, 255, 255, 0.55);
-      border: 1.5px solid #e5a9b0;
-      border-left: 5px solid var(--maroon-rich);
+      background: rgba(255, 245, 248, 0.72);
+      border: 1.5px solid #e5a3b8;
+      border-left: 5px solid var(--navy-mid);
       border-radius: 12px;
       padding: 15px;
     }
     .quote-list { list-style: none; font-size: 13.5px; color: var(--text-main); line-height: 1.8; }
     .quote-list li { padding-left: 16px; position: relative; margin-bottom: 4px; }
-    .quote-list li::before { content: "▸"; position: absolute; left: 0; color: var(--maroon-rich); font-weight: 800; }
+    .quote-list li::before { content: "▸"; position: absolute; left: 0; color: var(--emerald); font-weight: 800; }
     .night-rule-alert {
       margin-top: 12px;
       padding: 11px 13px;
-      background: #fde68a;
-      border: 1.5px solid #d97706;
-      border-left: 5px solid var(--maroon-deep);
+      background: #fef3c7;
+      border: 1.5px solid #f59e0b;
+      border-left: 5px solid #b45309;
       border-radius: 10px;
       font-size: 12.5px;
-      color: #451a03;
+      color: #78350f;
       font-style: italic;
       line-height: 1.55;
     }
 
-    /* Colorful Rate Tables */
+    /* Rate Tables over Pink-Wine Floral Card */
     .rate-table { width: 100%; border-collapse: collapse; }
-    .rate-table tr { border-bottom: 1.5px solid rgba(127, 29, 29, 0.16); }
+    .rate-table tr { border-bottom: 1.5px solid rgba(157, 23, 77, 0.18); }
     .rate-table tr:last-child { border-bottom: none; }
     .rate-table td { padding: 13px 4px; font-size: 14px; vertical-align: top; }
-    .rate-title { font-weight: 800; color: var(--maroon-deep); display: block; font-size: 14.5px; }
-    .rate-sub { font-size: 12px; color: var(--text-muted); display: block; margin-top: 3px; line-height: 1.5; }
+    .rate-title { font-weight: 800; color: var(--navy-deep); display: block; font-size: 14.5px; }
+    .rate-sub { font-size: 12px; color: #3b1824; display: block; margin-top: 3px; line-height: 1.5; }
     .rate-price {
       text-align: right;
       font-weight: 800;
-      font-size: 15.5px;
-      color: #ffffff;
+      font-size: 16px;
+      color: #1d4ed8;
       white-space: nowrap;
-      padding-left: 8px;
+      padding-left: 10px;
     }
-    .price-badge {
-      display: inline-block;
-      background: linear-gradient(135deg, var(--maroon-deep), var(--maroon-rich));
-      color: #fde68a;
-      padding: 4px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--gold-bright);
-    }
-    .outstation-badge {
-      background: linear-gradient(135deg, #064e3b, var(--emerald));
-      color: #ffffff;
-      border-color: #6ee7b7;
-    }
+    .outstation-price { color: var(--emerald) !important; }
 
-    /* Route Packages */
+    /* Route Packages over Pink-Wine Floral Card */
     .route-detail-list { list-style: none; }
     .route-detail-item {
       padding: 13px 10px;
       margin-bottom: 10px;
-      background: rgba(255, 255, 255, 0.52);
-      border: 1px solid rgba(127, 29, 29, 0.22);
+      background: rgba(255, 245, 248, 0.72);
+      border: 1px solid rgba(157, 23, 77, 0.25);
       border-radius: 12px;
     }
     .route-detail-item:last-child { margin-bottom: 0; }
@@ -388,22 +372,22 @@
       gap: 8px;
       font-size: 15px;
       font-weight: 800;
-      color: var(--maroon-deep);
+      color: var(--navy-deep);
     }
     .route-detail-fare {
-      background: linear-gradient(135deg, var(--maroon-deep), var(--maroon-rich));
-      color: #fde68a;
+      color: var(--emerald);
       white-space: nowrap;
-      font-size: 15px;
-      padding: 3px 10px;
+      font-size: 16px;
+      background: #ecfdf5;
+      padding: 2px 9px;
       border-radius: 8px;
-      border: 1px solid var(--gold-bright);
+      border: 1px solid #6ee7b7;
     }
-    .route-detail-sub { font-size: 12.5px; color: var(--text-muted); margin-top: 6px; line-height: 1.55; }
+    .route-detail-sub { font-size: 12.5px; color: #3b1824; margin-top: 5px; line-height: 1.55; }
     .pkg-badge {
       display: inline-block;
-      background: var(--gold);
-      color: #ffffff;
+      background: var(--navy-mid);
+      color: #fde68a;
       font-size: 10.5px;
       font-weight: 700;
       padding: 2px 8px;
@@ -412,37 +396,38 @@
       vertical-align: middle;
     }
 
-    /* Smart Tour Planner */
+    /* Original Gold & Navy Smart Tour Planner */
     .guide-card {
-      background: linear-gradient(180deg, #fde8e8 0%, #fef3c7 100%);
-      border: 2px solid var(--maroon-rich);
-      border-top: 6px solid var(--maroon-deep);
+      background-image: none;
+      background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%);
+      border: 2px solid #f59e0b;
+      border-top: 6px solid #b45309;
     }
-    .guide-card .card-title { color: var(--maroon-deep); border-bottom-color: rgba(127, 29, 29, 0.25); }
+    .guide-card .card-title { color: #78350f; border-bottom-color: #f59e0b; }
     .guide-intro {
       font-size: 12.5px;
-      color: #27090e;
-      background: rgba(255, 255, 255, 0.72);
+      color: #451a03;
+      background: #ffffff;
       padding: 11px 13px;
       border-radius: 10px;
-      border: 1.5px solid #e5a9b0;
+      border: 1.5px solid #fcd34d;
       margin-bottom: 14px;
       line-height: 1.6;
     }
     .circuit-acc {
-      background: #fff9f5;
-      border: 1.5px solid var(--maroon-rich);
+      background: #ffffff;
+      border: 1.5px solid #f59e0b;
       border-radius: 14px;
       margin-bottom: 12px;
       overflow: hidden;
-      box-shadow: 0 4px 12px rgba(74, 4, 14, 0.10);
+      box-shadow: 0 4px 12px rgba(120, 53, 15, 0.08);
     }
     .circuit-acc:last-child { margin-bottom: 0; }
     .circuit-acc summary {
       list-style: none;
       cursor: pointer;
       padding: 14px;
-      background: linear-gradient(90deg, var(--maroon-deep) 0%, var(--maroon-rich) 100%);
+      background: linear-gradient(90deg, #071930 0%, #0f2c59 100%);
       color: #ffffff;
       display: flex;
       justify-content: space-between;
@@ -455,16 +440,16 @@
     .acc-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
     .acc-badge-time {
       background: var(--gold-bright);
-      color: var(--maroon-deep);
+      color: #071930;
       font-size: 11px;
       font-weight: 800;
       padding: 2px 8px;
       border-radius: 12px;
     }
     .acc-badge-km {
-      background: rgba(255, 255, 255, 0.16);
-      color: #fde68a;
-      border: 1px solid rgba(253, 230, 138, 0.5);
+      background: rgba(16, 185, 129, 0.25);
+      color: #6ee7b7;
+      border: 1px solid #10b981;
       font-size: 11px;
       font-weight: 700;
       padding: 2px 8px;
@@ -474,18 +459,18 @@
       font-size: 12px;
       font-weight: 800;
       color: var(--gold-bright);
-      background: rgba(0, 0, 0, 0.25);
+      background: rgba(255, 255, 255, 0.12);
       padding: 6px 10px;
       border-radius: 8px;
       white-space: nowrap;
     }
-    .acc-body { padding: 14px; background: #fff9f5; }
+    .acc-body { padding: 14px; background: #ffffff; }
     .circuit-chain {
       font-size: 12px;
       font-weight: 800;
-      color: var(--maroon-deep);
-      background: #fde8e8;
-      border: 1px solid #f87171;
+      color: var(--navy-deep);
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
       padding: 8px 10px;
       border-radius: 8px;
       margin-bottom: 12px;
@@ -494,7 +479,7 @@
     .city-group-title {
       font-size: 13px;
       font-weight: 800;
-      color: var(--maroon-rich);
+      color: var(--emerald);
       margin: 10px 0 5px;
       text-transform: uppercase;
       letter-spacing: 0.3px;
@@ -505,7 +490,7 @@
       color: var(--text-main);
       padding: 5px 0 5px 18px;
       position: relative;
-      border-bottom: 1px dotted #e5a9b0;
+      border-bottom: 1px dotted #e2e8f0;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
@@ -516,15 +501,15 @@
       content: "•";
       position: absolute;
       left: 4px;
-      color: var(--maroon-rich);
+      color: var(--gold);
       font-size: 16px;
       line-height: 1.2;
       font-weight: 800;
     }
     .km-pill {
-      background: #fde8e8;
-      color: var(--maroon-deep);
-      border: 1px solid #fca5a5;
+      background: #f1f5f9;
+      color: var(--navy-mid);
+      border: 1px solid #cbd5e1;
       font-size: 11px;
       font-weight: 800;
       padding: 1px 7px;
@@ -534,12 +519,12 @@
     .insider-tip {
       margin-top: 10px;
       padding: 9px 11px;
-      background: #fef3c7;
-      border-left: 4px solid var(--gold);
+      background: #ecfdf5;
+      border-left: 4px solid var(--emerald);
       border-radius: 8px;
       font-size: 12px;
       font-style: italic;
-      color: #451a03;
+      color: #064e3b;
       line-height: 1.5;
     }
     .wa-route-btn {
@@ -559,28 +544,29 @@
       box-shadow: 0 3px 10px rgba(4, 120, 87, 0.25);
     }
 
-    /* Reviews & Terms */
+    /* Reviews over Pink-Wine Floral Card */
     .review-card {
-      background: rgba(255, 255, 255, 0.65);
-      border: 1.5px solid #f59e0b;
-      border-left: 5px solid var(--maroon-rich);
+      background: rgba(255, 245, 248, 0.78);
+      border: 1.5px solid #e5a3b8;
+      border-left: 5px solid var(--gold-bright);
       padding: 14px;
       border-radius: 12px;
       margin-bottom: 10px;
     }
     .review-card:last-child { margin-bottom: 0; }
     .review-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px; }
-    .review-name { font-weight: 800; font-size: 13.5px; color: var(--maroon-deep); }
+    .review-name { font-weight: 800; font-size: 13.5px; color: var(--navy-deep); }
     .review-stars { color: #d97706; font-size: 13px; letter-spacing: 1px; }
-    .review-text { font-size: 12.5px; font-style: italic; color: var(--text-muted); }
+    .review-text { font-size: 12.5px; font-style: italic; color: #3b1824; }
 
+    /* Original Navy Terms & Bottom Sticky Bar */
     .terms-box {
-      background: linear-gradient(145deg, var(--maroon-deep), var(--maroon-rich));
+      background: var(--navy-deep);
       border: 2px solid var(--gold-bright);
       padding: 16px;
       border-radius: 14px;
       font-size: 13px;
-      color: #fef3c7;
+      color: #f1f5f9;
       line-height: 1.7;
     }
     .terms-box strong { color: var(--gold-bright); }
@@ -590,12 +576,12 @@
       bottom: 0;
       left: 0;
       right: 0;
-      background: rgba(74, 4, 14, 0.96);
+      background: rgba(7, 25, 48, 0.96);
       backdrop-filter: blur(8px);
       padding: 12px 16px;
       display: flex;
       gap: 12px;
-      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.25);
       border-top: 2px solid var(--gold-bright);
       z-index: 1000;
     }
@@ -612,7 +598,7 @@
       justify-content: center;
       gap: 8px;
     }
-    .btn-call { background: linear-gradient(135deg, #f59e0b, #d97706); color: #27090e; }
+    .btn-call { background: linear-gradient(135deg, #f59e0b, #d97706); color: #071930; }
     .btn-wa { background: linear-gradient(135deg, #10b981, #047857); color: #ffffff; }
   </style>
 </head>
@@ -696,24 +682,24 @@
       </div>
     </div>
 
-    <!-- Photo Gallery with Click-to-Zoom Lightbox -->
-    <div class="card">
+    <!-- Photo Gallery with Main Photo Fixed & Click-to-Zoom Lightbox -->
+    <div class="card card-emerald">
       <div class="card-title" id="galleryTitle">
         📸 गाड़ी की असली तस्वीरें (Photo Gallery)
       </div>
       <div class="tap-hint">🔍 किसी भी फ़ोटो को बड़ा करके देखने के लिए उस पर टैप करें</div>
       <div class="dynamic-gallery">
-        <img src="photo1.jpeg" alt="Car Front" class="gallery-item main-photo" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
-        <img src="photo2.jpeg" alt="Car View 2" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
-        <img src="photo3.jpeg" alt="Car View 3" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
-        <img src="photo4.jpeg" alt="Car View 4" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
-        <img src="photo5.jpeg" alt="Car View 5" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
-        <img src="photo6.jpeg" alt="Car View 6" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+        <img src="./photo1.jpeg" alt="Car Front Main" class="gallery-item main-photo" onclick="openLightbox(this.src)" onerror="if(!this.dataset.retried){this.dataset.retried=1; this.src='photo1.jpeg?v=2';}">
+        <img src="./photo2.jpeg" alt="Car View 2" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+        <img src="./photo3.jpeg" alt="Car View 3" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+        <img src="./photo4.jpeg" alt="Car View 4" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+        <img src="./photo5.jpeg" alt="Car View 5" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+        <img src="./photo6.jpeg" alt="Car View 6" class="gallery-item" onclick="openLightbox(this.src)" onerror="this.style.display='none'">
       </div>
     </div>
 
     <!-- Video Gallery (Auto-hides if video fails to load) -->
-    <div class="card card-gold">
+    <div class="card">
       <div class="card-title" id="videoSectionTitle">
         🎥 गाड़ी के वीडियो टूर (Video Gallery)
       </div>
@@ -757,7 +743,7 @@
     </div>
 
     <!-- Airport & Local City Packages -->
-    <div class="card card-gold">
+    <div class="card">
       <div class="card-title">
         📍 एयरपोर्ट व लोकल सिटी पैकेज (Ahmedabad / Gandhinagar)
       </div>
@@ -767,35 +753,35 @@
             <span class="rate-title">✈️ अहमदाबाद एयरपोर्ट पिक एंड ड्रॉप</span>
             <span class="rate-sub">(यह ₹499 का विशेष रेट केवल <strong>15 किमी के दायरे</strong> — जैसे चांदखेड़ा, मोटेरा, साबरमती, कोबा, शाहीबाग आदि के लिए मान्य है। 15 किमी से अधिक दूरी वाले क्षेत्रों — जैसे एसजी हाईवे, बोपल, प्रह्लादनगर आदि के लिए कुल दूरी के अनुसार <strong>₹20/किमी</strong> लागू होगा। पार्किंग व टोल अतिरिक्त।)</span>
           </td>
-          <td class="rate-price"><span class="price-badge">₹499*</span><br><small style="font-size:11px; color:#57242c;">(15 किमी तक)</small></td>
+          <td class="rate-price">₹499*<br><small style="font-size:11px; color:#475569;">(15 किमी तक)</small></td>
         </tr>
         <tr>
           <td>
             <span class="rate-title">पॉइंट-टू-पॉइंट (शॉर्ट ट्रिप)</span>
             <span class="rate-sub">(शहर के अंदर आने-जाने के लिए | न्यूनतम किराया ₹300)</span>
           </td>
-          <td class="rate-price"><span class="price-badge">₹15 / किमी</span></td>
+          <td class="rate-price">₹15 / किमी</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title">4 घंटे / 40 किमी पैकेज</span>
             <span class="rate-sub">(40 किमी के बाद <strong>₹12/किमी</strong> और 4 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त | पार्किंग व टोल शामिल नहीं)</span>
           </td>
-          <td class="rate-price"><span class="price-badge">₹1,000</span></td>
+          <td class="rate-price">₹1,000</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title">8 घंटे / 80 किमी पैकेज</span>
             <span class="rate-sub">(80 किमी के बाद <strong>₹12/किमी</strong> और 8 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त | पार्किंग व टोल शामिल नहीं)</span>
           </td>
-          <td class="rate-price"><span class="price-badge">₹1,800</span></td>
+          <td class="rate-price">₹1,800</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title">12 घंटे / 120 किमी पैकेज</span>
             <span class="rate-sub">(120 किमी के बाद <strong>₹12/किमी</strong> और 12 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त | पार्किंग व टोल शामिल नहीं)</span>
           </td>
-          <td class="rate-price"><span class="price-badge">₹2,500</span></td>
+          <td class="rate-price">₹2,500</td>
         </tr>
       </table>
     </div>
@@ -811,28 +797,28 @@
             <span class="rate-title">राउंड ट्रिप प्रति किलोमीटर</span>
             <span class="rate-sub">हाईवे राइड्स (न्यूनतम 300 किमी/दिन + ₹300 DA)</span>
           </td>
-          <td class="rate-price"><span class="price-badge outstation-badge">₹12 / किमी</span></td>
+          <td class="rate-price outstation-price">₹12 / किमी</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title">वन-वे ड्रॉप (150 किमी तक)</span>
             <span class="rate-sub">पिकअप से ड्रॉप दूरी के अनुसार (कोई DA नहीं, टोल एक्स्ट्रा)</span>
           </td>
-          <td class="rate-price"><span class="price-badge outstation-badge">₹19 / किमी</span></td>
+          <td class="rate-price outstation-price">₹19 / किमी</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title">डे ड्राइवर अलाउंस (DA)</span>
             <span class="rate-sub">सुबह 6:00 से रात 10:00 बजे तक (150+ किमी या राउंड ट्रिप में)</span>
           </td>
-          <td class="rate-price"><span class="price-badge outstation-badge">₹300 / दिन</span></td>
+          <td class="rate-price outstation-price">₹300 / दिन</td>
         </tr>
         <tr>
           <td>
             <span class="rate-title">नाइट चार्ज / स्टे</span>
             <span class="rate-sub">रात 10:00 बजे के बाद या रात्रि विश्राम</span>
           </td>
-          <td class="rate-price"><span class="price-badge outstation-badge">₹400 / रात</span></td>
+          <td class="rate-price outstation-price">₹400 / रात</td>
         </tr>
       </table>
     </div>
@@ -930,7 +916,7 @@
       </ul>
     </div>
 
-    <!-- SMART TOUR PLANNER -->
+    <!-- Original Smart Tour Planner -->
     <div class="card guide-card">
       <div class="card-title">
         🧭 स्मार्ट टूर प्लानर: समय, दर्शन स्थल व दूरी गाइड
