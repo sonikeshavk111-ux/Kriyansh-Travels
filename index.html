@@ -327,71 +327,58 @@
       margin-top: 6px;
     }
 
-    .service-list { list-style: none; }
-    .service-item {
-      padding: 12px 12px;
-      margin-bottom: 10px;
+    /* Rate Card & Quotation Rules Styling (Matte Aesthetic) */
+    .quote-summary {
       background: #ece8df;
       border: 1px solid var(--border-matte);
-      border-left: 4px solid var(--matte-sage);
-      border-radius: 10px;
-    }
-    .service-item:last-child { margin-bottom: 0; }
-    .service-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      font-size: 14.5px;
-      font-weight: 800;
-      color: var(--matte-charcoal);
-    }
-    .ask-tag {
-      font-size: 11px;
-      font-weight: 700;
-      background: var(--matte-charcoal);
-      color: var(--matte-gold-soft);
-      padding: 3px 9px;
-      border-radius: 6px;
-      white-space: nowrap;
-      text-decoration: none;
-    }
-    .service-sub {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      margin-top: 4px;
-      line-height: 1.55;
-    }
-
-    .quote-cta-banner {
-      margin-top: 14px;
-      background: var(--matte-charcoal);
-      border: 1.5px solid var(--matte-gold);
+      border-left: 4px solid var(--matte-slate);
       border-radius: 12px;
       padding: 15px;
-      text-align: center;
-      color: #f4f1ea;
     }
-    .quote-cta-banner p {
-      font-size: 13px;
-      color: #dcd6ca;
-      margin-bottom: 10px;
+    .quote-list { list-style: none; font-size: 13.5px; color: var(--text-main); line-height: 1.8; }
+    .quote-list li { padding-left: 16px; position: relative; margin-bottom: 4px; }
+    .quote-list li::before { content: "▸"; position: absolute; left: 0; color: var(--matte-sage); font-weight: 800; }
+    .night-rule-alert {
+      margin-top: 12px;
+      padding: 11px 13px;
+      background: #e5dec9;
+      border: 1px solid var(--matte-gold);
+      border-left: 4px solid var(--matte-charcoal);
+      border-radius: 10px;
+      font-size: 12.5px;
+      color: var(--matte-charcoal);
+      font-style: italic;
       line-height: 1.55;
     }
-    .quote-cta-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      background: var(--matte-gold);
-      color: var(--matte-charcoal);
+
+    .rate-table { width: 100%; border-collapse: collapse; }
+    .rate-table tr { border-bottom: 1px solid var(--border-matte); }
+    .rate-table tr:last-child { border-bottom: none; }
+    .rate-table td { padding: 13px 4px; font-size: 14px; vertical-align: top; }
+    .rate-title { font-weight: 800; color: var(--matte-charcoal); display: block; font-size: 14.5px; }
+    .rate-sub { font-size: 12px; color: var(--text-muted); display: block; margin-top: 3px; line-height: 1.5; }
+    .rate-price {
+      text-align: right;
       font-weight: 800;
-      font-size: 13.5px;
-      padding: 10px 20px;
-      border-radius: 24px;
-      text-decoration: none;
+      font-size: 15px;
+      white-space: nowrap;
+      padding-left: 8px;
+    }
+    .rate-pill {
+      display: inline-block;
+      background: var(--matte-charcoal);
+      color: var(--matte-gold-soft);
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--matte-gold);
+    }
+    .sage-pill {
+      background: var(--matte-sage);
+      color: #f4f1ea;
+      border-color: #6f8c79;
     }
 
+    /* Tour Planner */
     .guide-card {
       background: var(--matte-card-alt);
       border: 1.5px solid var(--border-matte);
@@ -638,7 +625,7 @@
         <span class="t-pill">✔ चिल्ड रियर AC</span>
         <span class="t-pill">✔ 4-बैग बूट स्पेस</span>
         <span class="t-pill">✔ अनुभवी हाईवे ड्राइवर</span>
-        <span class="t-pill">✔ कस्टमाइज़्ड टूर पैकेज</span>
+        <span class="t-pill">✔ पारदर्शी प्रति किमी दरें</span>
       </div>
     </div>
 
@@ -681,10 +668,10 @@
       </div>
     </div>
 
-    <!-- Services Overview -->
-    <div class="card card-gold" id="servicesSection"></div>
+    <!-- FULL BASE RATE CARD & RULES (Translated in HI / GU / EN) -->
+    <div id="rateCardSection"></div>
 
-    <!-- SMART TOUR PLANNER -->
+    <!-- SMART TOUR PLANNER (Without Package Prices - Only Spots & KM Distance) -->
     <div class="card guide-card" id="plannerSection"></div>
 
     <!-- Customer Reviews -->
@@ -736,7 +723,7 @@
         heroTitle: "सटीक, सुरक्षित एवं प्रीमियम कैब सेवा",
         heroSub: "नई Hyundai Aura Prime AC सेडान के साथ आपका हर सफर बने यादगार और आरामदायक।",
         st1: "कस्टमर रेटिंग", st2: "ऑन-टाइम पिकअप", st3: "डायरेक्ट सपोर्ट",
-        pills: ["✔ चिल्ड रियर AC", "✔ 4-बैग बूट स्पेस", "✔ अनुभवी हाईवे ड्राइवर", "✔ कस्टमाइज़्ड टूर पैकेज"],
+        pills: ["✔ चिल्ड रियर AC", "✔ 4-बैग बूट स्पेस", "✔ अनुभवी हाईवे ड्राइवर", "✔ पारदर्शी प्रति किमी दरें"],
         galleryTitle: "📸 गाड़ी की असली तस्वीरें (Photo Gallery)",
         tapHint: "🔍 किसी भी फ़ोटो को बड़ा करके ज़ूम (Zoom) देखने के लिए उस पर टैप करें",
         videoTitle: "🎥 गाड़ी के वीडियो टूर (Video Gallery)",
@@ -746,39 +733,106 @@
         callBtn: "📞 कॉल करें",
         waBtn: "💬 व्हाट्सएप इंक्वायरी",
         waMainMsg: "नमस्ते, मुझे Kriyansh Travels से कैब का रेट जानना है।",
-        servicesHtml: `
-          <div class="card-title">🚘 हमारी प्रमुख कैब सेवाएं (Services)</div>
-          <ul class="service-list">
-            <li class="service-item">
-              <div class="service-head">
-                <span>✈️ अहमदाबाद एयरपोर्ट पिक एंड ड्रॉप</span>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे अहमदाबाद एयरपोर्ट पिक/ड्रॉप का रेट जानना है।')}" class="ask-tag">रेट पूछें ➔</a>
+        rateCardHtml: `
+          <!-- Outstation Quotation Rules -->
+          <div class="card">
+            <div class="card-title">📋 आउटस्टेशन कोटेशन व मुख्य नियम</div>
+            <div class="quote-summary">
+              <ul class="quote-list">
+                <li><strong>गाड़ी:</strong> Hyundai Aura Prime (Sedan AC)</li>
+                <li><strong>राउंड ट्रिप किराया:</strong> ₹12 प्रति किलोमीटर (न्यूनतम 300 किमी/दिन)</li>
+                <li><strong>वन-वे ड्रॉप (150 किमी तक):</strong> ₹19 प्रति किलोमीटर (पिकअप से ड्रॉप दूरी — <strong>कोई DA नहीं</strong>)</li>
+                <li><strong>वन-वे ड्रॉप (150 किमी से अधिक):</strong> न्यूनतम 250 किमी नियम (@ ₹12/किमी + ₹300 DA)</li>
+                <li><strong>ड्राइवर भत्ता (DA):</strong> ₹300 प्रति दिन (सुबह 6:00 से रात 10:00 बजे तक)</li>
+                <li><strong>नाइट चार्ज / स्टे:</strong> ₹400 प्रति रात (रात 10:00 बजे के बाद)</li>
+                <li><strong>अन्य खर्चे:</strong> टोल टैक्स, स्टेट बॉर्डर एंट्री टैक्स और पार्किंग वास्तविक सरकारी रसीद के अनुसार देय।</li>
+              </ul>
+              <div class="night-rule-alert">
+                <strong>⏰ समय व नाइट चार्ज का नियम:</strong> डे ड्राइवर अलाउंस ₹300 सुबह 6:00 से रात 10:00 बजे तक का रहेगा। यदि यात्रा रात 10:00 बजे के बाद जारी रहती है या रात में वापसी होती है, तो ₹400 नाइट ड्राइविंग चार्ज अतिरिक्त देय होगा।
               </div>
-              <div class="service-sub">अहमदाबाद व गांधीनगर के किसी भी क्षेत्र से 24x7 समय पर एयरपोर्ट पिकअप और ड्रॉप सुविधा।</div>
-            </li>
-            <li class="service-item">
-              <div class="service-head">
-                <span>🏙️ लोकल सिटी दर्शन (4, 8 व 12 घंटे पैकेज)</span>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे लोकल सिटी कैब पैकेज का रेट चाहिए।')}" class="ask-tag">रेट पूछें ➔</a>
-              </div>
-              <div class="service-sub">ऑफिस मीटिंग, शॉपिंग, शादी-ब्याह या अहमदाबाद-गांधीनगर फुल-डे दर्शन के लिए सुविधाजनक घंटे-वार पैकेज।</div>
-            </li>
-            <li class="service-item">
-              <div class="service-head">
-                <span>🛣️ वन-वे ड्रॉप व राउंड ट्रिप (Outstation)</span>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे आउटस्टेशन ट्रिप का रेट जानना है।')}" class="ask-tag">रेट पूछें ➔</a>
-              </div>
-              <div class="service-sub">वडोदरा, सूरत, राजकोट, उदयपुर, माउंट आबू, उज्जैन, द्वारका, सोमनाथ व स्टैच्यू ऑफ यूनिटी के लिए स्पेशल वन-वे व राउंड ट्रिप।</div>
-            </li>
-          </ul>
-          <div class="quote-cta-banner">
-            <p><strong>💡 स्पेशल ऑफर व बेस्ट रेट के लिए:</strong> अपनी यात्रा की तारीख और रूट बताकर तुरंत सबसे किफायती कोटेशन पाएं।</p>
-            <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते Kriyansh Travels, मुझे अपनी यात्रा के लिए बेस्ट रेट चाहिए।')}" class="quote-cta-btn">💬 व्हाट्सएप पर तुरंत रेट पूछें</a>
+            </div>
+          </div>
+
+          <!-- Airport & Local City Packages -->
+          <div class="card card-gold">
+            <div class="card-title">📍 एयरपोर्ट व लोकल सिटी पैकेज (Ahmedabad / Gandhinagar)</div>
+            <table class="rate-table">
+              <tr>
+                <td>
+                  <span class="rate-title">✈️ अहमदाबाद एयरपोर्ट पिक एंड ड्रॉप</span>
+                  <span class="rate-sub">(यह ₹499 का विशेष रेट केवल <strong>15 किमी के दायरे</strong> — जैसे चांदखेड़ा, मोटेरा, साबरमती, कोबा, शाहीबाग आदि के लिए मान्य है। 15 किमी से अधिक दूरी वाले क्षेत्रों — जैसे एसजी हाईवे, बोपल, प्रह्लादनगर आदि के लिए कुल दूरी के अनुसार <strong>₹20/किमी</strong> लागू होगा। पार्किंग व टोल अतिरिक्त।)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹499*</span><br><small style="font-size:11px; color:#4e565e;">(15 किमी तक)</small></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">पॉइंट-टू-पॉइंट (शॉर्ट ट्रिप)</span>
+                  <span class="rate-sub">(शहर के अंदर आने-जाने के लिए | न्यूनतम किराया ₹300)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹15 / किमी</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">4 घंटे / 40 किमी पैकेज</span>
+                  <span class="rate-sub">(40 किमी के बाद <strong>₹12/किमी</strong> और 4 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त | पार्किंग व टोल शामिल नहीं)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹1,000</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">8 घंटे / 80 किमी पैकेज</span>
+                  <span class="rate-sub">(80 किमी के बाद <strong>₹12/किमी</strong> और 8 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त | पार्किंग व टोल शामिल नहीं)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹1,800</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">12 घंटे / 120 किमी पैकेज</span>
+                  <span class="rate-sub">(120 किमी के बाद <strong>₹12/किमी</strong> और 12 घंटे के बाद <strong>₹150/घंटा</strong> अतिरिक्त | पार्किंग व टोल शामिल नहीं)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹2,500</span></td>
+              </tr>
+            </table>
+          </div>
+
+          <!-- Outstation Base Rates -->
+          <div class="card card-sage">
+            <div class="card-title">🛣️ आउटस्टेशन दरें (बाहर गांव प्रति किमी रेट कार्ड)</div>
+            <table class="rate-table">
+              <tr>
+                <td>
+                  <span class="rate-title">राउंड ट्रिप प्रति किलोमीटर</span>
+                  <span class="rate-sub">हाईवे राइड्स (न्यूनतम 300 किमी/दिन + ₹300 DA)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹12 / किमी</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">वन-वे ड्रॉप (150 किमी तक)</span>
+                  <span class="rate-sub">पिकअप से ड्रॉप दूरी के अनुसार (कोई DA नहीं, टोल एक्स्ट्रा)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹19 / किमी</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">डे ड्राइवर अलाउंस (DA)</span>
+                  <span class="rate-sub">सुबह 6:00 से रात 10:00 बजे तक (150+ किमी या राउंड ट्रिप में)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹300 / दिन</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">नाइट चार्ज / स्टे</span>
+                  <span class="rate-sub">रात 10:00 बजे के बाद या रात्रि विश्राम</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹400 / रात</span></td>
+              </tr>
+            </table>
           </div>
         `,
         plannerHtml: `
           <div class="card-title">🧭 स्मार्ट टूर प्लानर: समय, दर्शन स्थल व दूरी गाइड</div>
-          <div class="guide-intro"><strong>💡 कस्टमर गाइड (80 km/h स्पीड अनुसार):</strong> किसी भी रूट पर टैप करें और देखें—पहुंचने का सही समय, आसपास के बोनस स्थल, और हर मंदिर/पॉइंट की दूरी <strong>साफ बुलेट पॉइंट्स</strong> में:</div>
+          <div class="guide-intro"><strong>💡 कस्टमर गाइड (80 km/h स्पीड अनुसार):</strong> किसी भी रूट पर टैप करें और देखें—पहुंचने का सही समय, आसपास के बोनस स्थल, और हर मंदिर/पॉइंट की दूरी <strong>साफ बुलेट पॉइंट्स</strong> में (कुल पैकेज कोटेशन के लिए नीचे दिए बटन से संपर्क करें):</div>
           <div>
             <details class="circuit-acc" open>
               <summary><div class="acc-left"><div class="acc-title">1. उज्जैन • इंदौर • ओंकारेश्वर • महेश्वर (MP सर्किट)</div><div class="acc-meta"><span class="acc-badge-time">⏱️ ~7.5–8 घंटे (उज्जैन तक)</span><span class="acc-badge-km">2–3 दिन • ~1,000 km</span></div></div><span class="acc-toggle-icon">देखें ▼</span></summary>
@@ -806,7 +860,7 @@
                   <li><span><strong>सहस्त्रधारा जलप्रपात (महेश्वर)</strong></span><span class="km-pill">+4 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> महाकाल भस्म आरती के लिए ऑनलाइन एडवांस परमिट ज़रूरी है। ओंकारेश्वर से लौटते समय महेश्वर घाट ज़रूर देखें—यह अहमदाबाद वापसी के रास्ते में ही पड़ता है!</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे उज्जैन-इंदौर-ओंकारेश्वर-महेश्वर टूर का बेस्ट रेट चाहिए।')}" class="wa-route-btn">📲 इस रूट का बेस्ट रेट पूछें</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे उज्जैन-इंदौर-ओंकारेश्वर-महेश्वर टूर का कोटेशन चाहिए।')}" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पूछें</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -827,7 +881,7 @@
                   <li><span><strong>महाराणा प्रताप स्मारक, हल्दीघाटी</strong></span><span class="km-pill">+18 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> श्रीनाथजी मंदिर में दर्शन के निश्चित समय (झांकी) होते हैं—सुबह या शाम की झांकी के अनुसार समय सेट करें।</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे उदयपुर-एकलिंगजी-नाथद्वारा टूर का बेस्ट रेट चाहिए।')}" class="wa-route-btn">📲 इस रूट का बेस्ट रेट पूछें</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे उदयपुर-एकलिंगजी-नाथद्वारा टूर का कोटेशन चाहिए।')}" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पूछें</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -847,7 +901,7 @@
                   <li><span><strong>अचलगढ़ किला & गुरु शिखर</strong></span><span class="km-pill">11–15 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> अंबाजी से माउंट आबू सिर्फ 45 km है—1 रात आबू रुककर आप मंदिर दर्शन और हिल स्टेशन दोनों का आनंद ले सकते हैं।</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे अंबाजी-माउंट आबू टूर का बेस्ट रेट चाहिए।')}" class="wa-route-btn">📲 इस रूट का बेस्ट रेट पूछें</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे अंबाजी-माउंट आबू टूर का कोटेशन चाहिए।')}" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पूछें</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -861,7 +915,7 @@
                   <li><span><strong>बोनस (2-दिन ट्रिप):</strong> वीरपुर जलाराम बापा व खोडलधाम कागवड</span><span class="km-pill">+95 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> सारंगपुर और चोटिला दोनों एक ही दिन में आराम से कवर हो जाते हैं।</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे सारंगपुर-चोटिला टूर का बेस्ट रेट चाहिए।')}" class="wa-route-btn">📲 इस रूट का बेस्ट रेट पूछें</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे सारंगपुर-चोटिला टूर का कोटेशन चाहिए।')}" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पूछें</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -877,7 +931,7 @@
                   <li><span><strong>श्री सोमनाथ ज्योतिर्लिंग, भालका तीर्थ & त्रिवेणी संगम</strong></span><span class="km-pill">+130 km</span></li>
                   <li><span><strong>सासन गिर लायन सफारी</strong> (बोनस पॉइंट)</span><span class="km-pill">+45 km</span></li>
                 </ul>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे द्वारका-सोमनाथ सौराष्ट्र टूर का बेस्ट रेट चाहिए।')}" class="wa-route-btn">📲 इस रूट का बेस्ट रेट पूछें</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे द्वारका-सोमनाथ सौराष्ट्र टूर का कोटेशन चाहिए।')}" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पूछें</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -891,7 +945,7 @@
                   <li><span><strong>सरदार सरोवर डैम व्यू पॉइंट & लेजर शो (7:30 PM)</strong></span><span class="km-pill">SOU</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>इनसाइडर टिप:</strong> स्टैच्यू ऑफ यूनिटी (SOU) हर सोमवार को बंद रहता है—सोमवार के अलावा किसी भी दिन प्लान करें।</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे डाकोर-पावागढ़-SOU टूर का बेस्ट रेट चाहिए।')}" class="wa-route-btn">📲 इस रूट का बेस्ट रेट पूछें</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे डाकोर-पावागढ़-SOU टूर का कोटेशन चाहिए।')}" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पूछें</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -903,7 +957,7 @@
                   <li><span><strong>पोलो फॉरेस्ट (प्राचीन मंदिर, नदी व हरियाली ट्रेक)</strong></span><span class="km-pill">+45 km</span></li>
                   <li><span><strong>ऐतिहासिक ईडर गढ़</strong> (वापसी रूट पर)</span><span class="km-pill">+40 km</span></li>
                 </ul>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे शामलाजी-पोलो फॉरेस्ट टूर का बेस्ट रेट चाहिए।')}" class="wa-route-btn">📲 इस रूट का बेस्ट रेट पूछें</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे शामलाजी-पोलो फॉरेस्ट टूर का कोटेशन चाहिए।')}" class="wa-route-btn">📲 इस रूट का कोटेशन WhatsApp पर पूछें</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -916,7 +970,7 @@
                   <li><span><strong>सीदी सैयद जाली, हठीसिंह जैन मंदिर & कांकरिया लेक</strong></span><span class="km-pill">8 & 12 Hr</span></li>
                   <li><span><strong>गुजरात साइंस सिटी (एक्वाटिक गैलरी) & इस्कॉन मंदिर</strong></span><span class="km-pill">12 Hr Pkg</span></li>
                 </ul>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे अहमदाबाद फुल-डे लोकल दर्शन कैब का रेट चाहिए।')}" class="wa-route-btn">📲 लोकल दर्शन कैब का रेट पूछें</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('नमस्ते, मुझे अहमदाबाद फुल-डे लोकल दर्शन कैब बुक करनी है।')}" class="wa-route-btn">📲 लोकल दर्शन कैब बुक करें</a>
               </div>
             </details>
           </div>
@@ -931,7 +985,7 @@
           <strong>📌 आवश्यक नियम व जानकारी:</strong><br>
           • टोल टैक्स, स्टेट बॉर्डर टैक्स एवं पार्किंग शुल्क कस्टमर द्वारा वास्तविक पर्ची के अनुसार देय होगा।<br>
           • किलोमीटर एवं समय की गणना आपके पिकअप लोकेशन से शुरू होकर ड्रॉप लोकेशन पर समाप्त होगी।<br>
-          • आपकी यात्रा के अनुसार कस्टमाइज़्ड और पारदर्शी कोटेशन के लिए सीधे कॉल या व्हाट्सएप करें।
+          • 150 किमी तक वन-वे ड्रॉप में ₹19/किमी लगेगा (अलग से DA नहीं); राउंड ट्रिप व 150+ किमी में डे ड्राइवर अलाउंस ₹300 (सुबह 6:00 से रात 10:00 बजे तक) एवं रात 10:00 बजे के बाद ₹400 नाइट चार्ज अतिरिक्त देय होगा।
         `
       },
 
@@ -940,7 +994,7 @@
         heroTitle: "સટીક, સુરક્ષિત અને પ્રીમિયમ કેબ સેવા",
         heroSub: "નવી Hyundai Aura Prime AC સેડાન સાથે તમારી દરેક મુસાફરી બનશે યાદગાર અને આરામદાયક.",
         st1: "ગ્રાહક રેટિંગ", st2: "ઓન-ટાઈમ પિકઅપ", st3: "ડાયરેક્ટ સપોર્ટ",
-        pills: ["✔ ચિલ્ડ રિયર AC", "✔ 4-બેગ બૂટ સ્પેસ", "✔ અનુભવી હાઈવે ડ્રાઈવર", "✔ કસ્ટમાઈઝ્ડ ટૂર પેકેજ"],
+        pills: ["✔ ચિલ્ડ રિયર AC", "✔ 4-બેગ બૂટ સ્પેસ", "✔ અનુભવી હાઈવે ડ્રાઈવર", "✔ પારદર્શી પ્રતિ કિમી દરો"],
         galleryTitle: "📸 ગાડીના અસલી ફોટા (Photo Gallery)",
         tapHint: "🔍 કોઈપણ ફોટો મોટો કરીને ઝૂમ (Zoom) જોવા માટે તેના પર ટેપ કરો",
         videoTitle: "🎥 ગાડીના વીડિયો ટૂર (Video Gallery)",
@@ -950,39 +1004,106 @@
         callBtn: "📞 કોલ કરો",
         waBtn: "💬 વોટ્સએપ પૂછપરછ",
         waMainMsg: "હેલો, મને Kriyansh Travels માંથી કેબના રેટ જાણવા છે.",
-        servicesHtml: `
-          <div class="card-title">🚘 અમારી મુખ્ય કેબ સેવાઓ (Services)</div>
-          <ul class="service-list">
-            <li class="service-item">
-              <div class="service-head">
-                <span>✈️ અમદાવાદ એરપોર્ટ પિક એન્ડ ડ્રોપ</span>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને અમદાવાદ એરપોર્ટ પિક/ડ્રોપનો રેટ જાણવો છે.')}" class="ask-tag">રેટ પૂછો ➔</a>
+        rateCardHtml: `
+          <!-- Outstation Quotation Rules -->
+          <div class="card">
+            <div class="card-title">📋 આઉટસ્ટેશન ક્વોટેશન અને મુખ્ય નિયમો</div>
+            <div class="quote-summary">
+              <ul class="quote-list">
+                <li><strong>ગાડી:</strong> Hyundai Aura Prime (Sedan AC)</li>
+                <li><strong>રાઉન્ડ ટ્રિપ ભાડું:</strong> ₹12 પ્રતિ કિલોમીટર (ન્યૂનતમ 300 કિમી/દિવસ)</li>
+                <li><strong>વન-વે ડ્રોપ (150 કિમી સુધી):</strong> ₹19 પ્રતિ કિલોમીટર (પિકઅપથી ડ્રોપ અંતર — <strong>કોઈ DA નહીં</strong>)</li>
+                <li><strong>વન-વે ડ્રોપ (150 કિમીથી વધુ):</strong> ન્યૂનતમ 250 કિમી નિયમ (@ ₹12/કિમી + ₹300 DA)</li>
+                <li><strong>ડ્રાઈવર ભથ્થું (DA):</strong> ₹300 પ્રતિ દિવસ (સવારે 6:00 થી રાત્રે 10:00 વાગ્યા સુધી)</li>
+                <li><strong>નાઈટ ચાર્જ / સ્ટે:</strong> ₹400 પ્રતિ રાત (રાત્રે 10:00 વાગ્યા પછી)</li>
+                <li><strong>અન્ય ખર્ચા:</strong> ટોલ ટેક્સ, સ્ટેટ બોર્ડર એન્ટ્રી ટેક્સ અને પાર્કિંગ અસલી સરકારી રસીદ મુજબ ચૂકવવાના રહેશે.</li>
+              </ul>
+              <div class="night-rule-alert">
+                <strong>⏰ સમય અને નાઈટ ચાર્જનો નિયમ:</strong> ડે ડ્રાઈવર એલાઉન્સ ₹300 સવારે 6:00 થી રાત્રે 10:00 વાગ્યા સુધીનું રહેશે. જો મુસાફરી રાત્રે 10:00 વાગ્યા પછી ચાલુ રહે અથવા રાત્રે પરત ફરવાનું થાય, તો ₹400 નાઈટ ડ્રાઈવિંગ ચાર્જ વધારાનો ચૂકવવાનો રહેશે.
               </div>
-              <div class="service-sub">અમદાવાદ અને ગાંધીનગરના કોઈપણ વિસ્તારમાંથી 24x7 સમયસર એરપોર્ટ પિકઅપ અને ડ્રોપ સુવિધા.</div>
-            </li>
-            <li class="service-item">
-              <div class="service-head">
-                <span>🏙️ લોકલ સિટી દર્શન (4, 8 અને 12 કલાક પેકેજ)</span>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને લોકલ સિટી કેબ પેકેજનો રેટ જોઈએ છે.')}" class="ask-tag">રેટ પૂછો ➔</a>
-              </div>
-              <div class="service-sub">ઓફિસ મીટિંગ, શોપિંગ, લગ્ન પ્રસંગ અથવા અમદાવાદ-ગાંધીનગર ફુલ-ડે દર્શન માટે કલાક મુજબના પેકેજ.</div>
-            </li>
-            <li class="service-item">
-              <div class="service-head">
-                <span>🛣️ વન-વે ડ્રોપ અને રાઉન્ડ ટ્રિપ (Outstation)</span>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને આઉટસ્ટેશન ટ્રિપનો રેટ જાણવો છે.')}" class="ask-tag">રેટ પૂછો ➔</a>
-              </div>
-              <div class="service-sub">વડોદરા, સુરત, રાજકોટ, ઉદયપુર, માઉન્ટ આબુ, ઉજ્જૈન, દ્વારકા, સોમનાથ અને સ્ટેચ્યુ ઓફ યુનિટી માટે સ્પેશિયલ ટ્રિપ.</div>
-            </li>
-          </ul>
-          <div class="quote-cta-banner">
-            <p><strong>💡 સ્પેશિયલ ઓફર અને બેસ્ટ રેટ માટે:</strong> તમારી મુસાફરીની તારીખ અને રૂટ જણાવીને તુરંત સૌથી વ્યાજબી ક્વોટેશન મેળવો.</p>
-            <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો Kriyansh Travels, મને મારી મુસાફરી માટે બેસ્ટ રેટ જોઈએ છે.')}" class="quote-cta-btn">💬 વોટ્સએપ પર તુરંત રેટ પૂછો</a>
+            </div>
+          </div>
+
+          <!-- Airport & Local City Packages -->
+          <div class="card card-gold">
+            <div class="card-title">📍 એરપોર્ટ અને લોકલ સિટી પેકેજ (Ahmedabad / Gandhinagar)</div>
+            <table class="rate-table">
+              <tr>
+                <td>
+                  <span class="rate-title">✈️ અમદાવાદ એરપોર્ટ પિક એન્ડ ડ્રોપ</span>
+                  <span class="rate-sub">(આ ₹499 નો વિશેષ રેટ માત્ર <strong>15 કિમીના દાયરા</strong> — જેમ કે ચાંદખેડા, મોટેરા, સાબરમતી, કોબા, શાહીબાગ વગેરે માટે માન્ય છે. 15 કિમીથી વધુ અંતર ધરાવતા વિસ્તારો — જેમ કે એસજી હાઈવે, બોપલ, પ્રહલાદનગર વગેરે માટે કુલ અંતર મુજબ <strong>₹20/કિમી</strong> લાગુ પડશે. પાર્કિંગ અને ટોલ અલગથી.)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹499*</span><br><small style="font-size:11px; color:#4e565e;">(15 કિમી સુધી)</small></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">પોઈન્ટ-ટુ-પોઈન્ટ (શોર્ટ ટ્રિપ)</span>
+                  <span class="rate-sub">(શહેરની અંદર આવવા-જવા માટે | ન્યૂનતમ ભાડું ₹300)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹15 / કિમી</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">4 કલાક / 40 કિમી પેકેજ</span>
+                  <span class="rate-sub">(40 કિમી પછી <strong>₹12/કિમી</strong> અને 4 કલાક પછી <strong>₹150/કલાક</strong> વધારાના | પાર્કિંગ અને ટોલ સામેલ નથી)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹1,000</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">8 કલાક / 80 કિમી પેકેજ</span>
+                  <span class="rate-sub">(80 કિમી પછી <strong>₹12/કિમી</strong> અને 8 કલાક પછી <strong>₹150/કલાક</strong> વધારાના | પાર્કિંગ અને ટોલ સામેલ નથી)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹1,800</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">12 કલાક / 120 કિમી પેકેજ</span>
+                  <span class="rate-sub">(120 કિમી પછી <strong>₹12/કિમી</strong> અને 12 કલાક પછી <strong>₹150/કલાક</strong> વધારાના | પાર્કિંગ અને ટોલ સામેલ નથી)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹2,500</span></td>
+              </tr>
+            </table>
+          </div>
+
+          <!-- Outstation Base Rates -->
+          <div class="card card-sage">
+            <div class="card-title">🛣️ આઉટસ્ટેશન દરો (બહારગામ પ્રતિ કિમી રેટ કાર્ડ)</div>
+            <table class="rate-table">
+              <tr>
+                <td>
+                  <span class="rate-title">રાઉન્ડ ટ્રિપ પ્રતિ કિલોમીટર</span>
+                  <span class="rate-sub">હાઈવે રાઈડ્સ (ન્યૂનતમ 300 કિમી/દિવસ + ₹300 DA)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹12 / કિમી</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">વન-વે ડ્રોપ (150 કિમી સુધી)</span>
+                  <span class="rate-sub">પિકઅપથી ડ્રોપ અંતર મુજબ (કોઈ DA નહીં, ટોલ એક્સ્ટ્રા)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹19 / કિમી</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">ડે ડ્રાઈવર એલાઉન્સ (DA)</span>
+                  <span class="rate-sub">સવારે 6:00 થી રાત્રે 10:00 વાગ્યા સુધી (150+ કિમી અથવા રાઉન્ડ ટ્રિપમાં)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹300 / દિવસ</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">નાઈટ ચાર્જ / સ્ટે</span>
+                  <span class="rate-sub">રાત્રે 10:00 વાગ્યા પછી અથવા રાત્રિ રોકાણ</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹400 / રાત</span></td>
+              </tr>
+            </table>
           </div>
         `,
         plannerHtml: `
           <div class="card-title">🧭 સ્માર્ટ ટૂર પ્લાનર: સમય, દર્શન સ્થળ અને અંતર ગાઈડ</div>
-          <div class="guide-intro"><strong>💡 કસ્ટમર ગાઈડ (80 km/h સ્પીડ મુજબ):</strong> કોઈપણ રૂટ પર ટેપ કરો અને જુઓ—પહોંચવાનો સમય, આસપાસના જોવાલાયક સ્થળો અને દરેક મંદિરનું અંતર <strong>સાફ બુલેટ પોઈન્ટ્સ</strong>માં:</div>
+          <div class="guide-intro"><strong>💡 કસ્ટમર ગાઈડ (80 km/h સ્પીડ મુજબ):</strong> કોઈપણ રૂટ પર ટેપ કરો અને જુઓ—પહોંચવાનો સમય, આસપાસના જોવાલાયક સ્થળો અને દરેક મંદિરનું અંતર <strong>સાફ બુલેટ પોઈન્ટ્સ</strong>માં (કુલ પેકેજ ક્વોટેશન માટે નીચેના બટન પર ક્લિક કરો):</div>
           <div>
             <details class="circuit-acc" open>
               <summary><div class="acc-left"><div class="acc-title">1. ઉજ્જૈન • ઈન્દોર • ઓમકારેશ્વર • મહેશ્વર (MP સર્કિટ)</div><div class="acc-meta"><span class="acc-badge-time">⏱️ ~7.5–8 કલાક (ઉજ્જૈન સુધી)</span><span class="acc-badge-km">2–3 દિવસ • ~1,000 km</span></div></div><span class="acc-toggle-icon">જુઓ ▼</span></summary>
@@ -1010,7 +1131,7 @@
                   <li><span><strong>સહસ્ત્રધારા ધોધ (મહેશ્વર)</strong></span><span class="km-pill">+4 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>ખાસ ટિપ:</strong> મહાકાલ ભસ્મ આરતી માટે ઓનલાઈન એડવાન્સ પરમિટ જરૂરી છે. પરત ફરતી વખતે મહેશ્વર ઘાટ અવશ્ય જુઓ!</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને ઉજ્જૈન-ઈન્દોર-ઓમકારેશ્વર-મહેશ્વર ટૂરનો બેસ્ટ રેટ જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનો બેસ્ટ રેટ પૂછો</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને ઉજ્જૈન-ઈન્દોર-ઓમકારેશ્વર-મહેશ્વર ટૂરનું ક્વોટેશન જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનું ક્વોટેશન WhatsApp પર પૂછો</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1031,7 +1152,7 @@
                   <li><span><strong>મહારાણા પ્રતાપ સ્મારક, હલ્દીઘાટી</strong></span><span class="km-pill">+18 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>ખાસ ટિપ:</strong> શ્રીનાથજી મંદિરમાં દર્શનના નિશ્ચિત સમય (ઝાંખી) હોય છે—સવાર કે સાંજની ઝાંખી મુજબ સમય ગોઠવો.</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને ઉદયપુર-એકલિંગજી-નાથદ્વારા ટૂરનો બેસ્ટ રેટ જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનો બેસ્ટ રેટ પૂછો</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને ઉદયપુર-એકલિંગજી-નાથદ્વારા ટૂરનું ક્વોટેશન જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનું ક્વોટેશન WhatsApp પર પૂછો</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1051,7 +1172,7 @@
                   <li><span><strong>અચલગઢ કિલ્લો & ગુરુ શિખર</strong></span><span class="km-pill">11–15 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>ખાસ ટિપ:</strong> અંબાજીથી માઉન્ટ આબુ માત્ર 45 km છે—1 રાત આબુ રોકાઈને દર્શન અને હિલ સ્ટેશન બંનેની મજા માણી શકાય છે.</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને અંબાજી-માઉન્ટ આબુ ટૂરનો બેસ્ટ રેટ જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનો બેસ્ટ રેટ પૂછો</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને અંબાજી-માઉન્ટ આબુ ટૂરનું ક્વોટેશન જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનું ક્વોટેશન WhatsApp પર પૂછો</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1065,7 +1186,7 @@
                   <li><span><strong>બોનસ (2-દિવસ ટ્રિપ):</strong> વીરપુર જલારામ બાપા અને ખોડલધામ કાગવડ</span><span class="km-pill">+95 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>ખાસ ટિપ:</strong> સાળંગપુર અને ચોટીલા બંને એક જ દિવસમાં આરામથી દર્શન થઈ જાય છે.</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને સાળંગપુર-ચોટીલા ટૂરનો બેસ્ટ રેટ જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનો બેસ્ટ રેટ પૂછો</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને સાળંગપુર-ચોટીલા ટૂરનું ક્વોટેશન જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનું ક્વોટેશન WhatsApp પર પૂછો</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1081,7 +1202,7 @@
                   <li><span><strong>શ્રી સોમનાથ જ્યોતિર્લિંગ, ભાલકા તીર્થ & ત્રિવેણી સંગમ</strong></span><span class="km-pill">+130 km</span></li>
                   <li><span><strong>સાસણ ગીર લાયન સફારી</strong> (બોનસ પોઈન્ટ)</span><span class="km-pill">+45 km</span></li>
                 </ul>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને દ્વારકા-સોમનાથ સૌરાષ્ટ્ર ટૂરનો બેસ્ટ રેટ જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનો બેસ્ટ રેટ પૂછો</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને દ્વારકા-સોમનાથ સૌરાષ્ટ્ર ટૂરનું ક્વોટેશન જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનું ક્વોટેશન WhatsApp પર પૂછો</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1095,7 +1216,7 @@
                   <li><span><strong>સરદાર સરોવર ડેમ વ્યૂ પોઈન્ટ & લેઝર શો (7:30 PM)</strong></span><span class="km-pill">SOU</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>ખાસ ટિપ:</strong> સ્ટેચ્યુ ઓફ યુનિટી (SOU) દર સોમવારે બંધ રહે છે—સોમવાર સિવાય કોઈપણ દિવસે પ્લાન કરો.</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને ડાકોર-પાવાગઢ-SOU ટૂરનો બેસ્ટ રેટ જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનો બેસ્ટ રેટ પૂછો</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને ડાકોર-પાવાગઢ-SOU ટૂરનું ક્વોટેશન જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનું ક્વોટેશન WhatsApp પર પૂછો</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1107,7 +1228,7 @@
                   <li><span><strong>પોલો ફોરેસ્ટ (પ્રાચીન મંદિરો, નદી અને હરિયાળી ટ્રેક)</strong></span><span class="km-pill">+45 km</span></li>
                   <li><span><strong>ઐતિહાસિક ઈડર ગઢ</strong> (પરત ફરતા રસ્તામાં)</span><span class="km-pill">+40 km</span></li>
                 </ul>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને શામળાજી-પોલો ફોરેસ્ટ ટૂરનો બેસ્ટ રેટ જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનો બેસ્ટ રેટ પૂછો</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને શામળાજી-પોલો ફોરેસ્ટ ટૂરનું ક્વોટેશન જોઈએ છે.')}" class="wa-route-btn">📲 આ રૂટનું ક્વોટેશન WhatsApp પર પૂછો</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1120,7 +1241,7 @@
                   <li><span><strong>સીદી સૈયદની જાળી, હઠીસિંહ જૈન મંદિર & કાંકરિયા લેક</strong></span><span class="km-pill">8 & 12 Hr</span></li>
                   <li><span><strong>ગુજરાત સાયન્સ સિટી (એક્વાટિક ગેલેરી) & ઈસ્કોન મંદિર</strong></span><span class="km-pill">12 Hr Pkg</span></li>
                 </ul>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મને અમદાવાદ ફુલ-ડે લોકલ દર્શન કેબનો રેટ જોઈએ છે.')}" class="wa-route-btn">📲 લોકલ દર્શન કેબનો રેટ પૂછો</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('હેલો, મારે અમદાવાદ ફુલ-ડે લોકલ દર્શન કેબ બુક કરવી છે.')}" class="wa-route-btn">📲 લોકલ દર્શન કેબ બુક કરો</a>
               </div>
             </details>
           </div>
@@ -1135,7 +1256,7 @@
           <strong>📌 જરૂરી નિયમો અને માહિતી:</strong><br>
           • ટોલ ટેક્સ, સ્ટેટ બોર્ડર ટેક્સ અને પાર્કિંગ ચાર્જ ગ્રાહક દ્વારા અસલી રસીદ મુજબ ચૂકવવાના રહેશે.<br>
           • કિલોમીટર અને સમયની ગણતરી તમારા પિકઅપ લોકેશનથી શરૂ થઈને ડ્રોપ લોકેશન પર પૂરી થશે.<br>
-          • તમારી મુસાફરી મુજબ કસ્ટમાઈઝ્ડ અને પારદર્શક ક્વોટેશન માટે સીધો કોલ અથવા વોટ્સએપ કરો.
+          • 150 કિમી સુધી વન-વે ડ્રોપમાં ₹19/કિમી લાગશે (અલગથી DA નહીં); રાઉન્ડ ટ્રિપ અને 150+ કિમીમાં ડે ડ્રાઈવર એલાઉન્સ ₹300 (સવારે 6:00 થી રાત્રે 10:00 વાગ્યા સુધી) તથા રાત્રે 10:00 વાગ્યા પછી ₹400 નાઈટ ચાર્જ વધારાનો ચૂકવવાનો રહેશે.
         `
       },
 
@@ -1144,7 +1265,7 @@
         heroTitle: "Reliable, Safe & Premium Cab Service",
         heroSub: "Make every journey memorable and comfortable with our brand-new Hyundai Aura Prime AC Sedan.",
         st1: "Customer Rating", st2: "On-Time Pickup", st3: "Direct Support",
-        pills: ["✔ Chilled Rear AC", "✔ 4-Bag Boot Space", "✔ Experienced Highway Driver", "✔ Customized Tour Packages"],
+        pills: ["✔ Chilled Rear AC", "✔ 4-Bag Boot Space", "✔ Experienced Highway Driver", "✔ Transparent Per-KM Rates"],
         galleryTitle: "📸 Real Vehicle Photos (Photo Gallery)",
         tapHint: "🔍 Tap any photo to open fullscreen and zoom in for interior details",
         videoTitle: "🎥 Vehicle Video Tours (Video Gallery)",
@@ -1154,39 +1275,106 @@
         callBtn: "📞 Call Now",
         waBtn: "💬 WhatsApp Inquiry",
         waMainMsg: "Hello, I would like to inquire about cab rates from Kriyansh Travels.",
-        servicesHtml: `
-          <div class="card-title">🚘 Our Core Cab Services</div>
-          <ul class="service-list">
-            <li class="service-item">
-              <div class="service-head">
-                <span>✈️ Ahmedabad Airport Pick & Drop</span>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, I want to know the rate for Ahmedabad Airport Pick/Drop.')}" class="ask-tag">Ask Rate ➔</a>
+        rateCardHtml: `
+          <!-- Outstation Quotation Rules -->
+          <div class="card">
+            <div class="card-title">📋 Outstation Quotation & Core Rules</div>
+            <div class="quote-summary">
+              <ul class="quote-list">
+                <li><strong>Vehicle:</strong> Hyundai Aura Prime (Sedan AC)</li>
+                <li><strong>Round-Trip Rate:</strong> ₹12 per km (Minimum 300 km/day)</li>
+                <li><strong>One-Way Drop (Up to 150 km):</strong> ₹19 per km (Pickup to drop distance — <strong>No DA</strong>)</li>
+                <li><strong>One-Way Drop (Above 150 km):</strong> Minimum 250 km billing rule (@ ₹12/km + ₹300 DA)</li>
+                <li><strong>Driver Allowance (DA):</strong> ₹300 per day (6:00 AM to 10:00 PM)</li>
+                <li><strong>Night Charge / Stay:</strong> ₹400 per night (After 10:00 PM)</li>
+                <li><strong>Other Charges:</strong> Toll tax, state border entry tax & parking payable as per actual receipts.</li>
+              </ul>
+              <div class="night-rule-alert">
+                <strong>⏰ Timing & Night Charge Rule:</strong> Day Driver Allowance of ₹300 covers 6:00 AM to 10:00 PM. If travel continues past 10:00 PM or involves a night return, ₹400 night driving charge applies extra.
               </div>
-              <div class="service-sub">24x7 punctual airport pickup and drop service from any location in Ahmedabad & Gandhinagar.</div>
-            </li>
-            <li class="service-item">
-              <div class="service-head">
-                <span>🏙️ Local City Sightseeing (4, 8 & 12 Hr Packages)</span>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, I need rates for Local City Cab Packages.')}" class="ask-tag">Ask Rate ➔</a>
-              </div>
-              <div class="service-sub">Flexible hourly packages for corporate meetings, shopping, weddings, or full-day Ahmedabad-Gandhinagar sightseeing.</div>
-            </li>
-            <li class="service-item">
-              <div class="service-head">
-                <span>🛣️ One-Way Drops & Outstation Round Trips</span>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, I want to inquire about Outstation Cab rates.')}" class="ask-tag">Ask Rate ➔</a>
-              </div>
-              <div class="service-sub">Special one-way and round-trip cabs for Vadodara, Surat, Rajkot, Udaipur, Mount Abu, Ujjain, Dwarka, Somnath & Statue of Unity.</div>
-            </li>
-          </ul>
-          <div class="quote-cta-banner">
-            <p><strong>💡 For Best Rates & Customized Quotes:</strong> Share your travel dates and route on WhatsApp to get an instant personalized quote.</p>
-            <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello Kriyansh Travels, please share the best cab rate for my upcoming trip.')}" class="quote-cta-btn">💬 Get Best Quote on WhatsApp</a>
+            </div>
+          </div>
+
+          <!-- Airport & Local City Packages -->
+          <div class="card card-gold">
+            <div class="card-title">📍 Airport & Local City Packages (Ahmedabad / Gandhinagar)</div>
+            <table class="rate-table">
+              <tr>
+                <td>
+                  <span class="rate-title">✈️ Ahmedabad Airport Pick & Drop</span>
+                  <span class="rate-sub">(Special ₹499 rate valid within <strong>15 km radius</strong> — Chandkheda, Motera, Sabarmati, Koba, Shahibaug, etc. Beyond 15 km — SG Highway, Bopal, Prahladnagar, etc. — <strong>₹20/km</strong> applies. Parking & toll extra.)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹499*</span><br><small style="font-size:11px; color:#4e565e;">(Up to 15 km)</small></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">Point-to-Point (Short Trip)</span>
+                  <span class="rate-sub">(Within city limits | Minimum fare ₹300)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹15 / km</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">4 Hours / 40 km Package</span>
+                  <span class="rate-sub">(After 40 km <strong>₹12/km</strong> & after 4 hrs <strong>₹150/hr</strong> extra | Parking & toll excluded)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹1,000</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">8 Hours / 80 km Package</span>
+                  <span class="rate-sub">(After 80 km <strong>₹12/km</strong> & after 8 hrs <strong>₹150/hr</strong> extra | Parking & toll excluded)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹1,800</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">12 Hours / 120 km Package</span>
+                  <span class="rate-sub">(After 120 km <strong>₹12/km</strong> & after 12 hrs <strong>₹150/hr</strong> extra | Parking & toll excluded)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill">₹2,500</span></td>
+              </tr>
+            </table>
+          </div>
+
+          <!-- Outstation Base Rates -->
+          <div class="card card-sage">
+            <div class="card-title">🛣️ Outstation Base Rates (Per-KM Tariff)</div>
+            <table class="rate-table">
+              <tr>
+                <td>
+                  <span class="rate-title">Round-Trip Per Kilometer</span>
+                  <span class="rate-sub">Highway rides (Min 300 km/day + ₹300 DA)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹12 / km</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">One-Way Drop (Up to 150 km)</span>
+                  <span class="rate-sub">Pickup to drop distance (No DA, toll extra)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹19 / km</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">Day Driver Allowance (DA)</span>
+                  <span class="rate-sub">6:00 AM to 10:00 PM (For 150+ km or round trips)</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹300 / day</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="rate-title">Night Charge / Stay</span>
+                  <span class="rate-sub">After 10:00 PM or overnight halt</span>
+                </td>
+                <td class="rate-price"><span class="rate-pill sage-pill">₹400 / night</span></td>
+              </tr>
+            </table>
           </div>
         `,
         plannerHtml: `
           <div class="card-title">🧭 Smart Tour Planner: Travel Time, Spots & Distance Guide</div>
-          <div class="guide-intro"><strong>💡 Traveler Guide (at ~80 km/h highway speed):</strong> Tap any circuit below to see travel time, nearby bonus attractions, and exact distances in <strong>clean bullet points</strong>:</div>
+          <div class="guide-intro"><strong>💡 Traveler Guide (at ~80 km/h highway speed):</strong> Tap any circuit below to see travel time, nearby bonus attractions, and exact distances in <strong>clean bullet points</strong> (tap the WhatsApp button inside any route for an exact trip quote):</div>
           <div>
             <details class="circuit-acc" open>
               <summary><div class="acc-left"><div class="acc-title">1. Ujjain • Indore • Omkareshwar • Maheshwar (MP Circuit)</div><div class="acc-meta"><span class="acc-badge-time">⏱️ ~7.5–8 Hrs (to Ujjain)</span><span class="acc-badge-km">2–3 Days • ~1,000 km</span></div></div><span class="acc-toggle-icon">View ▼</span></summary>
@@ -1214,7 +1402,7 @@
                   <li><span><strong>Sahastradhara Waterfalls (Maheshwar)</strong></span><span class="km-pill">+4 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>Insider Tip:</strong> Book Mahakal Bhasm Aarti permits online in advance. Visit Maheshwar Ghat on your return route—it lies right on the way back to Ahmedabad!</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the best rate for Ujjain-Indore-Omkareshwar-Maheshwar tour.')}" class="wa-route-btn">📲 Ask Best Rate for This Route</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the quotation for Ujjain-Indore-Omkareshwar-Maheshwar tour.')}" class="wa-route-btn">📲 Ask Quotation for This Route</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1235,7 +1423,7 @@
                   <li><span><strong>Maharana Pratap Memorial, Haldighati</strong></span><span class="km-pill">+18 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>Insider Tip:</strong> Shrinathji Temple has fixed Jhanki darshan slots—plan your arrival for morning or evening darshan.</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the best rate for Udaipur-Eklingji-Nathdwara tour.')}" class="wa-route-btn">📲 Ask Best Rate for This Route</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the quotation for Udaipur-Eklingji-Nathdwara tour.')}" class="wa-route-btn">📲 Ask Quotation for This Route</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1255,7 +1443,7 @@
                   <li><span><strong>Achalgarh Fort & Guru Shikhar</strong></span><span class="km-pill">11–15 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>Insider Tip:</strong> Mount Abu is just 45 km from Ambaji—stay 1 night in Abu to enjoy both pilgrimage and hill station weather.</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the best rate for Ambaji-Mount Abu tour.')}" class="wa-route-btn">📲 Ask Best Rate for This Route</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the quotation for Ambaji-Mount Abu tour.')}" class="wa-route-btn">📲 Ask Quotation for This Route</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1269,7 +1457,7 @@
                   <li><span><strong>Bonus (2-Day Trip):</strong> Virpur Jalaram Bapa & Khodaldham Kagvad</span><span class="km-pill">+95 km</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>Insider Tip:</strong> Both Salangpur and Chotila can be comfortably covered in a single day trip.</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the best rate for Salangpur-Chotila tour.')}" class="wa-route-btn">📲 Ask Best Rate for This Route</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the quotation for Salangpur-Chotila tour.')}" class="wa-route-btn">📲 Ask Quotation for This Route</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1285,7 +1473,7 @@
                   <li><span><strong>Shri Somnath Jyotirlinga, Bhalka Tirth & Triveni Sangam</strong></span><span class="km-pill">+130 km</span></li>
                   <li><span><strong>Sasan Gir Lion Safari</strong> (Bonus Spot)</span><span class="km-pill">+45 km</span></li>
                 </ul>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the best rate for Dwarka-Somnath Saurashtra tour.')}" class="wa-route-btn">📲 Ask Best Rate for This Route</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the quotation for Dwarka-Somnath Saurashtra tour.')}" class="wa-route-btn">📲 Ask Quotation for This Route</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1299,7 +1487,7 @@
                   <li><span><strong>Sardar Sarovar Dam Viewpoint & Laser Show (7:30 PM)</strong></span><span class="km-pill">SOU</span></li>
                 </ul>
                 <div class="insider-tip">💡 <strong>Insider Tip:</strong> Statue of Unity (SOU) remains closed every Monday—plan your visit on any other day.</div>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the best rate for Dakor-Pavagadh-SOU tour.')}" class="wa-route-btn">📲 Ask Best Rate for This Route</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the quotation for Dakor-Pavagadh-SOU tour.')}" class="wa-route-btn">📲 Ask Quotation for This Route</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1311,7 +1499,7 @@
                   <li><span><strong>Polo Forest (Ancient Temples, River & Scenic Trails)</strong></span><span class="km-pill">+45 km</span></li>
                   <li><span><strong>Historic Idar Fort</strong> (On return route)</span><span class="km-pill">+40 km</span></li>
                 </ul>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the best rate for Shamlaji-Polo Forest 1-day tour.')}" class="wa-route-btn">📲 Ask Best Rate for This Route</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the quotation for Shamlaji-Polo Forest 1-day tour.')}" class="wa-route-btn">📲 Ask Quotation for This Route</a>
               </div>
             </details>
             <details class="circuit-acc">
@@ -1324,7 +1512,7 @@
                   <li><span><strong>Sidi Saiyyed Mosque, Hutheesing Jain Temple & Kankaria Lake</strong></span><span class="km-pill">8 & 12 Hr</span></li>
                   <li><span><strong>Gujarat Science City (Aquatic Gallery) & ISKCON Temple</strong></span><span class="km-pill">12 Hr Pkg</span></li>
                 </ul>
-                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, please share the rate for Ahmedabad Full-Day Local Sightseeing cab.')}" class="wa-route-btn">📲 Ask Rate for Local Sightseeing</a>
+                <a href="https://wa.me/918160736907?text=${encodeURIComponent('Hello, I want to book Ahmedabad Full-Day Local Sightseeing cab.')}" class="wa-route-btn">📲 Book Local Sightseeing Cab</a>
               </div>
             </details>
           </div>
@@ -1339,7 +1527,7 @@
           <strong>📌 Important Terms & Information:</strong><br>
           • Toll tax, state border entry tax, and parking fees are payable by the customer as per actual receipts.<br>
           • Kilometers and time are calculated from your pickup location to your final drop location.<br>
-          • Call or WhatsApp directly for a customized, transparent quotation tailored to your trip.
+          • One-way drop up to 150 km is billed at ₹19/km (no separate DA); round trips and 150+ km trips carry ₹300/day Driver Allowance (6:00 AM to 10:00 PM) and ₹400 night charge after 10:00 PM.
         `
       }
     };
@@ -1361,7 +1549,7 @@
       document.getElementById('vc1').innerText = d.vc1;
       document.getElementById('vc2').innerText = d.vc2;
       document.getElementById('lbCloseBtn').innerText = d.lbClose;
-      document.getElementById('servicesSection').innerHTML = d.servicesHtml;
+      document.getElementById('rateCardSection').innerHTML = d.rateCardHtml;
       document.getElementById('plannerSection').innerHTML = d.plannerHtml;
       document.getElementById('reviewsSection').innerHTML = d.reviewsHtml;
       document.getElementById('termsBox').innerHTML = d.termsHtml;
