@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kriyansh Travels | Ahmedabad & Gandhinagar Premium Cab Service</title>
   <meta name="description" content="Kriyansh Travels - Premium AC Sedan Cab Service in Ahmedabad, Gandhinagar, Gujarat, MP & Rajasthan.">
+  <link rel="icon" type="image/jpeg" href="logo.jpeg">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +43,7 @@
 
     .top-nav {
       background: var(--matte-charcoal);
-      padding: 13px 18px;
+      padding: 10px 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -52,15 +53,27 @@
       z-index: 1000;
       box-shadow: 0 3px 14px rgba(0, 0, 0, 0.22);
     }
-    .brand-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 21px;
-      font-weight: 800;
-      color: #f4f1ea;
-      letter-spacing: 0.4px;
+    .brand-wrap {
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 9px;
+    }
+    .nav-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #ffffff;
+      border: 1.5px solid var(--matte-gold);
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 19px;
+      font-weight: 800;
+      color: #f4f1ea;
+      letter-spacing: 0.3px;
+      line-height: 1.2;
     }
     .brand-title span {
       color: var(--matte-gold);
@@ -77,7 +90,7 @@
     .lang-btn {
       border: none;
       background: transparent;
-      padding: 5px 11px;
+      padding: 5px 10px;
       font-size: 12px;
       font-weight: 700;
       border-radius: 16px;
@@ -95,8 +108,26 @@
                   url('photo1.jpeg') center/cover no-repeat;
       color: #f4f1ea;
       text-align: center;
-      padding: 44px 18px 46px;
+      padding: 32px 18px 44px;
       border-bottom: 3px solid var(--matte-gold);
+    }
+    .hero-logo-box {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: #ffffff;
+      padding: 4px;
+      border: 3px solid var(--matte-gold);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+    .hero-logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+      display: block;
     }
     .hero-badge {
       display: inline-block;
@@ -194,7 +225,6 @@
       border-radius: 18px;
     }
 
-    /* Clickable & Zoomable Photo Gallery */
     .tap-hint {
       font-size: 12px;
       font-style: italic;
@@ -227,7 +257,6 @@
       border: 2px solid var(--matte-slate);
     }
 
-    /* Fullscreen Zoomable Lightbox */
     .lightbox-modal {
       display: none;
       position: fixed;
@@ -564,9 +593,12 @@
 </head>
 <body>
 
-  <!-- Top Sticky Nav -->
+  <!-- Top Sticky Nav with Official Logo -->
   <div class="top-nav">
-    <div class="brand-title">🚖 Kriyansh <span>Travels</span></div>
+    <div class="brand-wrap">
+      <img src="logo.jpeg" alt="Kriyansh Travels Logo" class="nav-logo" onerror="this.style.display='none'">
+      <div class="brand-title">Kriyansh <span>Travels</span></div>
+    </div>
     <div class="lang-switcher">
       <button class="lang-btn active" onclick="setLang('hi', this)">हिन्दी</button>
       <button class="lang-btn" onclick="setLang('gu', this)">ગુજરાતી</button>
@@ -574,8 +606,11 @@
     </div>
   </div>
 
-  <!-- Hero Banner -->
+  <!-- Hero Banner with Centerpiece Logo -->
   <div class="hero">
+    <div class="hero-logo-box" id="heroLogoWrap">
+      <img src="logo.jpeg" alt="Kriyansh Travels Official Logo" onerror="document.getElementById('heroLogoWrap').style.display='none'">
+    </div>
     <span class="hero-badge" id="heroBadge">अहमदाबाद • गुजरात • मध्य प्रदेश • राजस्थान</span>
     <h1 id="heroTitle">सटीक, सुरक्षित एवं प्रीमियम कैब सेवा</h1>
     <p id="heroSub">नई Hyundai Aura Prime AC सेडान के साथ आपका हर सफर बने यादगार और आरामदायक।</p>
@@ -646,16 +681,16 @@
       </div>
     </div>
 
-    <!-- Services Overview (Translated Dynamically) -->
+    <!-- Services Overview -->
     <div class="card card-gold" id="servicesSection"></div>
 
-    <!-- SMART TOUR PLANNER (Translated Dynamically in HI / GU / EN) -->
+    <!-- SMART TOUR PLANNER -->
     <div class="card guide-card" id="plannerSection"></div>
 
-    <!-- Customer Reviews (Translated Dynamically) -->
+    <!-- Customer Reviews -->
     <div class="card card-gold" id="reviewsSection"></div>
 
-    <!-- Terms (Translated Dynamically) -->
+    <!-- Terms -->
     <div class="terms-box" id="termsBox"></div>
 
   </div>
@@ -1335,7 +1370,6 @@
       document.getElementById('waBtn').href = `https://wa.me/918160736907?text=${encodeURIComponent(d.waMainMsg)}`;
     }
 
-    // Initialize default language (Hindi) on page load
     setLang('hi', document.querySelector('.lang-btn.active'));
   </script>
 
